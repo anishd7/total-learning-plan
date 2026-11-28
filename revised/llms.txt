@@ -9,6 +9,7 @@ First-principles mastery for an experienced engineer. Preserve all content and u
 - Complete full Prince, Karpathy, Raschka and CS336 continuously. No chapter-level dependency DAG. P1 primary, P2 required companion, P3 substitute, P4 supplement, P5 advanced extension.
 - Stanford CS336 entry dependencies are unchanged pending a separate audit; the current second milestone includes full RL and stochastic processes via advanced training.
 - Research mastery is a cross-track objective; the final integrated portfolio remains required beyond both milestones.
+- Optional head starts in the recommended schedule surface application/inference subjects that can be unlocked earlier without requiring unrelated later mastery. Complete their actual prerequisites first.
 
 ## Conceptual framework
 Foundational mathematics + systems → shared AI model foundations → application AND inference engineering → milestone 1 → advanced model and systems engineering → milestone 2. Independent mathematical, RL and specialized tracks may start whenever eligible. Research spans tracks; final portfolio E10 remains required.
@@ -102,6 +103,7 @@ Foundational mathematics + systems → shared AI model foundations → applicati
 - E9: Multimodal application and agent integration | Core / required | Recommended stage 34 | earliest DAG level 24 | direct prerequisites: A16, E4, E5 | direct dependents: E10
 
 ## Recommended study stages
+Optional parallel-track head starts: professional-path subjects may be taken before recommended placement if every hard prerequisite is complete. Earliest eligibility levels are listed in the subject graph.
 Optional stage 0: M0 arithmetic refresher, not a prerequisite.
 ### Foundations & shared AI model foundations
 Build mathematics and computer systems in parallel; start model subjects as their actual prerequisites become available.

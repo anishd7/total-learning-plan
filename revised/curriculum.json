@@ -4912,6 +4912,7 @@
     "Track membership and recommended phase placement organize knowledge, not extra prerequisite edges. Application and inference are complementary; full Mathematics for Machine Learning and Stanford CS229 remain required in the common path. Independent eligible subjects may overlap across stages and phases.",
     "Complete full Prince, Karpathy, Raschka and CS336 continuously. No chapter-level dependency DAG. P1 primary, P2 required companion, P3 substitute, P4 supplement, P5 advanced extension.",
     "Stanford CS336 entry dependencies are unchanged pending a separate audit; the current second milestone includes full RL and stochastic processes via advanced training.",
-    "Research mastery is a cross-track objective; the final integrated portfolio remains required beyond both milestones."
+    "Research mastery is a cross-track objective; the final integrated portfolio remains required beyond both milestones.",
+    "Optional head starts in the recommended schedule surface application/inference subjects that can be unlocked earlier without requiring unrelated later mastery. Complete their actual prerequisites first."
   ]
 }
