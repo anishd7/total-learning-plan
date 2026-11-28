@@ -1,0 +1,67 @@
+# LLM HANDOFF — Total Learning Plan (V11 review preview)
+Last updated: 2026-11-28
+Repository: https://github.com/anishd7/total-learning-plan
+Existing V10 production site: https://anishd7.github.io/total-learning-plan/
+V11 review preview: https://anishd7.github.io/total-learning-plan/revised/
+Preview implementation commit: c2d2af0645b0f772545b6c8d076542fd90ec9e7f
+
+## Read this first
+The user is an experienced software engineer building a long-term, rigorous first-principles curriculum across mathematics, computer systems, machine learning, deep learning, model inference, AI application engineering and advanced AI model/systems engineering. They are not optimizing for the fastest possible completion of Chip Huyen or merely using AI APIs. They want to understand mechanisms sufficiently to reason independently about unfamiliar problems, then deepen that knowledge in advanced subjects. They explicitly want breadth and depth, coherent whole-course/textbook study blocks, and educational progression without unnecessarily blocking dependencies.
+
+The user has approved implementing the structural V11 changes for review, NOT replacing V10. DO NOT overwrite root index.html or root llms.txt without explicit user approval. The immediate next step is for the user to visually review the preview and request feedback/changes. Do not assume approval to promote or begin the deferred Stanford CS336 overlap redesign. The root files are intentionally still V10.
+
+## Design decisions agreed with the user
+- Track = broad learning area; subject = coherent topic (e.g. computer architecture or introductory ML); resource = textbook/course/labs/paper with assigned scope and priority. Preserve the titles of existing subjects and their educational content. Resources can be studied together or have documented ordering guidance. Do not build chapter-level prerequisite graphs.
+- Retain P1 primary, P2 required companion, P3 alternative/substitute, P4 optional supplement, P5 optional extension. Preserve original assigned chapters/lessons, exercises, projects and elective statuses unless explicitly expanding or relocating content. No educational content is intended to be removed.
+- Stages are derived topological levels of the HARD SUBJECT prerequisite DAG, not independent recommended phase assignments. Level = 1 for a node with no hard prerequisites; otherwise 1 + max(level of direct prerequisites). Same-level subjects can be studied together; different-level subjects can also overlap when their particular prerequisites are satisfied. Stage membership does not impose a global barrier. Optional subjects can appear early and remain optional. Time budget/duration is independent from topological level.
+- The stage view should immediately tell the learner which books/courses/companion exercises to study for each subject and what can be studied alongside it, without needing to open the DAG.
+- Permanent conceptual learning framework at the top of the website, a combined subject DAG and one view per new track, consistent track colors throughout the diagrams, stages and syllabi, cross-track dependencies, clickable subject nodes, and professional milestone views. Conceptual arrows are not additional hard prerequisite edges.
+- Use full subject/resource names when communicating with the user rather than only IDs. Maintain IDs for cross-references and implementation.
+- Foundational mathematics and computer systems are the trunk. Shared AI model foundations include BOTH the full Mathematics for Machine Learning textbook and the assigned full Stanford CS229 — Machine Learning course, as well as Andrew Ng introductory ML, numerical Python/PyTorch, full Simon Prince Understanding Deep Learning (all 21 chapters), NLP foundations, full Karpathy Neural Networks: Zero to Hero as a continuous course, full Sebastian Raschka Build a Large Language Model (From Scratch), and modern transformer architectures/papers. The user explicitly reversed an earlier proposal to defer CS229 and Mathematics for Machine Learning; both are now core.
+- Application engineering and inference engineering are complementary competencies, not alternatives. Milestone 1 is strong AI application AND inference engineer, with substantial mechanistic understanding. Milestone 2 is advanced AI model and systems engineer, with full Stanford CS336 — Language Modeling from Scratch as central integration course.
+- Deeper mathematical mastery (information theory, convex optimization and electives), stochastic processes and RL mastery, specialized AI architectures (vision/diffusion/audio/multimodal) remain separate tracks. Research mastery is a cross-track objective, not a newly invented syllabus. Preserve the final integrated engineering portfolio beyond the two professional milestones.
+- The user explicitly asked to defer the CS336 prerequisite/overlap analysis until AFTER this structural review. Do not change the existing CS336 entry prerequisite set yet. A later audit should compare its complete Spring 2025 syllabus/assignments against GPU kernel engineering, distributed ML, advanced training/post-training and RL, distinguish necessary entry preparation from material taught in CS336 and later depth, and preserve the full course and distinct implementations.
+
+## Current files and how to edit
+- Root index.html and llms.txt are unchanged V10 baseline. Verified blob SHAs:
+  index.html 994fd806bc50ddcb13cb7a7c73a9afe86fd0014f
+  llms.txt 93c3655a8ebc5f472cf712a0b8c9db083657f147
+- revised/curriculum.json: canonical V11 curriculum, including nine tracks, subject/resource scopes, prerequisites, directory, source mapping and study method.
+- revised/build.mjs: dependency-free Node generator. Run from repo root: node revised/build.mjs. Generates revised/index.html and revised/llms.txt from curriculum.json, derives topological levels and dependents, milestone prerequisite closures and checks static anchor validity. It embeds graph data and vanilla JS for interactive SVG views in the HTML. Edit canonical data or generator, then regenerate both outputs. Do not make conflicting edits only to generated files.
+- revised/index.html: self-contained preview site (no external JS libraries). Permanent master framework; stage schedule; nine track DAG filters, all-subject DAG and two milestone filters; detailed syllabi; source lesson mapping, study method, resource directory, subject index, search.
+- revised/llms.txt: synchronized preview-specific LLM-readable curriculum. Read this for full content instead of attempting to reconstruct the syllabus from this handoff.
+- llm-handoff.txt (this file): context, decisions, implementation state, next steps. Keep current after subsequent substantial changes.
+
+## Implemented mapping and changes
+Nine track colors and IDs:
+1. math — Foundational mathematics (#11766c): existing core mathematics except Mathematics for Machine Learning, stochastic processes and advanced mathematical subjects.
+2. systems — Foundational computer systems (#245c9a): core systems and optional systems electives, excluding parallel computing and GPU architecture.
+3. models — Shared AI model foundations (#79519b): A0-A6 except A2 is included (A0, A1, A2, A3, A4, A5, A6), M16, plus new A17.
+4. apps — AI application engineering (#a65d23): E0-E8.
+5. inference — AI inference engineering (#087f9b): S8, S9, A7.
+6. advanced — Advanced AI model and systems engineering (#4f46b7): A8, A10, A11, A12, E10 (final portfolio beyond the two milestones).
+7. mathplus — Advanced mathematical mastery (#527c39): M13, M17, M19-M25.
+8. rl — Reinforcement learning mastery (#ad386b): M15, A9.
+9. special — Specialized AI architectures (#9867b2): A13-A16, E9.
+
+All 68 original subject IDs, exact titles, and required/elective status retained. A17 is an additional subject, Neural networks from scratch — Karpathy Zero to Hero, consolidating all Karpathy work previously split across A3/A5. It has A3/A4 prerequisites and is now an additional A5 prerequisite. A3 Prince expanded from chapters 2–9 to full chapters 1–21; D2L and existing required companion lessons preserved. A3 retains independent autodiff/gradient practice and XOR; original Micrograd/MLP exercises are explicitly retained in A17. A5 full Raschka and companion code retained. No other original resource assignment rows changed.
+E5 AI evaluation, security, ethics and alignment and E8 Multi-agent systems and orchestration no longer require full A9 reinforcement learning. All original assigned lesson rows remain; conceptual reward-based training/MARL coverage remains there while deeper work remains in A9/A11. E7 still follows E5 and E6. A9 coverage clarified accordingly.
+A12 full CS336 prerequisites retained exactly: A5, A2, A7, A8, A10, A11. Its erroneous original completion-test assignment numbering was corrected to the five actual Spring 2025 assignments. The original A11 dependency on A9 remains, so full RL and stochastic processes are currently in the milestone 2 prerequisite closure. CS336 audit is explicitly unresolved. E10 still retains all original prerequisites and six-domain final portfolio.
+All other subject dependency edges preserved. Some application/inference subjects can begin before every shared-foundation subject is completed if the actual hard prerequisites permit; milestone 1 includes all shared foundations.
+
+## Validation and limits
+Implementation committed on main solely under revised/; original root HTML and text blob hashes independently verified unchanged. Generated output checked:
+- 69 subjects, 9 tracks, 195 original resource directory entries, 25 topological stages, 179 prerequisite edges.
+- 68/68 original subject IDs, titles, required/elective statuses and subject anchors preserved.
+- All 177 unique original syllabus resource URLs and 180 unique syllabus resource IDs retained; all 195 directory entries preserved, including multi-URL Nand2Tetris entry.
+- Only A3/A5 original resource rows revised, with Karpathy assignments relocated to A17 and Prince expanded; exact original resource assignment rows of other subjects retained.
+- No unknown nodes or cycles; zero stage-order violations; no missing/duplicate static internal anchors.
+- Milestone 1 closure 43 subjects; no advanced/RL/math-mastery/specialized gates. Milestone 2 closure 49 subjects including existing RL prerequisites. Both max out at global stage 24 because distinct eligible paths may proceed in parallel; final E10 at stage 25. Milestones describe competence, not global prerequisite barriers.
+- Repository files were fetched after committing, and contents and original root SHAs checked. The live GitHub Pages URL could not be fetched from the assistant's environment; actual deployment and rendered browser interactions/layout are NOT independently verified. User needs to review visually. Static validation does not constitute an exhaustive external-link or lesson-by-lesson content audit. Original historical v5 aliases/old chronological presentation are not reproduced verbatim; the V10 baseline remains available.
+- Do not claim all browser interactions or upstream course availability were verified.
+
+## Next steps
+1. User opens revised preview and evaluates conceptual framework, track placement, DAG readability, stage granularity, resource cards and subject detail. Adjust in revised/ only as requested.
+2. After structural approval, conduct separate CS336 prerequisite/overlap audit. Check official course and actual assigned scope; do not silently remove advanced content. Update canonical data, regenerate views and revalidate.
+3. Only after explicit user approval, promote revised site and synchronized llms.txt to root (update URL/version metadata, relative links and any necessary generator paths; preserve baseline/history). Until then keep both versions accessible separately.
+4. Update this handoff after substantive changes. If another conversation starts, read this file and revised/llms.txt plus revised/curriculum.json and inspect current repo state before proceeding.
