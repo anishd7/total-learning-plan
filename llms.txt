@@ -508,6 +508,7 @@ Subjects including prerequisites: M1 Algebra I and algebraic reasoning; M2 Basic
 ### Foundational mathematics
 
 #### M0 — Arithmetic and pre-algebra (optional)
+Track: Foundational mathematics
 Status: Elective / optional; recommended stage: 0; earliest DAG level: 1
 Direct prerequisites (graph): none
 Direct dependents (graph): none
@@ -525,6 +526,7 @@ Study in order: Whole numbers, signed numbers, fractions, decimals, ratios, perc
 Completion test: Solve mixed arithmetic and pre-algebra exercises independently, including fractions, negative powers and simple equations.
 
 #### M1 — Algebra I and algebraic reasoning
+Track: Foundational mathematics
 Status: Core / required; recommended stage: 1; earliest DAG level: 1
 Direct prerequisites (graph): none
 Direct dependents (graph): M2, M4
@@ -542,6 +544,7 @@ Study in order: Arithmetic properties and parentheses → fractions and exponent
 Completion test: Explain exponent rules from repeated multiplication; expand and factor polynomials; simplify rational expressions with domain restrictions; solve quadratics by factoring and formula; solve inequalities and progression problems.
 
 #### M2 — Basic mathematics: algebra, geometry and trigonometry
+Track: Foundational mathematics
 Status: Core / required; recommended stage: 2; earliest DAG level: 2
 Direct prerequisites (graph): M1
 Direct dependents (graph): M3, M4
@@ -561,6 +564,7 @@ Study in order: Work through Lang in published order: algebra and real numbers, 
 Completion test: Solve representative algebra, geometry, coordinate geometry and trigonometry exercises. Sketch unfamiliar functions by hand, justify domain restrictions, roots, symmetry, extrema, transformations and asymptotic behavior from their equations, and explain the reasoning without relying on memorized templates.
 
 #### M3 — Trigonometry — geometry, rotations and periodic functions
+Track: Foundational mathematics
 Status: Core / required; recommended stage: 3; earliest DAG level: 3
 Direct prerequisites (graph): M2
 Direct dependents (graph): M4
@@ -576,6 +580,7 @@ Study in order: Introduction and right-triangle ratios → relationships among r
 Completion test: Explain radians as arc length divided by radius; construct the unit circle and derive exact 30°, 45° and 60° values from geometry; derive the Pythagorean identity and addition formulas; sketch and explain sine/cosine/tangent, amplitude, period and phase; solve trig equations and triangle problems without memorized templates.
 
 #### M4 — Precalculus
+Track: Foundational mathematics
 Status: Core / required; recommended stage: 4; earliest DAG level: 4
 Direct prerequisites (graph): M1, M2, M3
 Direct dependents (graph): M5, M8, M9, M10, A0, A1
@@ -597,6 +602,7 @@ Study in order: Follow Zill in published order: inequalities/equations/graphs �
 Completion test: Work chapter reviews without notes: factor expressions, solve quadratics, graph transformed functions, solve logarithmic equations and trig identities. Use a cumulative precalculus exam before M5.
 
 #### M5 — Calculus I — differential calculus
+Track: Foundational mathematics
 Status: Core / required; recommended stage: 5; earliest DAG level: 5
 Direct prerequisites (graph): M4
 Direct dependents (graph): M6, M7, M9, A1, A3
@@ -616,6 +622,7 @@ Study in order: Limits and continuity → derivatives from first principles → 
 Completion test: Derive basic derivatives; solve unfamiliar optimization and related-rate problems; take MIT 18.01 differential-calculus exam sections without notes.
 
 #### M6 — Calculus II — integration and series
+Track: Foundational mathematics
 Status: Core / required; recommended stage: 6; earliest DAG level: 6
 Direct prerequisites (graph): M5
 Direct dependents (graph): M7, M9, M11, M20, M22, M23
@@ -635,6 +642,7 @@ Study in order: Definite/indefinite integration and fundamental theorem → subs
 Completion test: Evaluate integrals and explain convergence tests; derive Taylor polynomials and use error estimates. Complete MIT 18.01 integration and series problems.
 
 #### M7 — Calculus III — multivariable calculus
+Track: Foundational mathematics
 Status: Core / required; recommended stage: 7; earliest DAG level: 7
 Direct prerequisites (graph): M5, M6
 Direct dependents (graph): M8, M9, M11, M12, M14, M16, M17, M19, M23, M24, A1, A2, A3
@@ -656,6 +664,7 @@ Study in order: 3D coordinates and vectors → multivariate functions → partia
 Completion test: Compute gradients and Jacobians by hand; solve constrained optimization; evaluate a double integral and verify a vector calculus theorem. Complete the full course and its assigned assessments before advancing.
 
 #### M8 — Introduction to proofs
+Track: Foundational mathematics
 Status: Core / required; recommended stage: 8; earliest DAG level: 8
 Direct prerequisites (graph): M4, M7
 Direct dependents (graph): M9, M10, M11, M21, M22, M25, S4, S10
@@ -676,6 +685,7 @@ Study in order: Sets and logic → quantifiers and negation → direct proof →
 Completion test: Write proofs of set equality, injectivity and surjectivity, induction identities and infinitude of primes. Get feedback from an instructor or study partner.
 
 #### M9 — Linear algebra I — computational
+Track: Foundational mathematics
 Status: Core / required; recommended stage: 9; earliest DAG level: 9
 Direct prerequisites (graph): M4, M5, M6, M7, M8
 Direct dependents (graph): M10, M12, M13, M14, M16, M17, M18, M19, M20, M25, S9, A0, A1, A2, A3, A5
@@ -700,6 +710,7 @@ Study in order: Systems and elimination → vectors, dot products, matrix multip
 Completion test: Compute products by hand, explain matrix shapes and transformations; solve systems, project vectors, diagonalize matrices, reconstruct a small matrix using SVD. Complete MIT 18.06 exams.
 
 #### M10 — Discrete mathematics
+Track: Foundational mathematics
 Status: Core / required; recommended stage: 10; earliest DAG level: 10
 Direct prerequisites (graph): M4, M8, M9
 Direct dependents (graph): M11, S4, S10
@@ -719,6 +730,7 @@ Study in order: Logic/proofs refresh → induction and recursion → modular ari
 Completion test: Prove algorithm invariants, solve recurrence/counting problems, reason about graph properties. Complete selected MIT problem sets.
 
 #### M14 — Numerical stability for ML
+Track: Foundational mathematics
 Status: Core / required; recommended stage: 10; earliest DAG level: 10
 Direct prerequisites (graph): M9, M7, S2
 Direct dependents (graph): A1, A3
@@ -734,6 +746,7 @@ Study in order: IEEE floating point review → rounding and cancellation → exp
 Completion test: Show naive softmax fails on logits [1000,1001,1002]; implement stable softmax and log-sum-exp; compare FP32 and FP16.
 
 #### M18 — Numerical linear algebra
+Track: Foundational mathematics
 Status: Core / required; recommended stage: 10; earliest DAG level: 10
 Direct prerequisites (graph): M9
 Direct dependents (graph): none
@@ -749,6 +762,7 @@ Study in order: Floating-point error and conditioning → stability → QR/least
 Completion test: Compare naive and stable solvers on ill-conditioned examples; explain residual versus error.
 
 #### M11 — Probability theory
+Track: Foundational mathematics
 Status: Core / required; recommended stage: 11; earliest DAG level: 11
 Direct prerequisites (graph): M6, M7, M8, M10
 Direct dependents (graph): M12, M13, M15, M16, A1, A2, A3, A5
@@ -768,6 +782,7 @@ Study in order: Counting, conditional probability and Bayes → random variables
 Completion test: Solve new Bayes and expectation problems, derive distributions and simulate to check results. Complete Stat 110 practice exams. Complete all assigned probability units before advancing to dependent subjects.
 
 #### M12 — Mathematical statistics
+Track: Foundational mathematics
 Status: Core / required; recommended stage: 12; earliest DAG level: 12
 Direct prerequisites (graph): M11, M9, M7
 Direct dependents (graph): A2
@@ -789,6 +804,7 @@ Completion test: Derive an MLE, construct intervals, interpret tests and compare
 ### Foundational computer systems
 
 #### S0 — C programming and Linux development tools
+Track: Foundational computer systems
 Status: Core / required; recommended stage: 1; earliest DAG level: 1
 Direct prerequisites (graph): none
 Direct dependents (graph): S2, S3, S8, S11, S14
@@ -813,6 +829,7 @@ Study in order: Shell, compiler/linker/debugger → C types, arrays, pointers, s
 Completion test: Write a dynamic array and file parser; debug an invalid pointer and memory leak; compile a multi-file program.
 
 #### S1 — Computer construction: from hardware to software
+Track: Foundational computer systems
 Status: Core / required; recommended stage: 1; earliest DAG level: 1
 Direct prerequisites (graph): none
 Direct dependents (graph): S2, S12, S13
@@ -831,6 +848,7 @@ Study in order: Part I: Boolean logic → Boolean arithmetic and ALU → memory 
 Completion test: Complete and test all 12 projects, including the hardware, assembler, VM translator, Jack application, compiler and OS services. Explain how a high-level program reaches machine instructions and runs on the Hack computer. The teaching machine and simplified OS are not substitutes for modern architecture or OS study.
 
 #### S2 — Computer architecture and systems programming
+Track: Foundational computer systems
 Status: Core / required; recommended stage: 2; earliest DAG level: 2
 Direct prerequisites (graph): S0, S1
 Direct dependents (graph): M14, S3, S5, S6, S8, S9, S12, S13, A7
@@ -853,6 +871,7 @@ Study in order: CS:APP chapters 1–7: integer/floating point, assembly, registe
 Completion test: Do Data, Bomb, Cache and Malloc labs; add Shell/Proxy labs during S3/S5. Explain cache misses and locality; benchmark naive versus cache-aware matrix traversal. Explain how malloc/free, fragmentation, reachability and mark-and-sweep work; compare tracing collection with deterministic C++ lifetime management.
 
 #### S14 — Modern C++ programming and resource management
+Track: Foundational computer systems
 Status: Core / required; recommended stage: 2; earliest DAG level: 2
 Direct prerequisites (graph): S0
 Direct dependents (graph): S8
@@ -869,6 +888,7 @@ Study in order: Modern types and references → classes and object lifetimes →
 Completion test: Build and test a move-only RAII wrapper, explain unique/shared/weak ownership and cycles, implement a generic algorithm and a threaded program, and diagnose lifetime bugs with sanitizers. Explain deterministic destruction versus tracing garbage collection.
 
 #### S3 — Operating systems and concurrency
+Track: Foundational computer systems
 Status: Core / required; recommended stage: 3; earliest DAG level: 3
 Direct prerequisites (graph): S2, S0
 Direct dependents (graph): S5, S6, S7, S8, S11, A7
@@ -888,6 +908,7 @@ Study in order: Virtualization: processes, syscalls, user/kernel mode, context s
 Completion test: Use OSTEP simulations and projects; write a shell or concurrent bounded queue; explain virtual address translation and deadlock prevention.
 
 #### S5 — Computer networking
+Track: Foundational computer systems
 Status: Core / required; recommended stage: 4; earliest DAG level: 4
 Direct prerequisites (graph): S2, S3
 Direct dependents (graph): S7, S8, E0, E1, E3
@@ -905,6 +926,7 @@ Study in order: Application protocols and DNS/HTTP → transport UDP/TCP, reliab
 Completion test: Build a TCP client/server; use Wireshark to analyze a connection; complete CS144 byte stream, reassembly, TCP labs as time allows.
 
 #### S6 — Database systems and internals
+Track: Foundational computer systems
 Status: Core / required; recommended stage: 4; earliest DAG level: 4
 Direct prerequisites (graph): S2, S3
 Direct dependents (graph): E2
@@ -924,6 +946,7 @@ Study in order: Storage pages, buffer pool, indexes/B-trees, query execution, tr
 Completion test: Implement a small index or buffer pool; explain isolation and query plans.
 
 #### S4 — Data structures and algorithms
+Track: Foundational computer systems
 Status: Core / required; recommended stage: 11; earliest DAG level: 11
 Direct prerequisites (graph): M8, M10
 Direct dependents (graph): S7, S12, S13
@@ -944,6 +967,7 @@ Study in order: Asymptotics → arrays/hashing/heaps/trees → sorting → BFS/D
 Completion test: Complete MIT 6.006 problem sets; implement core algorithms and prove correctness. Maintain unseen coding interview practice throughout.
 
 #### S7 — Distributed systems
+Track: Foundational computer systems
 Status: Core / required; recommended stage: 12; earliest DAG level: 12
 Direct prerequisites (graph): S3, S4, S5
 Direct dependents (graph): A10, E3, E4, E6, E8
@@ -959,6 +983,7 @@ Study in order: Data models, replication, partitioning, consistency, transaction
 Completion test: Complete MapReduce and selected Raft/KV labs, then extend to full lab sequence if possible. Inject network failures and test correctness.
 
 #### S10 — Theory of computation
+Track: Foundational computer systems
 Status: Elective / optional; recommended stage: 30; earliest DAG level: 11
 Direct prerequisites (graph): M8, M10
 Direct dependents (graph): none
@@ -974,6 +999,7 @@ Study in order: Finite automata → regular languages → context-free grammars 
 Completion test: Construct automata/grammars and prove undecidability or NP-completeness for representative problems.
 
 #### S11 — Operating system kernel implementation
+Track: Foundational computer systems
 Status: Elective / optional; recommended stage: 30; earliest DAG level: 4
 Direct prerequisites (graph): S3, S0
 Direct dependents (graph): none
@@ -989,6 +1015,7 @@ Study in order: System calls, traps, page tables, copy-on-write, locks, file sys
 Completion test: Complete syscall and page-table labs, then locking and filesystem work if desired.
 
 #### S12 — Interpreters and compilers
+Track: Foundational computer systems
 Status: Elective / optional; recommended stage: 30; earliest DAG level: 12
 Direct prerequisites (graph): S1, S2, S4
 Direct dependents (graph): none
@@ -1006,6 +1033,7 @@ Study in order: Lexing → parsing → ASTs → scope and evaluation → VM → 
 Completion test: Build an interpreter and compiler component; explain representation and optimization.
 
 #### S13 — Binary analysis and reverse engineering (authorized labs)
+Track: Foundational computer systems
 Status: Elective / optional; recommended stage: 30; earliest DAG level: 12
 Direct prerequisites (graph): S2, S4, S1
 Direct dependents (graph): none
@@ -1021,6 +1049,7 @@ Completion test: Compile and analyze your own toy program and validate a reconst
 ### Shared AI model foundations
 
 #### A0 — Numerical Python, tensors and PyTorch
+Track: Shared AI model foundations
 Status: Core / required; recommended stage: 10; earliest DAG level: 10
 Direct prerequisites (graph): M4, M9
 Direct dependents (graph): A1, A3
@@ -1042,6 +1071,7 @@ Study in order: Arrays, shape/axis, broadcasting, vectorization, matrix operatio
 Completion test: Implement vector/matrix operations, check shapes and compare hand computations to NumPy/PyTorch.
 
 #### A1 — Introductory machine learning
+Track: Shared AI model foundations
 Status: Core / required; recommended stage: 12; earliest DAG level: 12
 Direct prerequisites (graph): M4, M5, M9, M7, M11, A0, M14
 Direct dependents (graph): M16, A2
@@ -1060,6 +1090,7 @@ Study in order: Linear/logistic regression → gradient descent → neural netwo
 Completion test: Complete specialization assessments; implement regression and evaluate a model on held-out data.
 
 #### M16 — Mathematics for machine learning
+Track: Shared AI model foundations
 Status: Core / required; recommended stage: 13; earliest DAG level: 13
 Direct prerequisites (graph): M9, M7, M11, A1
 Direct dependents (graph): A2
@@ -1074,6 +1105,7 @@ Study in order: Ch. 1 introduction; 2 linear algebra; 3 analytic geometry; 4 mat
 Completion test: Derive and implement linear regression, PCA, Gaussian mixture EM and SVM basics; explain the mathematical assumptions and solve unseen exercises. Continue to CS229 and deeper optimization.
 
 #### A2 — Statistical learning and rigorous machine learning
+Track: Shared AI model foundations
 Status: Core / required; recommended stage: 14; earliest DAG level: 14
 Direct prerequisites (graph): A1, M9, M7, M11, M12, M16
 Direct dependents (graph): A3, A12, E0
@@ -1097,6 +1129,7 @@ Study in order: Regression/classification → regularization and resampling → 
 Completion test: Implement linear/logistic regression and k-means; solve CS229 problems; assess held-out predictions and explain bias/variance. ISLP alone does not cover all CS229 theory.
 
 #### A3 — Neural networks and deep learning fundamentals
+Track: Shared AI model foundations
 Status: Core / required; recommended stage: 15; earliest DAG level: 15
 Direct prerequisites (graph): A0, A2, M5, M9, M7, M11, M14
 Direct dependents (graph): A4, A5, A9, A14, A17
@@ -1119,6 +1152,7 @@ Study in order: Perceptrons AND/OR and why XOR fails → nonlinear activations �
 Completion test: Build XOR MLP with two hidden units or more; compute gradients manually; implement scalar automatic differentiation and gradient checks; train and evaluate a classifier without copying solutions. Complete representative exercises throughout the full Prince textbook. Original Micrograd and MLP exercises are retained in A17.
 
 #### A4 — NLP foundations and retrieval concepts
+Track: Shared AI model foundations
 Status: Core / required; recommended stage: 16; earliest DAG level: 16
 Direct prerequisites (graph): A3
 Direct dependents (graph): A5, A6, E2, A17
@@ -1134,6 +1168,7 @@ Study in order: Text processing → TF-IDF/BM25 → word embeddings → tagging 
 Completion test: Build a TF-IDF classifier and a small sequence model; implement a tokenizer; compare sparse/dense retrieval.
 
 #### A17 — Neural networks from scratch — Karpathy Zero to Hero
+Track: Shared AI model foundations
 Status: Core / required; recommended stage: 17; earliest DAG level: 17
 Direct prerequisites (graph): A3, A4
 Direct dependents (graph): A5
@@ -1149,6 +1184,7 @@ Study in order: Follow published lecture order and associated exercises continuo
 Completion test: Implement Micrograd and MLP exercises, all Makemore units, GPT and tokenizer; verify gradients and tensor shapes, train and evaluate language models independently.
 
 #### A5 — Language models and transformers
+Track: Shared AI model foundations
 Status: Core / required; recommended stage: 18; earliest DAG level: 18
 Direct prerequisites (graph): A3, M9, M11, A4, A17
 Direct dependents (graph): A6, A7, A8, A10, A12, E1
@@ -1168,6 +1204,7 @@ Study in order: Tokenization/BPE → embeddings → bigram probabilities, stable
 Completion test: Train tiny GPT from scratch; verify tensor shapes, causal masks and loss; implement temperature/top-k sampling, compare training/validation performance; complete fine-tuning exercise.
 
 #### A6 — Modern transformer architectures
+Track: Shared AI model foundations
 Status: Core / required; recommended stage: 19; earliest DAG level: 19
 Direct prerequisites (graph): A5, A4
 Direct dependents (graph): A7, A11, A13, A14, A15, A16, E5
@@ -1197,6 +1234,7 @@ Completion test: Implement a small BERT-like masked-token model, encoder-decoder
 ### AI application engineering
 
 #### E0 — Production classical ML and ML lifecycle
+Track: AI application engineering
 Status: Core / required; recommended stage: 20; earliest DAG level: 15
 Direct prerequisites (graph): A2, S5
 Direct dependents (graph): E6
@@ -1212,6 +1250,7 @@ Study in order: Problem definition → data and feature pipelines → experiment
 Completion test: Build an ML pipeline with reproducible experiment tracking and a simulated drift alert.
 
 #### E1 — Applied AI product engineering
+Track: AI application engineering
 Status: Core / required; recommended stage: 20; earliest DAG level: 19
 Direct prerequisites (graph): A5, S5
 Direct dependents (graph): E2, E3
@@ -1237,6 +1276,7 @@ Study in order: Foundation-model APIs → model selection → prompt/context eng
 Completion test: Deploy a model-backed application with a test/evaluation set.
 
 #### E2 — Retrieval-augmented generation and search
+Track: AI application engineering
 Status: Core / required; recommended stage: 21; earliest DAG level: 20
 Direct prerequisites (graph): E1, A4, S6
 Direct dependents (graph): E4
@@ -1254,6 +1294,7 @@ Study in order: Documents → chunking → embeddings/indexing → BM25/dense/hy
 Completion test: Deploy a RAG service; create a labeled query set, measure retrieval/answer quality, latency and cost.
 
 #### E3 — Tool calling, MCP and agent protocols
+Track: AI application engineering
 Status: Core / required; recommended stage: 21; earliest DAG level: 20
 Direct prerequisites (graph): E1, S5, S7
 Direct dependents (graph): E4
@@ -1273,6 +1314,7 @@ Study in order: Tool schema → structured arguments → validation and executio
 Completion test: Build a read-only MCP server and client, validate schemas and authorization, test failure/cancellation and least privilege.
 
 #### E4 — Agent engineering and reliable runtimes
+Track: AI application engineering
 Status: Core / required; recommended stage: 22; earliest DAG level: 21
 Direct prerequisites (graph): E2, E3, S7
 Direct dependents (graph): E5, E6, E7, E9
@@ -1292,6 +1334,7 @@ Study in order: Minimal loop → deterministic workflows → planning → memory
 Completion test: Implement agent loop and durable checkpointing; use harmless mock tools, evaluate task success and refusals, test prompt-injection defense and stop conditions.
 
 #### E5 — AI evaluation, security, ethics and alignment
+Track: AI application engineering
 Status: Core / required; recommended stage: 23; earliest DAG level: 22
 Direct prerequisites (graph): E4, A6
 Direct dependents (graph): E7, E9, E10
@@ -1311,6 +1354,7 @@ Study in order: Evaluation dataset → model/application/agent metrics → calib
 Completion test: Build an eval harness and safety gate; measure false positives/negatives using benign fixtures, document limitations and rollback.
 
 #### E6 — AI production infrastructure, gateways and observability
+Track: AI application engineering
 Status: Core / required; recommended stage: 23; earliest DAG level: 22
 Direct prerequisites (graph): E0, E4, A7, S7
 Direct dependents (graph): E7, E10
@@ -1330,6 +1374,7 @@ Study in order: Hosted/self-hosted choice → gateway and policy → caching/rou
 Completion test: Deploy a model gateway with rate limits, tracing, tenant-level cost attribution and canary rollback; benchmark mock/open-model endpoints.
 
 #### E7 — Bounded autonomous systems
+Track: AI application engineering
 Status: Core / required; recommended stage: 24; earliest DAG level: 23
 Direct prerequisites (graph): E4, E5, E6
 Direct dependents (graph): E8
@@ -1343,6 +1388,7 @@ Study in order: Long-horizon evaluation → durable jobs → bounded plans → p
 Completion test: Build a bounded task runner in a sandbox with explicit approval and rollback; demonstrate it stops on timeout/budget or untrusted instructions.
 
 #### E8 — Multi-agent systems and orchestration
+Track: AI application engineering
 Status: Core / required; recommended stage: 25; earliest DAG level: 24
 Direct prerequisites (graph): E7, S7
 Direct dependents (graph): E10
@@ -1358,6 +1404,7 @@ Completion test: Compare single-agent vs multi-agent on bounded benchmark tasks;
 ### AI inference engineering
 
 #### S8 — Parallel computing and programming
+Track: AI inference engineering
 Status: Core / required; recommended stage: 20; earliest DAG level: 5
 Direct prerequisites (graph): S0, S2, S3, S5, S14
 Direct dependents (graph): S9, A10
@@ -1375,6 +1422,7 @@ Study in order: Speedup and Amdahl’s law → task/data parallelism → threads
 Completion test: Implement serial and threaded reduction, OpenMP matrix operation and MPI reduction; measure scaling and explain bottlenecks.
 
 #### A7 — LLM inference and serving
+Track: AI inference engineering
 Status: Core / required; recommended stage: 20; earliest DAG level: 20
 Direct prerequisites (graph): A5, S2, S3, A6
 Direct dependents (graph): A8, A10, A12, E6
@@ -1401,6 +1449,7 @@ Study in order: Autoregressive generation → prefill/decode → KV cache → st
 Completion test: Add cache to tiny GPT; test cached/uncached logits; serve an open-weight model with vLLM, compare batching/quantization configurations and benchmark latency/throughput.
 
 #### S9 — GPU architecture and CUDA programming
+Track: AI inference engineering
 Status: Core / required; recommended stage: 21; earliest DAG level: 10
 Direct prerequisites (graph): S8, S2, M9
 Direct dependents (graph): A8, A10
@@ -1421,6 +1470,7 @@ Completion test: Implement vector add, naive and tiled matmul, parallel reductio
 ### Advanced AI model and systems engineering
 
 #### A8 — GPU kernels and inference performance
+Track: Advanced AI model and systems engineering
 Status: Core / required; recommended stage: 26; earliest DAG level: 21
 Direct prerequisites (graph): S9, A5, A7
 Direct dependents (graph): A12
@@ -1443,6 +1493,7 @@ Study in order: Roofline and arithmetic intensity, tensor cores/precision, profi
 Completion test: Triton vector add → fused softmax → matrix multiply → fused attention; compare against PyTorch and explain measured bottlenecks.
 
 #### A10 — Distributed ML training and inference
+Track: Advanced AI model and systems engineering
 Status: Core / required; recommended stage: 26; earliest DAG level: 21
 Direct prerequisites (graph): S7, S8, S9, A5, A7
 Direct dependents (graph): A11, A12
@@ -1465,6 +1516,7 @@ Study in order: Data parallelism, collective communication/AllReduce → tensor/
 Completion test: Train a small model with DDP; compare single versus multi-device scaling; experiment with FSDP or tensor-parallel serving. Explain bandwidth, memory and reliability tradeoffs.
 
 #### A11 — LLM pretraining, fine-tuning and post-training
+Track: Advanced AI model and systems engineering
 Status: Core / required; recommended stage: 28; earliest DAG level: 22
 Direct prerequisites (graph): A6, A9, A10
 Direct dependents (graph): A12
@@ -1486,6 +1538,7 @@ Study in order: Data provenance/dedup → BPE and batching → pretraining → v
 Completion test: Train a tiny GPT and perform SFT and DPO on safe toy data; compare held-out loss and preference metrics; checkpoint/resume.
 
 #### A12 — Language modeling from scratch — capstone
+Track: Advanced AI model and systems engineering
 Status: Core / required; recommended stage: 29; earliest DAG level: 23
 Direct prerequisites (graph): A5, A2, A7, A8, A10, A11
 Direct dependents (graph): E10
@@ -1507,6 +1560,7 @@ Study in order: Model architectures and tokenization → compute/memory accounti
 Completion test: Complete all five Spring 2025 assignments in published order: 1 Basics, 2 Systems, 3 Scaling, 4 Data and 5 Alignment/reasoning. Full assignments may need rented GPUs and substantial extra study time; use CPU/small-model correctness tests first.
 
 #### E10 — Integrated AI engineering project portfolio
+Track: Advanced AI model and systems engineering
 Status: Core / required; recommended stage: 35; earliest DAG level: 25
 Direct prerequisites (graph): E6, E8, E9, A12, E5
 Direct dependents (graph): none
@@ -1522,6 +1576,7 @@ Completion test: Deliver reproducible code, tests, evaluation dataset, SLO dashb
 ### Advanced mathematical mastery
 
 #### M13 — Information theory for machine learning
+Track: Advanced mathematical mastery
 Status: Required later mastery; recommended stage: 30; earliest DAG level: 12
 Direct prerequisites (graph): M11, M9
 Direct dependents (graph): none
@@ -1537,6 +1592,7 @@ Study in order: Self-information → entropy → cross-entropy → KL divergence
 Completion test: Compute entropy and KL for small distributions; implement cross-entropy and perplexity and compare with a library.
 
 #### M17 — Mathematical optimization
+Track: Advanced mathematical mastery
 Status: Required later mastery; recommended stage: 30; earliest DAG level: 10
 Direct prerequisites (graph): M9, M7
 Direct dependents (graph): none
@@ -1554,6 +1610,7 @@ Study in order: Convex sets/functions → optimality → gradient/Newton methods
 Completion test: Derive gradients; implement descent and compare convergence on convex problems.
 
 #### M19 — Complex numbers and Fourier methods for AI
+Track: Advanced mathematical mastery
 Status: Elective / optional; recommended stage: 30; earliest DAG level: 10
 Direct prerequisites (graph): M7, M9
 Direct dependents (graph): none
@@ -1571,6 +1628,7 @@ Study in order: Complex exponentials → Euler identity → Fourier series → d
 Completion test: Implement a DFT and compare FFT; reconstruct a signal and inspect its spectrum.
 
 #### M20 — Ordinary differential equations
+Track: Advanced mathematical mastery
 Status: Elective / optional; recommended stage: 30; earliest DAG level: 10
 Direct prerequisites (graph): M6, M9
 Direct dependents (graph): M24
@@ -1586,6 +1644,7 @@ Study in order: First-order ODEs → linear systems → stability → transforms
 Completion test: Solve representative ODEs and systems, verify solutions.
 
 #### M21 — Abstract algebra
+Track: Advanced mathematical mastery
 Status: Elective / optional; recommended stage: 30; earliest DAG level: 9
 Direct prerequisites (graph): M8
 Direct dependents (graph): none
@@ -1602,6 +1661,7 @@ Study in order: Groups → subgroups → homomorphisms → rings and fields.
 Completion test: Prove group properties and work with quotient structures.
 
 #### M22 — Real analysis
+Track: Advanced mathematical mastery
 Status: Elective / optional; recommended stage: 30; earliest DAG level: 9
 Direct prerequisites (graph): M8, M6
 Direct dependents (graph): none
@@ -1618,6 +1678,7 @@ Study in order: Completeness → convergence → continuity → differentiabilit
 Completion test: Write epsilon-based proofs and convergence arguments.
 
 #### M23 — Complex analysis
+Track: Advanced mathematical mastery
 Status: Elective / optional; recommended stage: 30; earliest DAG level: 8
 Direct prerequisites (graph): M6, M7
 Direct dependents (graph): none
@@ -1634,6 +1695,7 @@ Study in order: Complex numbers → analytic functions → contour integrals →
 Completion test: Evaluate contour integrals and explain Cauchy’s theorem.
 
 #### M25 — Linear algebra II — proof-based
+Track: Advanced mathematical mastery
 Status: Elective / optional; recommended stage: 30; earliest DAG level: 10
 Direct prerequisites (graph): M8, M9
 Direct dependents (graph): none
@@ -1648,6 +1710,7 @@ Study in order: Vector spaces over fields → linear maps → invariant subspace
 Completion test: Prove rank-nullity, orthogonality of eigenvectors for self-adjoint operators and spectral-theorem-related results.
 
 #### M24 — Partial differential equations
+Track: Advanced mathematical mastery
 Status: Elective / optional; recommended stage: 31; earliest DAG level: 11
 Direct prerequisites (graph): M20, M7
 Direct dependents (graph): none
@@ -1666,6 +1729,7 @@ Completion test: Solve a standard boundary-value problem and interpret the solut
 ### Reinforcement learning mastery
 
 #### M15 — Stochastic processes for AI
+Track: Reinforcement learning mastery
 Status: Core / required; recommended stage: 26; earliest DAG level: 12
 Direct prerequisites (graph): M11
 Direct dependents (graph): A9
@@ -1681,6 +1745,7 @@ Study in order: Random processes → transition matrices → Markov property →
 Completion test: Simulate and analyze a Markov chain; solve a stationary distribution and explain its use in MDPs.
 
 #### A9 — Reinforcement learning
+Track: Reinforcement learning mastery
 Status: Core / required; recommended stage: 27; earliest DAG level: 16
 Direct prerequisites (graph): A3, M15
 Direct dependents (graph): A11
@@ -1702,6 +1767,7 @@ Completion test: Train tabular Q-learning and a policy-gradient agent in a toy e
 ### Specialized AI architectures
 
 #### A13 — Computer vision
+Track: Specialized AI architectures
 Status: Core / required; recommended stage: 30; earliest DAG level: 20
 Direct prerequisites (graph): A6
 Direct dependents (graph): A14, A16
@@ -1717,6 +1783,7 @@ Study in order: Images → convolution/CNNs → classification/transfer → obje
 Completion test: Train and evaluate a vision classifier and detection or segmentation pipeline; compare CNN and ViT.
 
 #### A14 — Generative models and diffusion
+Track: Specialized AI architectures
 Status: Core / required; recommended stage: 31; earliest DAG level: 21
 Direct prerequisites (graph): A3, A6, A13
 Direct dependents (graph): A15, A16
@@ -1732,6 +1799,7 @@ Study in order: Generative taxonomy → AE/VAE → GANs → diffusion and score 
 Completion test: Train small VAE and toy diffusion model; compare generative samples using appropriate evaluation; no large image model training required.
 
 #### A15 — Speech and audio AI
+Track: Specialized AI architectures
 Status: Core / required; recommended stage: 32; earliest DAG level: 22
 Direct prerequisites (graph): A6, A14
 Direct dependents (graph): A16
@@ -1747,6 +1815,7 @@ Study in order: Waveforms/FFT → spectrograms/mel → classification → ASR/Wh
 Completion test: Build an ASR-to-TTS pipeline on your own or consented/public audio; measure word error rate and latency.
 
 #### A16 — Multimodal AI architectures
+Track: Specialized AI architectures
 Status: Core / required; recommended stage: 33; earliest DAG level: 23
 Direct prerequisites (graph): A13, A14, A15, A6
 Direct dependents (graph): E9
@@ -1764,6 +1833,7 @@ Study in order: Vision encoder → contrastive pretraining → modality bridge/p
 Completion test: Connect a small vision encoder to a language model or use a pretrained VLM; compare text-only vs multimodal QA on a public benchmark.
 
 #### E9 — Multimodal application and agent integration
+Track: Specialized AI architectures
 Status: Core / required; recommended stage: 34; earliest DAG level: 24
 Direct prerequisites (graph): A16, E4, E5
 Direct dependents (graph): E10
