@@ -251,8 +251,8 @@ Build mathematics and computer systems in parallel; start model subjects as thei
 #### Stage 14 — parallel group
 - A2: Statistical learning and rigorous machine learning (Shared AI model foundations; Core / required)
   Complete first: Introductory machine learning (stage 12); Linear algebra I — computational (stage 9); Calculus III — multivariable calculus (stage 7); Probability theory (stage 11); Mathematical statistics (stage 12); Mathematics for machine learning (stage 13)
-  - P1 Primary · Stanford CS229 — Machine Learning (Stanford Engineering Everywhere archive) [R095] — Complete core archived lecture notes and problem sets: supervised, generative, kernels/SVM, learning theory, unsupervised/EM/PCA.
-  - P2 Required companion · Gareth James, Daniela Witten, Trevor Hastie, Robert Tibshirani & Jonathan Taylor — An Introduction to Statistical Learning: with Applications in Python [R093] — Read selected chapters on statistical learning, regression, classification, resampling, regularization, trees, SVM and unsupervised learning; do representative Python labs.
+  - P1 Primary · Stanford CS229 — Machine Learning, Summer 2019 (Anand Avati) [R095] — Complete all 21 recorded lectures in order, read the corresponding assigned notes, and independently solve all three matching problem sets (written and programming work). Links in order: video playlist, official syllabus/notes, problem sets, solutions for checking after attempting, complete community archive (including notes). The official syllabus also lists two wrap-up/review sessions beyond the recorded series. No separate required textbook for this self-study course.
+  - P2 Required companion · Gareth James, Daniela Witten, Trevor Hastie, Robert Tibshirani & Jonathan Taylor — An Introduction to Statistical Learning: with Applications in Python [R093] — Selected chapters 2–6, 8–9 and 12 on statistical learning, regression/classification, resampling, regularization, trees/ensembles, SVM and unsupervised learning; representative Python labs. Our applied companion, not an official required CS229 textbook. Use topic-aligned readings/labs alongside the primary course; not a full-book requirement or complete CS229 substitute.
   - P2 Required companion · AI Engineering from Scratch — Phase 01: Math foundations [R140] — Lesson 10: PCA, t-SNE, UMAP; compare dimensionality reduction.
   - P2 Required companion · AI Engineering from Scratch — Phase 02: ML fundamentals [R141] — Lessons 08–12, 15–18: feature selection, evaluation, bias/variance, ensembles, tuning, time series, anomaly detection and class imbalance.
 
@@ -1111,9 +1111,13 @@ Direct prerequisites (graph): A1, M9, M7, M11, M12, M16
 Direct dependents (graph): A3, A12, E0
 Before starting (syllabus): Complete A1, M9, M7, M11, M12 and M16.
 Resources and assigned scope:
-- P1 Primary · Stanford CS229 — Machine Learning (Stanford Engineering Everywhere archive) [R095] — Complete core archived lecture notes and problem sets: supervised, generative, kernels/SVM, learning theory, unsupervised/EM/PCA.
-  Resource URL: https://see.stanford.edu/Course/CS229
-- P2 Required companion · Gareth James, Daniela Witten, Trevor Hastie, Robert Tibshirani & Jonathan Taylor — An Introduction to Statistical Learning: with Applications in Python [R093] — Read selected chapters on statistical learning, regression, classification, resampling, regularization, trees, SVM and unsupervised learning; do representative Python labs.
+- P1 Primary · Stanford CS229 — Machine Learning, Summer 2019 (Anand Avati) [R095] — Complete all 21 recorded lectures in order, read the corresponding assigned notes, and independently solve all three matching problem sets (written and programming work). Links in order: video playlist, official syllabus/notes, problem sets, solutions for checking after attempting, complete community archive (including notes). The official syllabus also lists two wrap-up/review sessions beyond the recorded series. No separate required textbook for this self-study course.
+  Resource URL: https://www.youtube.com/playlist?list=PLoROMvodv4rNH7qL6-efu_q2_bPuy0adh
+  Resource URL: https://cs229.stanford.edu/syllabus-summer2019.html
+  Resource URL: https://github.com/maxim5/cs229-2019-summer/tree/master/problem-sets
+  Resource URL: https://github.com/maxim5/cs229-2019-summer/tree/master/problem-sets-solutions
+  Resource URL: https://github.com/maxim5/cs229-2019-summer
+- P2 Required companion · Gareth James, Daniela Witten, Trevor Hastie, Robert Tibshirani & Jonathan Taylor — An Introduction to Statistical Learning: with Applications in Python [R093] — Selected chapters 2–6, 8–9 and 12 on statistical learning, regression/classification, resampling, regularization, trees/ensembles, SVM and unsupervised learning; representative Python labs. Our applied companion, not an official required CS229 textbook. Use topic-aligned readings/labs alongside the primary course; not a full-book requirement or complete CS229 substitute.
   Resource URL: https://www.statlearning.com/
 - P2 Required companion · AI Engineering from Scratch — Phase 01: Math foundations [R140] — Lesson 10: PCA, t-SNE, UMAP; compare dimensionality reduction.
   Resource URL: https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/01-math-foundations
@@ -1121,12 +1125,28 @@ Resources and assigned scope:
   Resource URL: https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/02-ml-fundamentals
 - P4 Supplemental · Statistical Learning with Python — companion online course [R094] — Optional guided version of the book.
   Resource URL: https://www.statlearning.com/online-courses
+- P4 Supplemental · Stanford Engineering Everywhere CS229 archive [R198] — Older complete course, notes and assignments for alternative explanations; do not repeat the full course.
+  Resource URL: https://see.stanford.edu/Course/CS229
+- P4 Supplemental · Stanford CS229 Autumn 2018 [R199] — Lecture 9 (decision trees and ensembles) for additional classical ML breadth; lectures 16–19 for MDPs, control (LQR/LQG), Q-learning, function approximation, policy search and REINFORCE if desired. Full RL mastery remains in A9; do not require a second full CS229. Links: video playlist, syllabus/notes, matching community archive.
+  Resource URL: https://www.youtube.com/playlist?list=PLoROMvodv4rMiGQp3WXShtMGgzqpfVfbU
+  Resource URL: https://cs229.stanford.edu/syllabus-autumn2018.html
+  Resource URL: https://github.com/maxim5/cs229-2018-autumn
+- P4 Supplemental · Stanford CS229 Spring 2022 [R200] — Targeted modern additions: lecture 10 and notes §§8.2, 9.2 for double descent and implicit regularization; lecture 16 and chapter 14 for self-supervised learning/foundation models. Consult other sections as alternate explanations. Links: playlist, consolidated notes, course site. Matching public problem sets not verified; no second full course required.
+  Resource URL: https://www.youtube.com/playlist?list=PLoROMvodv4rNyWOpJg_Yh4NSqI4Z4vOYy
+  Resource URL: https://cs229.stanford.edu/lectures-spring2022/main_notes.pdf
+  Resource URL: https://cs229.stanford.edu/syllabus-spring2022.html
+- P4 Supplemental · Hastie, Tibshirani & Friedman — The Elements of Statistical Learning [R201] — Historically recommended CS229 reference for deeper statistical methods and theory, not mandatory reading. ISLP is its more accessible related applied text.
+  Resource URL: https://hastie.su.domains/ElemStatLearn/
+- P4 Supplemental · Stanford CS229 Spring 2026 [R202] — Optional later reference on diffusion, foundation models, representation learning, transformers and LLM reasoning; substantial overlap with Prince, Raschka, modern architectures, application and advanced training subjects. Links: course site, first recorded lecture, consolidated notes (live document may change). Official assignments restricted to Stanford affiliates; no requirement to complete this edition.
+  Resource URL: https://cs229.stanford.edu/index.html-spr26
+  Resource URL: https://www.youtube.com/watch?v=DATnpGoGhM8
+  Resource URL: https://cs229.stanford.edu/main_notes.pdf
 - P5 Advanced extension · Ian Goodfellow, Yoshua Bengio & Aaron Courville — Deep Learning [R101] — Deep learning theory later; not a classical ML replacement.
   Resource URL: https://www.deeplearningbook.org/
-Topics covered: Regression and classification; Regularization and resampling; Bias and variance; Feature selection and tuning; Trees and ensembles; SVM and kernels; Clustering, PCA, t-SNE and UMAP; Likelihood and generative models; Expectation maximization; Learning theory; Time series, anomaly detection and class imbalance
-Coverage / required combination: Ng → selected ISLP chapters/labs → CS229 notes and problem sets (can pair topics). ISLP adds practical statistics; CS229 adds math/theory. Complete M16 before starting this subject; ISLP is selective, while M16 is a full-book assignment.
-Study in order: Regression/classification → regularization and resampling → trees/ensembles → SVM → unsupervised clustering/PCA → likelihood, generative models and EM via CS229.
-Completion test: Implement linear/logistic regression and k-means; solve CS229 problems; assess held-out predictions and explain bias/variance. ISLP alone does not cover all CS229 theory.
+Topics covered: Regression and classification; Regularization and resampling; Bias and variance; Feature selection and tuning; Trees and ensembles; SVM and kernels; Clustering, PCA, t-SNE and UMAP; Likelihood and generative models; Expectation maximization; Learning theory; Time series, anomaly detection and class imbalance; Exponential family and generalized linear models; Gaussian processes and Bayesian regression; Gaussian mixtures, factor analysis and ICA; Maximum entropy, KL divergence and calibration; Variational inference and VAEs; Introductory MDPs, value and policy iteration; Empirical risk minimization and uniform convergence
+Coverage / required combination: Complete Mathematics for Machine Learning first. CS229 Summer 2019 is the coherent primary course: watch each lecture, read its assigned notes, then attempt the associated problem set independently before consulting solutions. The notes are teaching documents, not only slides. ISLP is an independently selected applied companion, not the official CS229 textbook. It is useful for regression, classification, model selection, trees, SVM and clustering but insufficient for full GLM derivations, learning theory, Gaussian mixtures/EM, factor analysis, ICA, Gaussian processes, variational inference and RL/control. Use CS229 notes/alternate lectures, Mathematics for Machine Learning and optional ESL as needed. Complete the ten existing AI Engineering from Scratch lessons after the relevant primary topics; these are self-contained practical lessons, not Goodfellow-based assignments. Goodfellow remains an optional deep-learning extension; Prince is the required modern deep-learning textbook.
+Study in order: Follow Summer 2019 in published lecture order: 1–3 mathematical review; 4–9 supervised learning and Gaussian processes; 10–11 deep learning; 12–13 learning theory; 14–15 introductory RL; 16–18 unsupervised learning (lecture 16 K-means, GMM, EM; 17 EM/factor analysis; 18 PCA/ICA); 19–21 maximum entropy/KL, variational inference/VAE and evaluation. Complete matching problem sets and topic-aligned ISLP labs. After the primary course, finish remaining ISLP and repository assignments. Use targeted 2018/2022 supplements when useful; 2026 material can wait until corresponding later subjects.
+Completion test: Complete all 21 recordings and assigned notes, independently attempt all three matching written/programming problem sets, implement linear/logistic regression and K-means, assess held-out predictions and explain bias/variance. Complete assigned ISLP labs and ten AI Engineering from Scratch lessons. Solutions are for checking, not a substitute for solving.
 
 #### A3 — Neural networks and deep learning fundamentals
 Track: Shared AI model foundations
@@ -1943,7 +1963,7 @@ Completion test: Build multimodal document QA or consented voice assistant with 
 - R092 Andrew Ng / DeepLearning.AI & Stanford Online — Machine Learning Specialization (Course) — https://www.deeplearning.ai/specializations/machine-learning
 - R093 Gareth James, Daniela Witten, Trevor Hastie, Robert Tibshirani & Jonathan Taylor — An Introduction to Statistical Learning: with Applications in Python (Textbook) — https://www.statlearning.com/
 - R094 Statistical Learning with Python — companion online course (Course) — https://www.statlearning.com/online-courses
-- R095 Stanford CS229 — Machine Learning (Stanford Engineering Everywhere archive) (Course) — https://see.stanford.edu/Course/CS229
+- R095 Stanford CS229 — Machine Learning, Summer 2019 (Anand Avati) (Course) — https://www.youtube.com/playlist?list=PLoROMvodv4rNH7qL6-efu_q2_bPuy0adh ; https://cs229.stanford.edu/syllabus-summer2019.html ; https://github.com/maxim5/cs229-2019-summer/tree/master/problem-sets ; https://github.com/maxim5/cs229-2019-summer/tree/master/problem-sets-solutions ; https://github.com/maxim5/cs229-2019-summer
 - R096 Simon J. D. Prince — Understanding Deep Learning (2023) (Textbook) — https://udlbook.github.io/udlbook/
 - R097 Andrej Karpathy — Neural Networks: Zero to Hero (Video course) — https://karpathy.ai/zero-to-hero.html
 - R098 Neural Networks: Zero to Hero — notebooks and exercises (Code/labs) — https://github.com/karpathy/nn-zero-to-hero
@@ -2046,6 +2066,11 @@ Completion test: Build multimodal document QA or consented voice assistant with 
 - R195 Google — Site Reliability Engineering (Textbook / online book) — https://sre.google/books/
 - R196 Bjarne Stroustrup — A Tour of C++, 3rd ed. (Textbook) — https://www.stroustrup.com/tour3.html
 - R197 Stanford CS106L — Standard C++ Programming, Fall 2025 archive (Course) — https://web.stanford.edu/class/archive/cs/cs106l/cs106l.1262/
+- R198 Stanford CS229 — Machine Learning (Stanford Engineering Everywhere archive) (Course) — https://see.stanford.edu/Course/CS229
+- R199 Stanford CS229 — Machine Learning, Autumn 2018 (Course) — https://www.youtube.com/playlist?list=PLoROMvodv4rMiGQp3WXShtMGgzqpfVfbU ; https://cs229.stanford.edu/syllabus-autumn2018.html ; https://github.com/maxim5/cs229-2018-autumn
+- R200 Stanford CS229 — Machine Learning, Spring 2022 (Course) — https://www.youtube.com/playlist?list=PLoROMvodv4rNyWOpJg_Yh4NSqI4Z4vOYy ; https://cs229.stanford.edu/lectures-spring2022/main_notes.pdf ; https://cs229.stanford.edu/syllabus-spring2022.html
+- R201 Trevor Hastie, Robert Tibshirani & Jerome Friedman — The Elements of Statistical Learning, 2nd ed. (Textbook) — https://hastie.su.domains/ElemStatLearn/
+- R202 Stanford CS229 — Machine Learning, Spring 2026 (Course) — https://cs229.stanford.edu/index.html-spr26 ; https://www.youtube.com/watch?v=DATnpGoGhM8 ; https://cs229.stanford.edu/main_notes.pdf
 
 ## Source lesson mapping and study method
 SOURCE GUIDEAI Engineering from Scratch — Lesson Mapping & Books
