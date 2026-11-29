@@ -41,6 +41,11 @@
       "color": "#527c39"
     },
     {
+      "id": "systemsplus",
+      "name": "Advanced computer systems mastery",
+      "color": "#426b80"
+    },
+    {
       "id": "rl",
       "name": "Reinforcement learning mastery",
       "color": "#ad386b"
@@ -1715,7 +1720,8 @@
         "S9",
         "S12",
         "S13",
-        "A7"
+        "A7",
+        "S15"
       ],
       "level": 2,
       "phase": "foundation"
@@ -1784,7 +1790,8 @@
         "S7",
         "S8",
         "S11",
-        "A7"
+        "A7",
+        "S16"
       ],
       "level": 3,
       "phase": "foundation"
@@ -2078,7 +2085,8 @@
       "stage": 20,
       "dependents": [
         "S9",
-        "A10"
+        "A10",
+        "S20"
       ],
       "level": 5,
       "phase": "professional"
@@ -2182,7 +2190,9 @@
       ],
       "caption": "Finite automata · Regular languages · Context-free grammars · Turing machines",
       "stage": 30,
-      "dependents": [],
+      "dependents": [
+        "S18"
+      ],
       "level": 11,
       "phase": "mastery"
     },
@@ -2231,54 +2241,48 @@
     },
     {
       "id": "S12",
-      "name": "Interpreters and compilers",
-      "track": "systems",
+      "name": "Interpreters and language implementation",
+      "track": "systemsplus",
       "status": "Elective / optional",
       "prereqs": [
         "S1",
         "S2",
         "S4"
       ],
-      "before": "S1 (both Nand2Tetris parts), S2, S4; S10 automata useful, not required for Crafting Interpreters.",
+      "before": "Complete computer construction, computer architecture/systems programming and algorithms; refresh C and Java as needed.",
       "resources": [
         {
           "priority": "P1",
-          "text": "Primary · Robert Nystrom — Crafting Interpreters [R084] — Build tree-walk interpreter and bytecode VM.",
+          "text": "Primary · Robert Nystrom — Crafting Interpreters [R084] — Complete the entire book in order, including both implementations of Lox and representative challenges.",
           "urls": [
             "https://craftinginterpreters.com/"
           ]
         },
         {
           "priority": "P2",
-          "text": "Required companion · Stanford CS143 — Compilers [R085] — Selected compiler modules and labs: parsing, IR, optimization, codegen.",
-          "urls": [
-            "https://web.stanford.edu/class/cs143/"
-          ]
-        },
-        {
-          "priority": "P5",
-          "text": "Advanced extension · Alfred Aho, Monica Lam, Ravi Sethi & Jeffrey Ullman — Compilers: Principles, Techniques, and Tools, 2nd ed. [R086] — Formal compiler reference; later MLIR/Triton compiler internals.",
-          "urls": [
-            "https://books.google.com/books?q=Alfred+Aho%2C+Monica+Lam%2C+Ravi+Sethi+%26+Jeffrey+Ullman+%E2%80%94+Compilers%3A+Principles%2C+Techniques%2C+and+Tools%2C+2nd+ed."
-          ]
+          "text": "Required practical work · Build and test jlox in Java and clox in C, including closures, object model, garbage collection and bytecode execution. Extend both or one implementation with an independently designed language feature.",
+          "urls": []
         }
       ],
-      "coverage": "Build on the compiler and VM already implemented in S1; do not repeat Nand2Tetris Part II. Core interpreter work and compiler course complement each other; advanced elective for ML runtime specialization.",
-      "order": "Lexing → parsing → ASTs → scope and evaluation → VM → IR → optimization/code generation.",
-      "test": "Build an interpreter and compiler component; explain representation and optimization.",
+      "coverage": "Nand2Tetris introduces language translation; this is deeper language and runtime implementation, not a native optimizing compiler. Follow the book's integrated explanations and code; implement independently, using book code/tests as reference. The existing CS143 and Dragon Book material moves to Compiler Theory and Native Code Generation.",
+      "order": "Tree-walking interpreter → bytecode compiler and VM → GC and runtime optimization → independent extension.",
+      "test": "Demonstrate working interpreters and tests, implement a feature independently, and explain scoping, closure capture, bytecode execution and GC invariants.",
       "topics": [
-        "Lexing and parsing",
-        "Abstract syntax trees",
-        "Scope and evaluation",
-        "Tree-walk interpreter",
-        "Bytecode virtual machine",
-        "Object representation and garbage collection",
-        "Intermediate representation",
-        "Optimization and code generation"
+        "Lexical analysis and recursive-descent parsing",
+        "Abstract syntax trees and evaluation",
+        "Static scope and resolution",
+        "Closures, functions and classes",
+        "Java tree-walking interpreter",
+        "C bytecode compiler and virtual machine",
+        "Stack frames and object representation",
+        "Mark-and-sweep garbage collection",
+        "Runtime optimization and testing"
       ],
-      "caption": "Lexing and parsing · Abstract syntax trees · Scope and evaluation · Tree-walk interpreter",
+      "caption": "Lexical analysis and recursive-descent parsing · Abstract syntax trees and evaluation · Static scope and resolution · Closures, functions and classes",
       "stage": 30,
-      "dependents": [],
+      "dependents": [
+        "S18"
+      ],
       "level": 12,
       "phase": "mastery"
     },
@@ -4263,10 +4267,372 @@
       "caption": "RAII · Ownership · Smart pointers · Move semantics · Templates · Concurrency",
       "stage": 2,
       "dependents": [
-        "S8"
+        "S8",
+        "S17",
+        "S19"
       ],
       "level": 2,
       "phase": "foundation"
+    },
+    {
+      "id": "S15",
+      "name": "Advanced computer architecture and microarchitecture",
+      "track": "systemsplus",
+      "status": "Elective / optional",
+      "prereqs": [
+        "S2"
+      ],
+      "before": "Complete Computer Architecture and Systems Programming; no AI or GPU specialization required.",
+      "resources": [
+        {
+          "priority": "P1",
+          "text": "Primary · John L. Hennessy & David A. Patterson — Computer Architecture: A Quantitative Approach, 6th ed. [R203] — Read the complete sixth-edition main text in published order with representative quantitative exercises; use appendices for needed background.",
+          "urls": [
+            "https://shop.elsevier.com/books/computer-architecture/hennessy/978-0-12-811905-1"
+          ]
+        },
+        {
+          "priority": "P2",
+          "text": "Required companion · MIT 6.823 — Computer System Architecture, Fall 2005 [R204] — Study public lecture notes and problem sets on ISA, pipelines/hazards, out-of-order execution, memory hierarchy and vector/thread parallelism. Older course examples complement the newer textbook; no matched full video series assumed.",
+          "urls": [
+            "https://ocw.mit.edu/courses/6-823-computer-system-architecture-fall-2005/"
+          ]
+        },
+        {
+          "priority": "P2",
+          "text": "Required practical work · Compile simple C/C++ loops for x86-64 and AArch64 with compiler target flags; compare instructions, calling conventions and vectorization. Model pipeline hazards and cache effects; evaluate throughput, latency and branch behavior with controlled experiments.",
+          "urls": []
+        }
+      ],
+      "coverage": "Build on CS:APP and introductory Patterson/Hennessy. Separate ISA guarantees from implementation details; the MIT archive is a problem-solving companion, not a matching textbook edition. Read architecture manuals when a platform-specific question arises.",
+      "order": "Quantitative principles → memory hierarchy → instruction-level parallelism → vector/data parallelism → multicore/request-level parallelism and domain-specific architectures.",
+      "test": "Explain an instruction's execution, model throughput and cache behavior, and compare generated assembly across ISAs without conflating ISA with microarchitecture.",
+      "topics": [
+        "ISA design, RISC/CISC, encoding and addressing",
+        "Quantitative performance and energy tradeoffs",
+        "Pipelines, superscalar and out-of-order execution",
+        "Register renaming and speculation",
+        "Branch prediction and instruction-level parallelism",
+        "Cache hierarchies, prefetching and memory bandwidth",
+        "Vector, SIMD and multicore architectures",
+        "Thread-level and request-level parallelism",
+        "Domain-specific architectures"
+      ],
+      "caption": "ISA design, RISC/CISC, encoding and addressing · Quantitative performance and energy tradeoffs · Pipelines, superscalar and out-of-order execution · Register renaming and speculation",
+      "stage": 30,
+      "dependents": [
+        "S16"
+      ],
+      "level": 3,
+      "phase": "mastery"
+    },
+    {
+      "id": "S16",
+      "name": "Memory consistency and cache coherence",
+      "track": "systemsplus",
+      "status": "Elective / optional",
+      "prereqs": [
+        "S15",
+        "S3"
+      ],
+      "before": "Complete Advanced Computer Architecture and Microarchitecture and Operating Systems and Concurrency.",
+      "resources": [
+        {
+          "priority": "P1",
+          "text": "Primary · Vijay Nagarajan, Daniel J. Sorin, Mark D. Hill & David A. Wood — A Primer on Memory Consistency and Cache Coherence, 2nd ed. [R205] — Read the full second edition (open-access text) in order, including coherence protocols and consistency models; work through representative examples and exercises.",
+          "urls": [
+            "https://link.springer.com/book/10.1007/978-3-031-01764-3"
+          ]
+        },
+        {
+          "priority": "P2",
+          "text": "Required companion · herdtools7 — memory-model litmus-test tools [R206] — Use herdtools7 to explore memory-model litmus tests for x86 TSO and AArch64, including message passing and store buffering.",
+          "urls": [
+            "https://github.com/herd/herdtools7"
+          ]
+        },
+        {
+          "priority": "P2",
+          "text": "Required practical work · Draw coherence state transitions for shared locations; predict permitted outcomes of litmus tests before checking the model. Explain how barriers and atomic operations affect ordering; distinguish architectural guarantees from empirical observations.",
+          "urls": []
+        }
+      ],
+      "coverage": "Study hardware-level guarantees before the C++ language-level memory model. Use modeled litmus tests rather than assuming that an outcome not observed in a benchmark is forbidden.",
+      "order": "Sequential consistency → TSO and relaxed models → coherence protocols → fences, atomic operations and litmus tests.",
+      "test": "Predict and justify allowed/forbidden outcomes, explain coherence state transitions and distinguish memory consistency from cache coherence.",
+      "topics": [
+        "Coherence versus consistency",
+        "Sequential consistency and total store order",
+        "Relaxed hardware memory models",
+        "Store buffers and visibility",
+        "MSI/MESI and directory coherence",
+        "Atomic read-modify-write and memory barriers",
+        "Litmus tests and allowed outcomes",
+        "Synchronization and formal correctness"
+      ],
+      "caption": "Coherence versus consistency · Sequential consistency and total store order · Relaxed hardware memory models · Store buffers and visibility",
+      "stage": 31,
+      "dependents": [
+        "S17"
+      ],
+      "level": 4,
+      "phase": "mastery"
+    },
+    {
+      "id": "S17",
+      "name": "Advanced C++ and concurrent programming",
+      "track": "systemsplus",
+      "status": "Elective / optional",
+      "prereqs": [
+        "S14",
+        "S16"
+      ],
+      "before": "Complete Modern C++ Programming and Resource Management and Memory Consistency and Cache Coherence.",
+      "resources": [
+        {
+          "priority": "P1",
+          "text": "Primary · Anthony Williams — C++ Concurrency in Action, 2nd ed. [R207] — Complete the full second edition with representative exercises, examples and implementations; the book targets C++17, so consult current standard/library documentation for newer primitives where needed.",
+          "urls": [
+            "https://www.manning.com/books/c-plus-plus-concurrency-in-action-second-edition"
+          ]
+        },
+        {
+          "priority": "P2",
+          "text": "Required practical work · Implement a mutex-based queue and SPSC lock-free ring buffer; test correctness under contention, justify acquire/release ordering and progress, compare against a more general queue, and examine ABA/reclamation where applicable. Use ThreadSanitizer where supported; test throughput and latency. A stress test alone is not a proof of correctness.",
+          "urls": []
+        }
+      ],
+      "coverage": "Connect C++ abstract-machine guarantees to the hardware models studied earlier. Prioritize correctness and lifetime management before optimizing; use standard atomics rather than relying on x86-specific behavior.",
+      "order": "Threads and synchronization → atomics and memory model → concurrent data structures → lock-free design and reclamation → testing and performance.",
+      "test": "Explain happens-before and progress guarantees, implement and validate a bounded lock-free queue, and demonstrate why its ordering is sufficient on weakly ordered architectures.",
+      "topics": [
+        "C++ memory model and data races",
+        "Happens-before, acquire/release and sequential consistency",
+        "Atomics and compare-exchange",
+        "Lock-free and wait-free progress guarantees",
+        "Concurrent stacks and queues",
+        "ABA and safe memory reclamation",
+        "Thread pools, futures and parallel algorithms",
+        "Design, verification, testing and benchmarking"
+      ],
+      "caption": "C++ memory model and data races · Happens-before, acquire/release and sequential consistency · Atomics and compare-exchange · Lock-free and wait-free progress guarantees",
+      "stage": 32,
+      "dependents": [
+        "S20"
+      ],
+      "level": 5,
+      "phase": "mastery"
+    },
+    {
+      "id": "S18",
+      "name": "Compiler theory and native code generation",
+      "track": "systemsplus",
+      "status": "Elective / optional",
+      "prereqs": [
+        "S12",
+        "S10"
+      ],
+      "before": "Complete Interpreters and Language Implementation and Theory of Computation; the latter is required only if pursuing this branch.",
+      "resources": [
+        {
+          "priority": "P1",
+          "text": "Primary · Keith Cooper & Linda Torczon — Engineering a Compiler, 3rd ed. [R208] — Complete the entire third edition, in published order, with representative exercises on parsing, IR, runtime support, data flow, optimization and backend algorithms.",
+          "urls": [
+            "https://shop.elsevier.com/books/engineering-a-compiler/cooper/978-0-12-815412-0"
+          ]
+        },
+        {
+          "priority": "P2",
+          "text": "Required companion · Stanford CS143 / Alex Aiken — Compilers (Course and COOL project) [R085] — Complete Alex Aiken's Compilers lecture series, available written exercises and COOL compiler project. Use the official course archive and online course as available; course access may vary. The lecture course and Engineering a Compiler are not a matched textbook pair.",
+          "urls": [
+            "https://web.stanford.edu/class/cs143/",
+            "https://www.edx.org/learn/computer-science/stanford-university-compilers"
+          ]
+        },
+        {
+          "priority": "P3",
+          "text": "Alternative · Nora Sandler — Writing a C Compiler [R209] — Alternative native-code implementation project: complete the full book and associated test suite instead of the COOL project. Keep the theoretical reading and lecture material.",
+          "urls": [
+            "https://nostarch.com/writing-c-compiler",
+            "https://github.com/nlsandler/writing-a-c-compiler-tests"
+          ]
+        },
+        {
+          "priority": "P3",
+          "text": "Alternative · Jeremy Siek — Essentials of Compilation (Python edition; alternative book/course) [R210] — Alternative integrated textbook/course route if a matched incremental curriculum is preferred; complete its full Python-edition compiler construction scope, and cover any missing theory/backend topics from Engineering a Compiler. Do not require both projects.",
+          "urls": [
+            "https://github.com/IUCompilerCourse/Essentials-of-Compilation",
+            "https://iucompilercourse.github.io/IU-Fall-2025/"
+          ]
+        },
+        {
+          "priority": "P4",
+          "text": "Supplemental · Alfred Aho, Monica Lam, Ravi Sethi & Jeffrey Ullman — Compilers: Principles, Techniques, and Tools, 2nd ed. [R086] — Formal reference for grammars, parsing, optimization and runtime systems; not a required cover-to-cover second book.",
+          "urls": [
+            "https://books.google.com/books?q=Alfred+Aho%2C+Monica+Lam%2C+Ravi+Sethi+%26+Jeffrey+Ullman+%E2%80%94+Compilers%3A+Principles%2C+Techniques%2C+and+Tools%2C+2nd+ed."
+          ]
+        },
+        {
+          "priority": "P4",
+          "text": "Supplemental · Andrew Appel & Jens Palsberg — Modern Compiler Implementation in Java, 2nd ed. [R211] — Alternative explanations of academic compiler construction; not an additional full project.",
+          "urls": [
+            "https://www.cs.princeton.edu/~appel/modern/java/"
+          ]
+        }
+      ],
+      "coverage": "Read the primary textbook as theoretical backbone; use Stanford lectures for explanations and a complete compiler project. The COOL project targets a teaching architecture (MIPS); Sandler's alternative targets x86-64. Both teach native-code translation. Retain the advanced compiler material for the next subject. Theory of Computation is an existing elective prerequisite for this elective, not for core AI.",
+      "order": "Lexing/parsing → semantics/types → IR and runtime → data-flow/optimization → code selection, scheduling and allocation → native code and tests.",
+      "test": "Build a compiler that passes its chosen project tests; explain a source-to-machine-code translation, calling conventions, register allocation and representative optimization correctness.",
+      "topics": [
+        "Formal grammars and LL/LR parsing",
+        "Semantic analysis and type checking",
+        "Intermediate representations and control flow",
+        "Activation records, calling conventions and runtime support",
+        "Data-flow analysis and SSA",
+        "Code optimization",
+        "Instruction selection and scheduling",
+        "Register allocation",
+        "Native assembly and executable generation"
+      ],
+      "caption": "Formal grammars and LL/LR parsing · Semantic analysis and type checking · Intermediate representations and control flow · Activation records, calling conventions and runtime support",
+      "stage": 31,
+      "dependents": [
+        "S19"
+      ],
+      "level": 13,
+      "phase": "mastery"
+    },
+    {
+      "id": "S19",
+      "name": "Advanced compilers and optimization",
+      "track": "systemsplus",
+      "status": "Elective / optional",
+      "prereqs": [
+        "S18",
+        "S14"
+      ],
+      "before": "Complete Compiler Theory and Native Code Generation and Modern C++ Programming and Resource Management.",
+      "resources": [
+        {
+          "priority": "P1",
+          "text": "Primary · Cornell CS6120 — Advanced Compilers, Spring 2025 self-guided course [R212] — Complete all 14 self-guided lessons in order, including videos where provided, written notes, assigned research papers and implementation tasks in Bril/LLVM.",
+          "urls": [
+            "https://www.cs.cornell.edu/courses/cs6120/2025sp/self-guided/"
+          ]
+        },
+        {
+          "priority": "P2",
+          "text": "Required companion · LLVM — Kaleidoscope: My First Language Frontend [R213] — Complete the Kaleidoscope tutorial: frontend, LLVM IR, JIT, control flow, mutable variables, object-file emission and debug information; use a compatible LLVM version.",
+          "urls": [
+            "https://llvm.org/docs/tutorial/MyFirstLanguageFrontend/index.html"
+          ]
+        },
+        {
+          "priority": "P2",
+          "text": "Required practical work · Implement and test an LLVM optimization pass; verify behavior on representative and adversarial inputs, inspect generated assembly and measure impact using reproducible benchmarks.",
+          "urls": []
+        },
+        {
+          "priority": "P4",
+          "text": "Supplemental · MLIR — Toy tutorial [R214] — Optional multilevel IR and lowering extension for ML/AI compilers; complete the Toy tutorial when pursuing AI compiler specialization.",
+          "urls": [
+            "https://mlir.llvm.org/docs/Tutorials/Toy/"
+          ]
+        }
+      ],
+      "coverage": "CS6120 is a deliberately self-guided research-oriented course. Implement the assigned transformations rather than just watching videos. Kaleidoscope adds end-to-end LLVM frontend/backend experience. Neither LLVM nor MLIR is required for ordinary AI application/inference engineering.",
+      "order": "Follow Cornell's lesson and paper order; interleave LLVM practice around its LLVM unit and complete the tutorial/project before final validation.",
+      "test": "Complete assigned implementation tasks and a tested LLVM pass; show semantic preservation and explain the performance results.",
+      "topics": [
+        "Control-flow graphs, dominance and SSA",
+        "Local and global analysis and optimization",
+        "Data-flow frameworks",
+        "Loop transformations and alias analysis",
+        "Interprocedural analysis",
+        "LLVM IR and optimization passes",
+        "Memory management and garbage collection",
+        "JIT and dynamic compilers",
+        "Concurrency, parallelism and vectorization",
+        "Compiler correctness, evaluation and research"
+      ],
+      "caption": "Control-flow graphs, dominance and SSA · Local and global analysis and optimization · Data-flow frameworks · Loop transformations and alias analysis",
+      "stage": 32,
+      "dependents": [],
+      "level": 14,
+      "phase": "mastery"
+    },
+    {
+      "id": "S20",
+      "name": "Systems performance engineering",
+      "track": "systemsplus",
+      "status": "Elective / optional",
+      "prereqs": [
+        "S17",
+        "S8"
+      ],
+      "before": "Complete Advanced C++ and Concurrent Programming and Parallel Computing and Programming; access to ARM64 is useful but not required for cross-compilation study.",
+      "resources": [
+        {
+          "priority": "P1",
+          "text": "Primary · Brendan Gregg — Systems Performance: Enterprise and the Cloud, 2nd ed. [R215] — Complete the full second edition, including methodology, CPU, memory, filesystems, storage, networking, observability, benchmarking and case studies; reproduce representative experiments on Linux.",
+          "urls": [
+            "https://www.brendangregg.com/systems-performance-2nd-edition-book.html"
+          ]
+        },
+        {
+          "priority": "P2",
+          "text": "Required companion · MIT 6.172 — Performance Engineering of Software Systems, Fall 2018 [R216] — Complete the public Fall 2018 lectures and available homework/projects, including locality, parallelism, vectorization and performance measurement. Adapt legacy tooling locally if needed.",
+          "urls": [
+            "https://ocw.mit.edu/courses/6-172-performance-engineering-of-software-systems-fall-2018/"
+          ]
+        },
+        {
+          "priority": "P2",
+          "text": "Required companion · Apple Silicon CPU Optimization Guide [R217] — Study CPU optimization guidance for Apple Silicon; use it as an example of platform-specific investigation, not a universal specification.",
+          "urls": [
+            "https://developer.apple.com/documentation/apple-silicon/cpu-optimization-guide"
+          ]
+        },
+        {
+          "priority": "P2",
+          "text": "Required companion · Arm — Neon Intrinsics Reference [R218] — Use the NEON reference to implement or inspect a vectorized kernel on AArch64; compare against scalar and auto-vectorized code.",
+          "urls": [
+            "https://arm-software.github.io/acle/neon_intrinsics/advsimd.html"
+          ]
+        },
+        {
+          "priority": "P4",
+          "text": "Supplemental · Intel — Intrinsics Guide [R219] — Consult x86 SIMD intrinsics to contrast available operations and compile target-specific variants.",
+          "urls": [
+            "https://www.intel.com/content/www/us/en/docs/intrinsics-guide/index.html"
+          ]
+        },
+        {
+          "priority": "P2",
+          "text": "Required practical work · Build a low-latency event-processing engine (e.g., market-data replay, inference scheduler or stream processor). Compare queue designs, alignment and cache behavior; benchmark scalar/auto-vectorized/intrinsic implementations, measure p50/p95/p99 latency and throughput, and report reproducible experiments. If only one ISA is available, cross-compile and inspect the other; do not claim unmeasured hardware performance.",
+          "urls": []
+        }
+      ],
+      "coverage": "Gregg provides systems-wide diagnostic methodology; MIT 6.172 supplies code-level optimization and projects. Apply architecture, concurrency and parallel computing foundations. Advanced Compilers and Optimization is valuable complementary study but not a mandatory gate for this subject; compiler specialization is a separate branch. No finance-specific mechanics assumed.",
+      "order": "Methodology → CPU/memory → locality and vectorization → system profiling and I/O → latency experiments → integrated performance project.",
+      "test": "Deliver a correct event engine with reproducible benchmark report, explain measured bottlenecks from first principles, and justify every optimization using measurements and correctness tests.",
+      "topics": [
+        "Performance methodology and measurement",
+        "CPU, memory, filesystem, storage and networking bottlenecks",
+        "Hardware performance counters and profiling",
+        "Latency distributions, tail latency and jitter",
+        "Cache-aware data layout and false sharing",
+        "Branch prediction and instruction throughput",
+        "Compiler optimization reports and auto-vectorization",
+        "SIMD intrinsics: NEON and x86 SIMD",
+        "Benchmark design, noise and reproducibility",
+        "Low-latency event processing"
+      ],
+      "caption": "Performance methodology and measurement · CPU, memory, filesystem, storage and networking bottlenecks · Hardware performance counters and profiling · Latency distributions, tail latency and jitter",
+      "stage": 33,
+      "dependents": [],
+      "level": 6,
+      "phase": "mastery"
     }
   ],
   "directory": [
@@ -4950,9 +5316,10 @@
     },
     {
       "id": "R085",
-      "label": "Stanford CS143 — Compilers (Course)",
+      "label": "Stanford CS143 / Alex Aiken — Compilers (Course and COOL project)",
       "urls": [
-        "https://web.stanford.edu/class/cs143/"
+        "https://web.stanford.edu/class/cs143/",
+        "https://www.edx.org/learn/computer-science/stanford-university-compilers"
       ],
       "anchor": "res_cs143"
     },
@@ -5901,6 +6268,144 @@
         "https://cs229.stanford.edu/main_notes.pdf"
       ],
       "anchor": "res_cs229_2026"
+    },
+    {
+      "id": "R203",
+      "label": "John L. Hennessy & David A. Patterson — Computer Architecture: A Quantitative Approach, 6th ed. (Textbook)",
+      "anchor": "res_quantarch",
+      "urls": [
+        "https://shop.elsevier.com/books/computer-architecture/hennessy/978-0-12-811905-1"
+      ]
+    },
+    {
+      "id": "R204",
+      "label": "MIT 6.823 — Computer System Architecture, Fall 2005 (OpenCourseWare)",
+      "anchor": "res_mit6823",
+      "urls": [
+        "https://ocw.mit.edu/courses/6-823-computer-system-architecture-fall-2005/"
+      ]
+    },
+    {
+      "id": "R205",
+      "label": "Vijay Nagarajan, Daniel J. Sorin, Mark D. Hill & David A. Wood — A Primer on Memory Consistency and Cache Coherence, 2nd ed. (Textbook)",
+      "anchor": "res_memprimer",
+      "urls": [
+        "https://link.springer.com/book/10.1007/978-3-031-01764-3"
+      ]
+    },
+    {
+      "id": "R206",
+      "label": "herdtools7 — memory-model litmus-test tools",
+      "anchor": "res_herdtools",
+      "urls": [
+        "https://github.com/herd/herdtools7"
+      ]
+    },
+    {
+      "id": "R207",
+      "label": "Anthony Williams — C++ Concurrency in Action, 2nd ed. (Textbook)",
+      "anchor": "res_cppconcurrency",
+      "urls": [
+        "https://www.manning.com/books/c-plus-plus-concurrency-in-action-second-edition"
+      ]
+    },
+    {
+      "id": "R208",
+      "label": "Keith Cooper & Linda Torczon — Engineering a Compiler, 3rd ed. (Textbook)",
+      "anchor": "res_engcompiler",
+      "urls": [
+        "https://shop.elsevier.com/books/engineering-a-compiler/cooper/978-0-12-815412-0"
+      ]
+    },
+    {
+      "id": "R209",
+      "label": "Nora Sandler — Writing a C Compiler (Textbook and tests)",
+      "anchor": "res_writeccompiler",
+      "urls": [
+        "https://nostarch.com/writing-c-compiler",
+        "https://github.com/nlsandler/writing-a-c-compiler-tests"
+      ]
+    },
+    {
+      "id": "R210",
+      "label": "Jeremy Siek — Essentials of Compilation (Python edition; alternative book/course)",
+      "anchor": "res_essentialcompiler",
+      "urls": [
+        "https://github.com/IUCompilerCourse/Essentials-of-Compilation",
+        "https://iucompilercourse.github.io/IU-Fall-2025/"
+      ]
+    },
+    {
+      "id": "R211",
+      "label": "Andrew Appel & Jens Palsberg — Modern Compiler Implementation in Java, 2nd ed. (Textbook)",
+      "anchor": "res_appel",
+      "urls": [
+        "https://www.cs.princeton.edu/~appel/modern/java/"
+      ]
+    },
+    {
+      "id": "R212",
+      "label": "Cornell CS6120 — Advanced Compilers, Spring 2025 self-guided course",
+      "anchor": "res_cs6120",
+      "urls": [
+        "https://www.cs.cornell.edu/courses/cs6120/2025sp/self-guided/"
+      ]
+    },
+    {
+      "id": "R213",
+      "label": "LLVM — Kaleidoscope: My First Language Frontend (Tutorial)",
+      "anchor": "res_kaleidoscope",
+      "urls": [
+        "https://llvm.org/docs/tutorial/MyFirstLanguageFrontend/index.html"
+      ]
+    },
+    {
+      "id": "R214",
+      "label": "MLIR — Toy tutorial (Tutorial)",
+      "anchor": "res_mlirtoy",
+      "urls": [
+        "https://mlir.llvm.org/docs/Tutorials/Toy/"
+      ]
+    },
+    {
+      "id": "R215",
+      "label": "Brendan Gregg — Systems Performance: Enterprise and the Cloud, 2nd ed. (Textbook)",
+      "anchor": "res_greggperf",
+      "urls": [
+        "https://www.brendangregg.com/systems-performance-2nd-edition-book.html"
+      ]
+    },
+    {
+      "id": "R216",
+      "label": "MIT 6.172 — Performance Engineering of Software Systems, Fall 2018 (OpenCourseWare)",
+      "anchor": "res_mit6172",
+      "urls": [
+        "https://ocw.mit.edu/courses/6-172-performance-engineering-of-software-systems-fall-2018/"
+      ]
+    },
+    {
+      "id": "R217",
+      "label": "Apple Silicon CPU Optimization Guide (Platform documentation)",
+      "anchor": "res_applecpu",
+      "urls": [
+        "https://developer.apple.com/documentation/apple-silicon/cpu-optimization-guide"
+      ]
+    },
+    {
+      "id": "R218",
+      "label": "Arm — Neon Intrinsics Reference (Platform documentation)",
+      "anchor": "res_neon",
+      "urls": [
+        "https://arm-software.github.io/acle/neon_intrinsics/advsimd.html"
+      ]
+    },
+    {
+      "id": "R219",
+      "label": "Intel — Intrinsics Guide (Platform documentation)",
+      "anchor": "res_intelintrinsics",
+      "urls": [
+        "https://www.intel.com/content/www/us/en/docs/intrinsics-guide/index.html"
+      ]
     }
   ],
   "mapping": "<section class=\"major\" id=\"repo-coverage\"><div class=\"eyebrow\">SOURCE GUIDE</div><h2>AI Engineering from Scratch — Lesson Mapping &amp; Books</h2><p><strong>What this guide is:</strong> a lookup table connecting the original repository’s 20 phases to our assigned subjects. The six volumes are alternative formats of the same lessons, not six extra mandatory books. Follow our schedule and subject syllabi rather than studying the source phases in numerical order.</p><p>Use the upstream repository, not the older fork. All twenty phases are represented. Number ranges refer to the upstream lesson IDs; the living project adds lessons over time. Unlisted or newly added lessons belong to the subject whose scope matches them, after its prerequisites. Electives and optional project variants are marked; coverage is not a claim that each lesson was independently audited. Complete each subject as a block; repeated concepts reinforce earlier learning.</p><p><a href=\"#res_aiefs\">Upstream curriculum</a> · <a href=\"#res_aiefsmap\">Roadmap / full lesson inventory</a> · <a href=\"#res_aiefsprereq\">Prerequisites</a> · <a href=\"#res_aiefspaths\">Learning paths</a></p><h3>Repository books</h3><p>The six volumes are release snapshots of the lesson material, not extra books to read in addition to the assigned online lessons. The latest release can change. Use the volume as a textbook-style version of the same material and complete its associated labs online.</p><div id=\"repo-books\"><p><a href=\"#res_vol1\">Volume 1: Foundations</a> · Phases 00–02 · <a href=\"https://github.com/rohitg00/ai-engineering-from-scratch/releases/latest/download/aiefs-vol1-foundations.epub\">EPUB</a></p><p><a href=\"#res_vol2\">Volume 2: Deep Learning</a> · Phases 03, 04, 06 · <a href=\"https://github.com/rohitg00/ai-engineering-from-scratch/releases/latest/download/aiefs-vol2-deep-learning.epub\">EPUB</a></p><p><a href=\"#res_vol3\">Volume 3: Language</a> · Phases 05, 07 · <a href=\"https://github.com/rohitg00/ai-engineering-from-scratch/releases/latest/download/aiefs-vol3-language.epub\">EPUB</a></p><p><a href=\"#res_vol4\">Volume 4: Large Language Models</a> · Phases 08–11 · <a href=\"https://github.com/rohitg00/ai-engineering-from-scratch/releases/latest/download/aiefs-vol4-llms.epub\">EPUB</a></p><p><a href=\"#res_vol5\">Volume 5: Agents</a> · Phases 12–16 · <a href=\"https://github.com/rohitg00/ai-engineering-from-scratch/releases/latest/download/aiefs-vol5-agents.epub\">EPUB</a></p><p><a href=\"#res_vol6\">Volume 6: Production</a> · Phases 17–19 · <a href=\"https://github.com/rohitg00/ai-engineering-from-scratch/releases/latest/download/aiefs-vol6-production.epub\">EPUB</a></p></div><h3>Phase-to-subject map</h3><div class=\"repo-wrap\"><table class=\"repo-map\"><thead><tr><th>Phase / source</th><th>Assigned subject and scope</th></tr></thead><tbody><tr><td><a href=\"#res_phase0\">00 · Setup &amp; tooling</a></td><td><p><a href=\"#sub_S0\">S0</a> — Lessons 01–02, 08, 10–12: tooling, Git, editors, shell, Linux, debugging and profiling. Complete as practical review; MIT Missing Semester remains the original companion.</p><p><a href=\"#sub_A0\">A0</a> — Lessons 03–07, 09, 13: GPU/cloud setup, APIs/keys, notebooks, Python environments, Docker, data and Python for AI. CPU-only practice is sufficient initially.</p></td></tr><tr><td><a href=\"#res_phase1\">01 · Math foundations</a></td><td><p><a href=\"#sub_M13\">M13</a> — Lesson 09: entropy, cross-entropy, KL divergence; implement the examples.</p><p><a href=\"#sub_M14\">M14</a> — Lesson 13: numerical stability; include floating-point rounding, overflow, underflow, cancellation and stable softmax/log-sum-exp.</p><p><a href=\"#sub_M15\">M15</a> — Lesson 22: stochastic processes. Include Markov chains, stationarity, random walks and simple simulations.</p><p><a href=\"#sub_M19\">M19</a> — Lessons 19–20: complex numbers and Fourier transform.</p><p><a href=\"#sub_M9\">M9</a> — Lessons 01–03, 11, 14, 17: vector/matrix operations, transformations, eigenvalues, SVD, norms and linear systems.</p><p><a href=\"#sub_M7\">M7</a> — Lessons 04–05: gradients, chain rule; mathematical examples now, automatic differentiation in A0/A3.</p><p><a href=\"#sub_M11\">M11</a> — Lessons 06–07 and 16: distributions, Bayes and sampling methods.</p><p><a href=\"#sub_M12\">M12</a> — Lesson 15: statistics for ML.</p><p><a href=\"#sub_M17\">M17</a> — Lessons 08 and 18: optimization and convexity.</p><p><a href=\"#sub_M10\">M10</a> — Lesson 21: graph theory for ML.</p><p><a href=\"#sub_A2\">A2</a> — Lesson 10: PCA, t-SNE, UMAP; compare dimensionality reduction.</p><p><a href=\"#sub_A0\">A0</a> — Lesson 12: tensor operations.</p></td></tr><tr><td><a href=\"#res_phase2\">02 · ML fundamentals</a></td><td><p><a href=\"#sub_A1\">A1</a> — Lessons 01–07 and 14: taxonomy, regression, trees, SVM, KNN, clustering, Naive Bayes; implement examples after corresponding Ng units.</p><p><a href=\"#sub_A2\">A2</a> — Lessons 08–12, 15–18: feature selection, evaluation, bias/variance, ensembles, tuning, time series, anomaly detection and class imbalance.</p><p><a href=\"#sub_E0\">E0</a> — Lessons 13, 19–21: pipelines/experiment tracking, ML system design, drift and feature stores.</p></td></tr><tr><td><a href=\"#res_phase3\">03 · Deep learning core</a></td><td><p><a href=\"#sub_A3\">A3</a> — All lessons: perceptron, MLP, forward/backprop, activation and losses, optimizers, initialization, regularization, schedules, mini-framework, PyTorch, JAX and debugging.</p></td></tr><tr><td><a href=\"#res_phase4\">04 · Computer vision</a></td><td><p><a href=\"#sub_A13\">A13</a> — Lessons 01–08, 12–21, 24, 26–27: pixels, CNNs, transfer, detection, segmentation, video, 3D, ViT, edge, SSL, CLIP, OCR, retrieval, pose, open-vocabulary segmentation, depth and tracking. Generative vision and VLM integration follow A14/A16.</p><p><a href=\"#sub_A14\">A14</a> — Lessons 09–11, 22–23, 28: GANs, diffusion, Gaussian splatting, diffusion transformers, world models/video diffusion.</p><p><a href=\"#sub_A16\">A16</a> — Lesson 25: vision-language models.</p></td></tr><tr><td><a href=\"#res_phase5\">05 · NLP foundations to advanced</a></td><td><p><a href=\"#sub_A4\">A4</a> — Lessons 01–19, 21–22, 24–26, 29: traditional NLP through neural sequence models, word/subword embeddings, NER/POS, translation, retrieval, topic models, entailment, entity and dialogue tasks. Transformer-era examples are conceptual previews; implementation of transformers is A5.</p><p><a href=\"#sub_E2\">E2</a> — Lessons 20, 23, 27–28: structured output/constrained decoding, chunking and LLM/long-context eval.</p></td></tr><tr><td><a href=\"#res_phase6\">06 · Speech &amp; audio</a></td><td><p><a href=\"#sub_A15\">A15</a> — All lessons: waveforms, sampling, spectrograms, speech recognition, Whisper, speaker verification, TTS, voice conversion, audio codecs, VAD, streaming, evaluation and anti-spoofing.</p><p><a href=\"#sub_E9\">E9</a> — Lessons 11–12, 14–17 revisited as voice application and streaming exercises.</p></td></tr><tr><td><a href=\"#res_phase7\">07 · Transformers deep dive</a></td><td><p><a href=\"#sub_A7\">A7</a> — Lessons 12 and 16: KV cache, FlashAttention overview, speculative decoding. Implement basic cache and draft/verify; GPU kernels follow in A8.</p><p><a href=\"#sub_A6\">A6</a> — Lessons 01–11, 13–15: all architecture and scaling lessons (12/16 belong to A7). Implement encoder/decoder, BERT, GPT, T5/BART, RoPE, ALiBi, MoE, sliding/sparse/differential attention; ViT and Whisper architecture overview.</p></td></tr><tr><td><a href=\"#res_phase8\">08 · Generative AI</a></td><td><p><a href=\"#sub_A14\">A14</a> — All lessons: autoencoders/VAEs, GANs, diffusion/DDPM, latent diffusion, conditioning, video/audio/3D generation, flow matching, visual autoregression and evaluation.</p></td></tr><tr><td><a href=\"#res_phase9\">09 · Reinforcement learning</a></td><td><p><a href=\"#sub_A9\">A9</a> — All lessons: MDPs, DP, MC, TD, DQN, REINFORCE, actor-critic, PPO, reward modeling, multi-agent RL, sim-to-real and games.</p></td></tr><tr><td><a href=\"#res_phase10\">10 · LLMs from scratch</a></td><td><p><a href=\"#sub_A7\">A7</a> — Lessons 11–12, 15, 22, 25: quantization, inference, speculative/EAGLE and asynchronous inference.</p><p><a href=\"#sub_A10\">A10</a> — Lessons 05, 19, 34: FSDP/DeepSpeed, DualPipe, activation recomputation; study after distributed prerequisites.</p><p><a href=\"#sub_A6\">A6</a> — Lessons 14, 16–18, 20–21 and other architecture-only lessons: model walkthroughs, differential/native sparse attention, MTP, DeepSeek and hybrid SSMs.</p><p><a href=\"#sub_A11\">A11</a> — Lessons 01–04, 06–10, 13 and remaining training/evaluation/post-training lessons not assigned to A7/A10/A6: tokenizers, corpora, mini-GPT, SFT, RLHF/PPO, DPO, Constitutional AI, evaluations and complete pipeline.</p></td></tr><tr><td><a href=\"#res_phase11\">11 · LLM engineering</a></td><td><p><a href=\"#sub_A11\">A11</a> — Lesson 08: LoRA/QLoRA.</p><p><a href=\"#sub_E1\">E1</a> — Lessons 01–05, 11, 13, 15: prompt/context, structured output, embeddings, caching/cost, production application. Complete Chip Huyen first or in topic-aligned companion work.</p><p><a href=\"#sub_E2\">E2</a> — Lessons 06–07: basic/advanced RAG.</p><p><a href=\"#sub_E3\">E3</a> — Lessons 09, 14: function calling and MCP.</p><p><a href=\"#sub_E4\">E4</a> — Lessons 16–17: agent state machines and framework tradeoffs.</p><p><a href=\"#sub_E5\">E5</a> — Lessons 10 and 12: evaluations, guardrails, safety.</p></td></tr><tr><td><a href=\"#res_phase12\">12 · Multimodal AI</a></td><td><p><a href=\"#sub_A16\">A16</a> — All lessons: CLIP, Q-Former, Flamingo, LLaVA, high-resolution/long-video, early fusion, autoregressive/diffusion combinations, omni models, VLA, document understanding, multimodal RAG and agents.</p><p><a href=\"#sub_E9\">E9</a> — Lessons 22–25 revisited as application implementations: documents, ColPali, multimodal retrieval, multimodal agents.</p></td></tr><tr><td><a href=\"#res_phase13\">13 · Tools &amp; protocols</a></td><td><p><a href=\"#sub_E3\">E3</a> — Lessons 01–19, 22–31: tool interfaces, structured output, schemas, JSON-RPC, MCP server/client/transports/resources/prompts, authorization, cancellation, registry governance, skills and conformance.</p><p><a href=\"#sub_E6\">E6</a> — Lessons 20–21: OTel GenAI and LLM routing.</p><p><a href=\"#sub_S13\">S13</a> — Lessons 32–45: ELF, disassembly, control flow, calling conventions, linking, compiler idioms, type recovery, dynamic analysis, bytecode, binary diffing, symbolic execution and AI-assisted analysis.</p></td></tr><tr><td><a href=\"#res_phase14\">14 · Agent engineering</a></td><td><p><a href=\"#sub_E4\">E4</a> — All lessons: agent loop, planning, memory, workflow graphs, actors, SDKs, runtimes, benchmarks, observability, verification, workbenches, task framing and product judgment. Voice/computer-use examples use sandboxed test environments.</p></td></tr><tr><td><a href=\"#res_phase15\">15 · Autonomous systems</a></td><td><p><a href=\"#sub_E7\">E7</a> — All lessons: long-horizon agent research, self-improvement case studies, autonomous coding, permission modes, prompt-injection risks, durable execution, action budgets, kill switches, approval, checkpoints/rollback and safety frameworks.</p></td></tr><tr><td><a href=\"#res_phase16\">16 · Multi-agent &amp; swarms</a></td><td><p><a href=\"#sub_E8\">E8</a> — All lessons: communication, supervisor/hierarchy/swarm, roles, handoffs, shared memory, voting, consensus, coordination, MARL overview, economics, production scaling and benchmarks. Full MARL depth remains in A9.</p></td></tr><tr><td><a href=\"#res_phase17\">17 · Infrastructure &amp; production</a></td><td><p><a href=\"#sub_A8\">A8</a> — Lessons 04–09 and 17–18: serving engine internals, cache reuse, low-precision compilation, inference metrics and disaggregated serving. Repeat earlier material at kernel depth.</p><p><a href=\"#sub_E6\">E6</a> — All lessons: managed platforms, economics, GPU scheduling, serving internals, caching, edge, routing/gateways, deployment, A/B tests, load, SRE, privacy/compliance and FinOps. Review hardware-specific topics again after A8/A10 as needed for this full production subject.</p></td></tr><tr><td><a href=\"#res_phase18\">18 · Ethics, safety &amp; alignment</a></td><td><p><a href=\"#sub_E5\">E5</a> — All lessons, studied as defensive/analytical material: alignment, reward hacking, bias/fairness, privacy, provenance, safety frameworks, evaluations and security. Advanced reward-based training remains in A9/A11. Red-team demonstrations must use controlled toy environments; do not operationalize harmful techniques.</p></td></tr><tr><td><a href=\"#res_phase19\">19 · Capstone projects</a></td><td><p><a href=\"#sub_A10\">A10</a> — Lessons 76–81: collective operations, DDP, ZeRO, pipeline parallelism, sharded checkpoint and end-to-end distributed training.</p><p><a href=\"#sub_A11\">A11</a> — Lessons 30–49: tokenizer through evaluation, corpus, mixed precision, clipping, accumulation, checkpointing and distributed training. Reuse prior implementations; complete this defined pipeline.</p><p><a href=\"#sub_A16\">A16</a> — Lessons 58–63: vision encoder, projection, cross-attention, vision-language training and multimodal evaluation.</p><p><a href=\"#sub_E2\">E2</a> — Lessons 64–69: chunking, hybrid retrieval, reranking, query rewriting, RAG metrics and end-to-end system.</p><p><a href=\"#sub_E4\">E4</a> — Lessons 20–29: build harness, registry, dispatcher, plan/execute, verification, sandbox, eval and observability.</p><p><a href=\"#sub_E5\">E5</a> — Lessons 70–75 and 82–87: eval runner, metrics, calibration, safety gate and controlled tests.</p><p><a href=\"#sub_E10\">E10</a> — All remaining projects and labs; use the numbered inventory and project tracks. Required portfolio: one project per domain (RAG, agent/tool governance, model training, evaluation/safety, serving/observability, multimodal); remaining variants are optional additional practice. Reuse compatible earlier artifacts.</p></td></tr></tbody></table></div><h3>Source notes</h3><p>Repository README and roadmap were reviewed by phase, and selected lesson references were sampled (numerical stability, stochastic processes, BERT, MDPs and NLP). Norris and Sutton/Barto appear in sampled lesson references; other textbooks and papers are separately recommended teaching resources, not claimed to be cited by every lesson. The directory links the full lesson sources so their further-reading lists remain accessible. Some advanced lessons, protocol details and vendor products change over time; validate against the relevant specification and paper. This is a multi-year study program, not a bootcamp timeline.</p></section>",
@@ -5912,6 +6417,7 @@
     "Stanford CS336 entry dependencies are unchanged pending a separate audit; the current second milestone includes full RL and stochastic processes via advanced training.",
     "Research mastery is a cross-track objective; the final integrated portfolio remains required beyond both milestones.",
     "Optional head starts in the recommended schedule surface application/inference subjects that can be unlocked earlier without requiring unrelated later mastery. Complete their actual prerequisites first.",
-    "Modern C++ follows C and is a prerequisite for parallel computing; tracing garbage collection is taught explicitly in the existing Computer Systems: A Programmer's Perspective chapter 9."
+    "Modern C++ follows C and is a prerequisite for parallel computing; tracing garbage collection is taught explicitly in the existing Computer Systems: A Programmer's Perspective chapter 9.",
+    "Advanced computer systems mastery is a separate elective track: seven subjects, including the relocated and expanded interpreter/compiler subject. P1/P2 are required only within a chosen elective subject. No subject in this track is a prerequisite for either professional milestone, the core AI path, or the original final portfolio. Theory of computation remains an elective prerequisite only for the compiler branch. The mastery completion goal is all seven subjects and their practical work; it is not a new mandatory milestone. Begin whenever eligible, or after the professional milestones as recommended."
   ]
 }

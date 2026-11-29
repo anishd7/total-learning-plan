@@ -11,9 +11,10 @@ First-principles mastery for an experienced engineer. Preserve all content and u
 - Research mastery is a cross-track objective; the final integrated portfolio remains required beyond both milestones.
 - Optional head starts in the recommended schedule surface application/inference subjects that can be unlocked earlier without requiring unrelated later mastery. Complete their actual prerequisites first.
 - Modern C++ follows C and is a prerequisite for parallel computing; tracing garbage collection is taught explicitly in the existing Computer Systems: A Programmer's Perspective chapter 9.
+- Advanced computer systems mastery is a separate elective track: seven subjects, including the relocated and expanded interpreter/compiler subject. P1/P2 are required only within a chosen elective subject. No subject in this track is a prerequisite for either professional milestone, the core AI path, or the original final portfolio. Theory of computation remains an elective prerequisite only for the compiler branch. The mastery completion goal is all seven subjects and their practical work; it is not a new mandatory milestone. Begin whenever eligible, or after the professional milestones as recommended.
 
 ## Conceptual framework
-Foundational mathematics + systems → shared AI model foundations → application AND inference engineering → milestone 1 → advanced model and systems engineering → milestone 2. Independent mathematical, RL and specialized tracks may start whenever eligible. Research spans tracks; final portfolio E10 remains required.
+Foundational mathematics + systems → shared AI model foundations → application AND inference engineering → milestone 1 → advanced model and systems engineering → milestone 2. Independent mathematical, computer systems, RL and specialized tracks may start whenever eligible. Advanced computer systems mastery is not required for either professional milestone or the original final portfolio. Research spans tracks; final portfolio E10 remains required.
 
 ## Tracks and subject prerequisite graph
 ### Foundational mathematics (#11766c)
@@ -36,16 +37,15 @@ Foundational mathematics + systems → shared AI model foundations → applicati
 ### Foundational computer systems (#245c9a)
 - S0: C programming and Linux development tools | Core / required | Recommended stage 1 | earliest DAG level 1 | direct prerequisites: none | direct dependents: S2, S3, S8, S11, S14
 - S1: Computer construction: from hardware to software | Core / required | Recommended stage 1 | earliest DAG level 1 | direct prerequisites: none | direct dependents: S2, S12, S13
-- S2: Computer architecture and systems programming | Core / required | Recommended stage 2 | earliest DAG level 2 | direct prerequisites: S0, S1 | direct dependents: M14, S3, S5, S6, S8, S9, S12, S13, A7
-- S14: Modern C++ programming and resource management | Core / required | Recommended stage 2 | earliest DAG level 2 | direct prerequisites: S0 | direct dependents: S8
-- S3: Operating systems and concurrency | Core / required | Recommended stage 3 | earliest DAG level 3 | direct prerequisites: S2, S0 | direct dependents: S5, S6, S7, S8, S11, A7
+- S2: Computer architecture and systems programming | Core / required | Recommended stage 2 | earliest DAG level 2 | direct prerequisites: S0, S1 | direct dependents: M14, S3, S5, S6, S8, S9, S12, S13, A7, S15
+- S14: Modern C++ programming and resource management | Core / required | Recommended stage 2 | earliest DAG level 2 | direct prerequisites: S0 | direct dependents: S8, S17, S19
+- S3: Operating systems and concurrency | Core / required | Recommended stage 3 | earliest DAG level 3 | direct prerequisites: S2, S0 | direct dependents: S5, S6, S7, S8, S11, A7, S16
 - S5: Computer networking | Core / required | Recommended stage 4 | earliest DAG level 4 | direct prerequisites: S2, S3 | direct dependents: S7, S8, E0, E1, E3
 - S6: Database systems and internals | Core / required | Recommended stage 4 | earliest DAG level 4 | direct prerequisites: S2, S3 | direct dependents: E2
 - S4: Data structures and algorithms | Core / required | Recommended stage 11 | earliest DAG level 11 | direct prerequisites: M8, M10 | direct dependents: S7, S12, S13
 - S7: Distributed systems | Core / required | Recommended stage 12 | earliest DAG level 12 | direct prerequisites: S3, S4, S5 | direct dependents: A10, E3, E4, E6, E8
-- S10: Theory of computation | Elective / optional | Recommended stage 30 | earliest DAG level 11 | direct prerequisites: M8, M10 | direct dependents: none
+- S10: Theory of computation | Elective / optional | Recommended stage 30 | earliest DAG level 11 | direct prerequisites: M8, M10 | direct dependents: S18
 - S11: Operating system kernel implementation | Elective / optional | Recommended stage 30 | earliest DAG level 4 | direct prerequisites: S3, S0 | direct dependents: none
-- S12: Interpreters and compilers | Elective / optional | Recommended stage 30 | earliest DAG level 12 | direct prerequisites: S1, S2, S4 | direct dependents: none
 - S13: Binary analysis and reverse engineering (authorized labs) | Elective / optional | Recommended stage 30 | earliest DAG level 12 | direct prerequisites: S2, S4, S1 | direct dependents: none
 
 ### Shared AI model foundations (#79519b)
@@ -71,7 +71,7 @@ Foundational mathematics + systems → shared AI model foundations → applicati
 - E8: Multi-agent systems and orchestration | Core / required | Recommended stage 25 | earliest DAG level 24 | direct prerequisites: E7, S7 | direct dependents: E10
 
 ### AI inference engineering (#087f9b)
-- S8: Parallel computing and programming | Core / required | Recommended stage 20 | earliest DAG level 5 | direct prerequisites: S0, S2, S3, S5, S14 | direct dependents: S9, A10
+- S8: Parallel computing and programming | Core / required | Recommended stage 20 | earliest DAG level 5 | direct prerequisites: S0, S2, S3, S5, S14 | direct dependents: S9, A10, S20
 - A7: LLM inference and serving | Core / required | Recommended stage 20 | earliest DAG level 20 | direct prerequisites: A5, S2, S3, A6 | direct dependents: A8, A10, A12, E6
 - S9: GPU architecture and CUDA programming | Core / required | Recommended stage 21 | earliest DAG level 10 | direct prerequisites: S8, S2, M9 | direct dependents: A8, A10
 
@@ -92,6 +92,15 @@ Foundational mathematics + systems → shared AI model foundations → applicati
 - M23: Complex analysis | Elective / optional | Recommended stage 30 | earliest DAG level 8 | direct prerequisites: M6, M7 | direct dependents: none
 - M25: Linear algebra II — proof-based | Elective / optional | Recommended stage 30 | earliest DAG level 10 | direct prerequisites: M8, M9 | direct dependents: none
 - M24: Partial differential equations | Elective / optional | Recommended stage 31 | earliest DAG level 11 | direct prerequisites: M20, M7 | direct dependents: none
+
+### Advanced computer systems mastery (#426b80)
+- S12: Interpreters and language implementation | Elective / optional | Recommended stage 30 | earliest DAG level 12 | direct prerequisites: S1, S2, S4 | direct dependents: S18
+- S15: Advanced computer architecture and microarchitecture | Elective / optional | Recommended stage 30 | earliest DAG level 3 | direct prerequisites: S2 | direct dependents: S16
+- S16: Memory consistency and cache coherence | Elective / optional | Recommended stage 31 | earliest DAG level 4 | direct prerequisites: S15, S3 | direct dependents: S17
+- S18: Compiler theory and native code generation | Elective / optional | Recommended stage 31 | earliest DAG level 13 | direct prerequisites: S12, S10 | direct dependents: S19
+- S17: Advanced C++ and concurrent programming | Elective / optional | Recommended stage 32 | earliest DAG level 5 | direct prerequisites: S14, S16 | direct dependents: S20
+- S19: Advanced compilers and optimization | Elective / optional | Recommended stage 32 | earliest DAG level 14 | direct prerequisites: S18, S14 | direct dependents: none
+- S20: Systems performance engineering | Elective / optional | Recommended stage 33 | earliest DAG level 6 | direct prerequisites: S17, S8 | direct dependents: none
 
 ### Reinforcement learning mastery (#ad386b)
 - M15: Stochastic processes for AI | Core / required | Recommended stage 26 | earliest DAG level 12 | direct prerequisites: M11 | direct dependents: A9
@@ -405,7 +414,7 @@ Proceed into GPU kernels, distributed ML, training and full Stanford CS336. Rein
   - P2 Required companion · Use course handouts: model, systems, scaling, data, alignment. Reuse earlier projects where compatible.
 
 ### Independent later mastery & electives
-Advanced mathematics, specialized AI and optional systems depth. These are not gates for milestone 1. Begin sooner only if you deliberately choose to.
+Advanced mathematics, specialized AI and optional systems depth, including the independent Advanced Computer Systems Mastery track. The new systems mastery subjects are not gates for either professional milestone or the portfolio. Begin sooner only if you deliberately choose to.
 #### Stage 30 — parallel group
 - M13: Information theory for machine learning (Advanced mathematical mastery; Required later mastery)
   Complete first: Probability theory (stage 11); Linear algebra I — computational (stage 9)
@@ -448,10 +457,10 @@ Advanced mathematics, specialized AI and optional systems depth. These are not g
   Complete first: Operating systems and concurrency (stage 3); C programming and Linux development tools (stage 1)
   - P1 Primary · MIT 6.1810 — Operating System Engineering, xv6 book and labs [R082] — Read xv6 book and implement selected MIT 6.1810 labs.
   - P2 Required companion · MIT xv6 RISC-V source [R083] — Study source while implementing labs.
-- S12: Interpreters and compilers (Foundational computer systems; Elective / optional)
+- S12: Interpreters and language implementation (Advanced computer systems mastery; Elective / optional)
   Complete first: Computer construction: from hardware to software (stage 1); Computer architecture and systems programming (stage 2); Data structures and algorithms (stage 11)
-  - P1 Primary · Robert Nystrom — Crafting Interpreters [R084] — Build tree-walk interpreter and bytecode VM.
-  - P2 Required companion · Stanford CS143 — Compilers [R085] — Selected compiler modules and labs: parsing, IR, optimization, codegen.
+  - P1 Primary · Robert Nystrom — Crafting Interpreters [R084] — Complete the entire book in order, including both implementations of Lox and representative challenges.
+  - P2 Required practical work · Build and test jlox in Java and clox in C, including closures, object model, garbage collection and bytecode execution. Extend both or one implementation with an independently designed language feature.
 - S13: Binary analysis and reverse engineering (authorized labs) (Foundational computer systems; Elective / optional)
   Complete first: Computer architecture and systems programming (stage 2); Data structures and algorithms (stage 11); Computer construction: from hardware to software (stage 1)
   - P1 Primary · AI Engineering from Scratch — Phase 13: Tools & protocols [R152] — Lessons 32–45: ELF, disassembly, control flow, calling conventions, linking, compiler idioms, type recovery, dynamic analysis, bytecode, binary diffing, symbolic execution and AI-assisted analysis.
@@ -459,6 +468,11 @@ Advanced mathematics, specialized AI and optional systems depth. These are not g
   Complete first: Modern transformer architectures (stage 19)
   - P1 Primary · Stanford CS231n — Deep Learning for Computer Vision — Complete foundational CV course notes/labs (image classification, CNNs, optimization, detection/segmentation, vision transformers).
   - P2 Required companion · AI Engineering from Scratch — Phase 04: Computer vision [R143] — Lessons 01–08, 12–21, 24, 26–27: pixels, CNNs, transfer, detection, segmentation, video, 3D, ViT, edge, SSL, CLIP, OCR, retrieval, pose, open-vocabulary segmentation, depth and tracking. Generative vision and VLM integration follow A14/A16.
+- S15: Advanced computer architecture and microarchitecture (Advanced computer systems mastery; Elective / optional)
+  Complete first: Computer architecture and systems programming (stage 2)
+  - P1 Primary · John L. Hennessy & David A. Patterson — Computer Architecture: A Quantitative Approach, 6th ed. [R203] — Read the complete sixth-edition main text in published order with representative quantitative exercises; use appendices for needed background.
+  - P2 Required companion · MIT 6.823 — Computer System Architecture, Fall 2005 [R204] — Study public lecture notes and problem sets on ISA, pipelines/hazards, out-of-order execution, memory hierarchy and vector/thread parallelism. Older course examples complement the newer textbook; no matched full video series assumed.
+  - P2 Required practical work · Compile simple C/C++ loops for x86-64 and AArch64 with compiler target flags; compare instructions, calling conventions and vectorization. Model pipeline hazards and cache effects; evaluate throughput, latency and branch behavior with controlled experiments.
 
 #### Stage 31 — parallel group
 - M24: Partial differential equations (Advanced mathematical mastery; Elective / optional)
@@ -469,11 +483,29 @@ Advanced mathematics, specialized AI and optional systems depth. These are not g
   Complete first: Neural networks and deep learning fundamentals (stage 15); Modern transformer architectures (stage 19); Computer vision (stage 30)
   - P1 Primary · AI Engineering from Scratch — Phase 08: Generative AI [R147] — All lessons: autoencoders/VAEs, GANs, diffusion/DDPM, latent diffusion, conditioning, video/audio/3D generation, flow matching, visual autoregression and evaluation.
   - P2 Required companion · AI Engineering from Scratch — Phase 04: Computer vision [R143] — Lessons 09–11, 22–23, 28: GANs, diffusion, Gaussian splatting, diffusion transformers, world models/video diffusion.
+- S16: Memory consistency and cache coherence (Advanced computer systems mastery; Elective / optional)
+  Complete first: Advanced computer architecture and microarchitecture (stage 30); Operating systems and concurrency (stage 3)
+  - P1 Primary · Vijay Nagarajan, Daniel J. Sorin, Mark D. Hill & David A. Wood — A Primer on Memory Consistency and Cache Coherence, 2nd ed. [R205] — Read the full second edition (open-access text) in order, including coherence protocols and consistency models; work through representative examples and exercises.
+  - P2 Required companion · herdtools7 — memory-model litmus-test tools [R206] — Use herdtools7 to explore memory-model litmus tests for x86 TSO and AArch64, including message passing and store buffering.
+  - P2 Required practical work · Draw coherence state transitions for shared locations; predict permitted outcomes of litmus tests before checking the model. Explain how barriers and atomic operations affect ordering; distinguish architectural guarantees from empirical observations.
+- S18: Compiler theory and native code generation (Advanced computer systems mastery; Elective / optional)
+  Complete first: Interpreters and language implementation (stage 30); Theory of computation (stage 30)
+  - P1 Primary · Keith Cooper & Linda Torczon — Engineering a Compiler, 3rd ed. [R208] — Complete the entire third edition, in published order, with representative exercises on parsing, IR, runtime support, data flow, optimization and backend algorithms.
+  - P2 Required companion · Stanford CS143 / Alex Aiken — Compilers (Course and COOL project) [R085] — Complete Alex Aiken's Compilers lecture series, available written exercises and COOL compiler project. Use the official course archive and online course as available; course access may vary. The lecture course and Engineering a Compiler are not a matched textbook pair.
 
 #### Stage 32 — parallel group
 - A15: Speech and audio AI (Specialized AI architectures; Core / required)
   Complete first: Modern transformer architectures (stage 19); Generative models and diffusion (stage 31)
   - P1 Primary · AI Engineering from Scratch — Phase 06: Speech & audio [R145] — All lessons: waveforms, sampling, spectrograms, speech recognition, Whisper, speaker verification, TTS, voice conversion, audio codecs, VAD, streaming, evaluation and anti-spoofing.
+- S17: Advanced C++ and concurrent programming (Advanced computer systems mastery; Elective / optional)
+  Complete first: Modern C++ programming and resource management (stage 2); Memory consistency and cache coherence (stage 31)
+  - P1 Primary · Anthony Williams — C++ Concurrency in Action, 2nd ed. [R207] — Complete the full second edition with representative exercises, examples and implementations; the book targets C++17, so consult current standard/library documentation for newer primitives where needed.
+  - P2 Required practical work · Implement a mutex-based queue and SPSC lock-free ring buffer; test correctness under contention, justify acquire/release ordering and progress, compare against a more general queue, and examine ABA/reclamation where applicable. Use ThreadSanitizer where supported; test throughput and latency. A stress test alone is not a proof of correctness.
+- S19: Advanced compilers and optimization (Advanced computer systems mastery; Elective / optional)
+  Complete first: Compiler theory and native code generation (stage 31); Modern C++ programming and resource management (stage 2)
+  - P1 Primary · Cornell CS6120 — Advanced Compilers, Spring 2025 self-guided course [R212] — Complete all 14 self-guided lessons in order, including videos where provided, written notes, assigned research papers and implementation tasks in Bril/LLVM.
+  - P2 Required companion · LLVM — Kaleidoscope: My First Language Frontend [R213] — Complete the Kaleidoscope tutorial: frontend, LLVM IR, JIT, control flow, mutable variables, object-file emission and debug information; use a compatible LLVM version.
+  - P2 Required practical work · Implement and test an LLVM optimization pass; verify behavior on representative and adversarial inputs, inspect generated assembly and measure impact using reproducible benchmarks.
 
 #### Stage 33 — parallel group
 - A16: Multimodal AI architectures (Specialized AI architectures; Core / required)
@@ -481,6 +513,13 @@ Advanced mathematics, specialized AI and optional systems depth. These are not g
   - P1 Primary · AI Engineering from Scratch — Phase 12: Multimodal AI [R151] — All lessons: CLIP, Q-Former, Flamingo, LLaVA, high-resolution/long-video, early fusion, autoregressive/diffusion combinations, omni models, VLA, document understanding, multimodal RAG and agents.
   - P2 Required companion · AI Engineering from Scratch — Phase 04: Computer vision [R143] — Lesson 25: vision-language models.
   - P2 Required companion · AI Engineering from Scratch — Phase 19: Capstone projects [R158] — Lessons 58–63: vision encoder, projection, cross-attention, vision-language training and multimodal evaluation.
+- S20: Systems performance engineering (Advanced computer systems mastery; Elective / optional)
+  Complete first: Advanced C++ and concurrent programming (stage 32); Parallel computing and programming (stage 20)
+  - P1 Primary · Brendan Gregg — Systems Performance: Enterprise and the Cloud, 2nd ed. [R215] — Complete the full second edition, including methodology, CPU, memory, filesystems, storage, networking, observability, benchmarking and case studies; reproduce representative experiments on Linux.
+  - P2 Required companion · MIT 6.172 — Performance Engineering of Software Systems, Fall 2018 [R216] — Complete the public Fall 2018 lectures and available homework/projects, including locality, parallelism, vectorization and performance measurement. Adapt legacy tooling locally if needed.
+  - P2 Required companion · Apple Silicon CPU Optimization Guide [R217] — Study CPU optimization guidance for Apple Silicon; use it as an example of platform-specific investigation, not a universal specification.
+  - P2 Required companion · Arm — Neon Intrinsics Reference [R218] — Use the NEON reference to implement or inspect a vectorized kernel on AArch64; compare against scalar and auto-vectorized code.
+  - P2 Required practical work · Build a low-latency event-processing engine (e.g., market-data replay, inference scheduler or stream processor). Compare queue designs, alignment and cache behavior; benchmark scalar/auto-vectorized/intrinsic implementations, measure p50/p95/p99 latency and throughput, and report reproducible experiments. If only one ISA is available, cross-compile and inspect the other; do not claim unmeasured hardware performance.
 
 #### Stage 34 — parallel group
 - E9: Multimodal application and agent integration (Specialized AI architectures; Core / required)
@@ -851,7 +890,7 @@ Completion test: Complete and test all 12 projects, including the hardware, asse
 Track: Foundational computer systems
 Status: Core / required; recommended stage: 2; earliest DAG level: 2
 Direct prerequisites (graph): S0, S1
-Direct dependents (graph): M14, S3, S5, S6, S8, S9, S12, S13, A7
+Direct dependents (graph): M14, S3, S5, S6, S8, S9, S12, S13, A7, S15
 Before starting (syllabus): S0 and S1.
 Resources and assigned scope:
 - P1 Primary · Randal E. Bryant & David R. O’Hallaron — Computer Systems: A Programmer’s Perspective, 3rd ed. [R053] — Chapters 1–12, especially 2–6 and 8–9, 12.
@@ -874,7 +913,7 @@ Completion test: Do Data, Bomb, Cache and Malloc labs; add Shell/Proxy labs duri
 Track: Foundational computer systems
 Status: Core / required; recommended stage: 2; earliest DAG level: 2
 Direct prerequisites (graph): S0
-Direct dependents (graph): S8
+Direct dependents (graph): S8, S17, S19
 Before starting (syllabus): Complete C programming and Linux development tools. Existing software engineering experience is sufficient; no prior C++ assumed.
 Resources and assigned scope:
 - P1 Primary · Bjarne Stroustrup — A Tour of C++, 3rd ed. [R196] — Read the full C++20 book; focus on resource management, types, generic programming, standard library and concurrency.
@@ -891,7 +930,7 @@ Completion test: Build and test a move-only RAII wrapper, explain unique/shared/
 Track: Foundational computer systems
 Status: Core / required; recommended stage: 3; earliest DAG level: 3
 Direct prerequisites (graph): S2, S0
-Direct dependents (graph): S5, S6, S7, S8, S11, A7
+Direct dependents (graph): S5, S6, S7, S8, S11, A7, S16
 Before starting (syllabus): S2 and C fluency.
 Resources and assigned scope:
 - P1 Primary · Remzi & Andrea Arpaci-Dusseau — Operating Systems: Three Easy Pieces [R060] — Read virtualization, concurrency and persistence sections.
@@ -986,7 +1025,7 @@ Completion test: Complete MapReduce and selected Raft/KV labs, then extend to fu
 Track: Foundational computer systems
 Status: Elective / optional; recommended stage: 30; earliest DAG level: 11
 Direct prerequisites (graph): M8, M10
-Direct dependents (graph): none
+Direct dependents (graph): S18
 Before starting (syllabus): M8, M10; S4 useful.
 Resources and assigned scope:
 - P1 Primary · Michael Sipser — Introduction to the Theory of Computation, 3rd ed. [R087] — Read automata, regular/context-free languages, computability and complexity.
@@ -1013,24 +1052,6 @@ Topics covered: System calls and traps; Page tables; Copy-on-write; Locks; Files
 Coverage / required combination: Advanced elective; not required for GPU programming.
 Study in order: System calls, traps, page tables, copy-on-write, locks, file systems.
 Completion test: Complete syscall and page-table labs, then locking and filesystem work if desired.
-
-#### S12 — Interpreters and compilers
-Track: Foundational computer systems
-Status: Elective / optional; recommended stage: 30; earliest DAG level: 12
-Direct prerequisites (graph): S1, S2, S4
-Direct dependents (graph): none
-Before starting (syllabus): S1 (both Nand2Tetris parts), S2, S4; S10 automata useful, not required for Crafting Interpreters.
-Resources and assigned scope:
-- P1 Primary · Robert Nystrom — Crafting Interpreters [R084] — Build tree-walk interpreter and bytecode VM.
-  Resource URL: https://craftinginterpreters.com/
-- P2 Required companion · Stanford CS143 — Compilers [R085] — Selected compiler modules and labs: parsing, IR, optimization, codegen.
-  Resource URL: https://web.stanford.edu/class/cs143/
-- P5 Advanced extension · Alfred Aho, Monica Lam, Ravi Sethi & Jeffrey Ullman — Compilers: Principles, Techniques, and Tools, 2nd ed. [R086] — Formal compiler reference; later MLIR/Triton compiler internals.
-  Resource URL: https://books.google.com/books?q=Alfred+Aho%2C+Monica+Lam%2C+Ravi+Sethi+%26+Jeffrey+Ullman+%E2%80%94+Compilers%3A+Principles%2C+Techniques%2C+and+Tools%2C+2nd+ed.
-Topics covered: Lexing and parsing; Abstract syntax trees; Scope and evaluation; Tree-walk interpreter; Bytecode virtual machine; Object representation and garbage collection; Intermediate representation; Optimization and code generation
-Coverage / required combination: Build on the compiler and VM already implemented in S1; do not repeat Nand2Tetris Part II. Core interpreter work and compiler course complement each other; advanced elective for ML runtime specialization.
-Study in order: Lexing → parsing → ASTs → scope and evaluation → VM → IR → optimization/code generation.
-Completion test: Build an interpreter and compiler component; explain representation and optimization.
 
 #### S13 — Binary analysis and reverse engineering (authorized labs)
 Track: Foundational computer systems
@@ -1427,7 +1448,7 @@ Completion test: Compare single-agent vs multi-agent on bounded benchmark tasks;
 Track: AI inference engineering
 Status: Core / required; recommended stage: 20; earliest DAG level: 5
 Direct prerequisites (graph): S0, S2, S3, S5, S14
-Direct dependents (graph): S9, A10
+Direct dependents (graph): S9, A10, S20
 Before starting (syllabus): Complete S0, S2, S3 and S5; complete Modern C++ programming and resource management (S14) for the CS149 labs.
 Resources and assigned scope:
 - P1 Primary · Peter Pacheco & Matthew Malensek — An Introduction to Parallel Programming, 2nd ed. [R077] — Read parallel hardware/software basics, Pthreads, OpenMP and MPI.
@@ -1746,6 +1767,141 @@ Coverage / required combination:
 Study in order: Classical PDEs → boundary conditions → Fourier methods.
 Completion test: Solve a standard boundary-value problem and interpret the solution.
 
+### Advanced computer systems mastery
+
+#### S12 — Interpreters and language implementation
+Track: Advanced computer systems mastery
+Status: Elective / optional; recommended stage: 30; earliest DAG level: 12
+Direct prerequisites (graph): S1, S2, S4
+Direct dependents (graph): S18
+Before starting (syllabus): Complete computer construction, computer architecture/systems programming and algorithms; refresh C and Java as needed.
+Resources and assigned scope:
+- P1 Primary · Robert Nystrom — Crafting Interpreters [R084] — Complete the entire book in order, including both implementations of Lox and representative challenges.
+  Resource URL: https://craftinginterpreters.com/
+- P2 Required practical work · Build and test jlox in Java and clox in C, including closures, object model, garbage collection and bytecode execution. Extend both or one implementation with an independently designed language feature.
+Topics covered: Lexical analysis and recursive-descent parsing; Abstract syntax trees and evaluation; Static scope and resolution; Closures, functions and classes; Java tree-walking interpreter; C bytecode compiler and virtual machine; Stack frames and object representation; Mark-and-sweep garbage collection; Runtime optimization and testing
+Coverage / required combination: Nand2Tetris introduces language translation; this is deeper language and runtime implementation, not a native optimizing compiler. Follow the book's integrated explanations and code; implement independently, using book code/tests as reference. The existing CS143 and Dragon Book material moves to Compiler Theory and Native Code Generation.
+Study in order: Tree-walking interpreter → bytecode compiler and VM → GC and runtime optimization → independent extension.
+Completion test: Demonstrate working interpreters and tests, implement a feature independently, and explain scoping, closure capture, bytecode execution and GC invariants.
+
+#### S15 — Advanced computer architecture and microarchitecture
+Track: Advanced computer systems mastery
+Status: Elective / optional; recommended stage: 30; earliest DAG level: 3
+Direct prerequisites (graph): S2
+Direct dependents (graph): S16
+Before starting (syllabus): Complete Computer Architecture and Systems Programming; no AI or GPU specialization required.
+Resources and assigned scope:
+- P1 Primary · John L. Hennessy & David A. Patterson — Computer Architecture: A Quantitative Approach, 6th ed. [R203] — Read the complete sixth-edition main text in published order with representative quantitative exercises; use appendices for needed background.
+  Resource URL: https://shop.elsevier.com/books/computer-architecture/hennessy/978-0-12-811905-1
+- P2 Required companion · MIT 6.823 — Computer System Architecture, Fall 2005 [R204] — Study public lecture notes and problem sets on ISA, pipelines/hazards, out-of-order execution, memory hierarchy and vector/thread parallelism. Older course examples complement the newer textbook; no matched full video series assumed.
+  Resource URL: https://ocw.mit.edu/courses/6-823-computer-system-architecture-fall-2005/
+- P2 Required practical work · Compile simple C/C++ loops for x86-64 and AArch64 with compiler target flags; compare instructions, calling conventions and vectorization. Model pipeline hazards and cache effects; evaluate throughput, latency and branch behavior with controlled experiments.
+Topics covered: ISA design, RISC/CISC, encoding and addressing; Quantitative performance and energy tradeoffs; Pipelines, superscalar and out-of-order execution; Register renaming and speculation; Branch prediction and instruction-level parallelism; Cache hierarchies, prefetching and memory bandwidth; Vector, SIMD and multicore architectures; Thread-level and request-level parallelism; Domain-specific architectures
+Coverage / required combination: Build on CS:APP and introductory Patterson/Hennessy. Separate ISA guarantees from implementation details; the MIT archive is a problem-solving companion, not a matching textbook edition. Read architecture manuals when a platform-specific question arises.
+Study in order: Quantitative principles → memory hierarchy → instruction-level parallelism → vector/data parallelism → multicore/request-level parallelism and domain-specific architectures.
+Completion test: Explain an instruction's execution, model throughput and cache behavior, and compare generated assembly across ISAs without conflating ISA with microarchitecture.
+
+#### S16 — Memory consistency and cache coherence
+Track: Advanced computer systems mastery
+Status: Elective / optional; recommended stage: 31; earliest DAG level: 4
+Direct prerequisites (graph): S15, S3
+Direct dependents (graph): S17
+Before starting (syllabus): Complete Advanced Computer Architecture and Microarchitecture and Operating Systems and Concurrency.
+Resources and assigned scope:
+- P1 Primary · Vijay Nagarajan, Daniel J. Sorin, Mark D. Hill & David A. Wood — A Primer on Memory Consistency and Cache Coherence, 2nd ed. [R205] — Read the full second edition (open-access text) in order, including coherence protocols and consistency models; work through representative examples and exercises.
+  Resource URL: https://link.springer.com/book/10.1007/978-3-031-01764-3
+- P2 Required companion · herdtools7 — memory-model litmus-test tools [R206] — Use herdtools7 to explore memory-model litmus tests for x86 TSO and AArch64, including message passing and store buffering.
+  Resource URL: https://github.com/herd/herdtools7
+- P2 Required practical work · Draw coherence state transitions for shared locations; predict permitted outcomes of litmus tests before checking the model. Explain how barriers and atomic operations affect ordering; distinguish architectural guarantees from empirical observations.
+Topics covered: Coherence versus consistency; Sequential consistency and total store order; Relaxed hardware memory models; Store buffers and visibility; MSI/MESI and directory coherence; Atomic read-modify-write and memory barriers; Litmus tests and allowed outcomes; Synchronization and formal correctness
+Coverage / required combination: Study hardware-level guarantees before the C++ language-level memory model. Use modeled litmus tests rather than assuming that an outcome not observed in a benchmark is forbidden.
+Study in order: Sequential consistency → TSO and relaxed models → coherence protocols → fences, atomic operations and litmus tests.
+Completion test: Predict and justify allowed/forbidden outcomes, explain coherence state transitions and distinguish memory consistency from cache coherence.
+
+#### S18 — Compiler theory and native code generation
+Track: Advanced computer systems mastery
+Status: Elective / optional; recommended stage: 31; earliest DAG level: 13
+Direct prerequisites (graph): S12, S10
+Direct dependents (graph): S19
+Before starting (syllabus): Complete Interpreters and Language Implementation and Theory of Computation; the latter is required only if pursuing this branch.
+Resources and assigned scope:
+- P1 Primary · Keith Cooper & Linda Torczon — Engineering a Compiler, 3rd ed. [R208] — Complete the entire third edition, in published order, with representative exercises on parsing, IR, runtime support, data flow, optimization and backend algorithms.
+  Resource URL: https://shop.elsevier.com/books/engineering-a-compiler/cooper/978-0-12-815412-0
+- P2 Required companion · Stanford CS143 / Alex Aiken — Compilers (Course and COOL project) [R085] — Complete Alex Aiken's Compilers lecture series, available written exercises and COOL compiler project. Use the official course archive and online course as available; course access may vary. The lecture course and Engineering a Compiler are not a matched textbook pair.
+  Resource URL: https://web.stanford.edu/class/cs143/
+  Resource URL: https://www.edx.org/learn/computer-science/stanford-university-compilers
+- P3 Alternative · Nora Sandler — Writing a C Compiler [R209] — Alternative native-code implementation project: complete the full book and associated test suite instead of the COOL project. Keep the theoretical reading and lecture material.
+  Resource URL: https://nostarch.com/writing-c-compiler
+  Resource URL: https://github.com/nlsandler/writing-a-c-compiler-tests
+- P3 Alternative · Jeremy Siek — Essentials of Compilation (Python edition; alternative book/course) [R210] — Alternative integrated textbook/course route if a matched incremental curriculum is preferred; complete its full Python-edition compiler construction scope, and cover any missing theory/backend topics from Engineering a Compiler. Do not require both projects.
+  Resource URL: https://github.com/IUCompilerCourse/Essentials-of-Compilation
+  Resource URL: https://iucompilercourse.github.io/IU-Fall-2025/
+- P4 Supplemental · Alfred Aho, Monica Lam, Ravi Sethi & Jeffrey Ullman — Compilers: Principles, Techniques, and Tools, 2nd ed. [R086] — Formal reference for grammars, parsing, optimization and runtime systems; not a required cover-to-cover second book.
+  Resource URL: https://books.google.com/books?q=Alfred+Aho%2C+Monica+Lam%2C+Ravi+Sethi+%26+Jeffrey+Ullman+%E2%80%94+Compilers%3A+Principles%2C+Techniques%2C+and+Tools%2C+2nd+ed.
+- P4 Supplemental · Andrew Appel & Jens Palsberg — Modern Compiler Implementation in Java, 2nd ed. [R211] — Alternative explanations of academic compiler construction; not an additional full project.
+  Resource URL: https://www.cs.princeton.edu/~appel/modern/java/
+Topics covered: Formal grammars and LL/LR parsing; Semantic analysis and type checking; Intermediate representations and control flow; Activation records, calling conventions and runtime support; Data-flow analysis and SSA; Code optimization; Instruction selection and scheduling; Register allocation; Native assembly and executable generation
+Coverage / required combination: Read the primary textbook as theoretical backbone; use Stanford lectures for explanations and a complete compiler project. The COOL project targets a teaching architecture (MIPS); Sandler's alternative targets x86-64. Both teach native-code translation. Retain the advanced compiler material for the next subject. Theory of Computation is an existing elective prerequisite for this elective, not for core AI.
+Study in order: Lexing/parsing → semantics/types → IR and runtime → data-flow/optimization → code selection, scheduling and allocation → native code and tests.
+Completion test: Build a compiler that passes its chosen project tests; explain a source-to-machine-code translation, calling conventions, register allocation and representative optimization correctness.
+
+#### S17 — Advanced C++ and concurrent programming
+Track: Advanced computer systems mastery
+Status: Elective / optional; recommended stage: 32; earliest DAG level: 5
+Direct prerequisites (graph): S14, S16
+Direct dependents (graph): S20
+Before starting (syllabus): Complete Modern C++ Programming and Resource Management and Memory Consistency and Cache Coherence.
+Resources and assigned scope:
+- P1 Primary · Anthony Williams — C++ Concurrency in Action, 2nd ed. [R207] — Complete the full second edition with representative exercises, examples and implementations; the book targets C++17, so consult current standard/library documentation for newer primitives where needed.
+  Resource URL: https://www.manning.com/books/c-plus-plus-concurrency-in-action-second-edition
+- P2 Required practical work · Implement a mutex-based queue and SPSC lock-free ring buffer; test correctness under contention, justify acquire/release ordering and progress, compare against a more general queue, and examine ABA/reclamation where applicable. Use ThreadSanitizer where supported; test throughput and latency. A stress test alone is not a proof of correctness.
+Topics covered: C++ memory model and data races; Happens-before, acquire/release and sequential consistency; Atomics and compare-exchange; Lock-free and wait-free progress guarantees; Concurrent stacks and queues; ABA and safe memory reclamation; Thread pools, futures and parallel algorithms; Design, verification, testing and benchmarking
+Coverage / required combination: Connect C++ abstract-machine guarantees to the hardware models studied earlier. Prioritize correctness and lifetime management before optimizing; use standard atomics rather than relying on x86-specific behavior.
+Study in order: Threads and synchronization → atomics and memory model → concurrent data structures → lock-free design and reclamation → testing and performance.
+Completion test: Explain happens-before and progress guarantees, implement and validate a bounded lock-free queue, and demonstrate why its ordering is sufficient on weakly ordered architectures.
+
+#### S19 — Advanced compilers and optimization
+Track: Advanced computer systems mastery
+Status: Elective / optional; recommended stage: 32; earliest DAG level: 14
+Direct prerequisites (graph): S18, S14
+Direct dependents (graph): none
+Before starting (syllabus): Complete Compiler Theory and Native Code Generation and Modern C++ Programming and Resource Management.
+Resources and assigned scope:
+- P1 Primary · Cornell CS6120 — Advanced Compilers, Spring 2025 self-guided course [R212] — Complete all 14 self-guided lessons in order, including videos where provided, written notes, assigned research papers and implementation tasks in Bril/LLVM.
+  Resource URL: https://www.cs.cornell.edu/courses/cs6120/2025sp/self-guided/
+- P2 Required companion · LLVM — Kaleidoscope: My First Language Frontend [R213] — Complete the Kaleidoscope tutorial: frontend, LLVM IR, JIT, control flow, mutable variables, object-file emission and debug information; use a compatible LLVM version.
+  Resource URL: https://llvm.org/docs/tutorial/MyFirstLanguageFrontend/index.html
+- P2 Required practical work · Implement and test an LLVM optimization pass; verify behavior on representative and adversarial inputs, inspect generated assembly and measure impact using reproducible benchmarks.
+- P4 Supplemental · MLIR — Toy tutorial [R214] — Optional multilevel IR and lowering extension for ML/AI compilers; complete the Toy tutorial when pursuing AI compiler specialization.
+  Resource URL: https://mlir.llvm.org/docs/Tutorials/Toy/
+Topics covered: Control-flow graphs, dominance and SSA; Local and global analysis and optimization; Data-flow frameworks; Loop transformations and alias analysis; Interprocedural analysis; LLVM IR and optimization passes; Memory management and garbage collection; JIT and dynamic compilers; Concurrency, parallelism and vectorization; Compiler correctness, evaluation and research
+Coverage / required combination: CS6120 is a deliberately self-guided research-oriented course. Implement the assigned transformations rather than just watching videos. Kaleidoscope adds end-to-end LLVM frontend/backend experience. Neither LLVM nor MLIR is required for ordinary AI application/inference engineering.
+Study in order: Follow Cornell's lesson and paper order; interleave LLVM practice around its LLVM unit and complete the tutorial/project before final validation.
+Completion test: Complete assigned implementation tasks and a tested LLVM pass; show semantic preservation and explain the performance results.
+
+#### S20 — Systems performance engineering
+Track: Advanced computer systems mastery
+Status: Elective / optional; recommended stage: 33; earliest DAG level: 6
+Direct prerequisites (graph): S17, S8
+Direct dependents (graph): none
+Before starting (syllabus): Complete Advanced C++ and Concurrent Programming and Parallel Computing and Programming; access to ARM64 is useful but not required for cross-compilation study.
+Resources and assigned scope:
+- P1 Primary · Brendan Gregg — Systems Performance: Enterprise and the Cloud, 2nd ed. [R215] — Complete the full second edition, including methodology, CPU, memory, filesystems, storage, networking, observability, benchmarking and case studies; reproduce representative experiments on Linux.
+  Resource URL: https://www.brendangregg.com/systems-performance-2nd-edition-book.html
+- P2 Required companion · MIT 6.172 — Performance Engineering of Software Systems, Fall 2018 [R216] — Complete the public Fall 2018 lectures and available homework/projects, including locality, parallelism, vectorization and performance measurement. Adapt legacy tooling locally if needed.
+  Resource URL: https://ocw.mit.edu/courses/6-172-performance-engineering-of-software-systems-fall-2018/
+- P2 Required companion · Apple Silicon CPU Optimization Guide [R217] — Study CPU optimization guidance for Apple Silicon; use it as an example of platform-specific investigation, not a universal specification.
+  Resource URL: https://developer.apple.com/documentation/apple-silicon/cpu-optimization-guide
+- P2 Required companion · Arm — Neon Intrinsics Reference [R218] — Use the NEON reference to implement or inspect a vectorized kernel on AArch64; compare against scalar and auto-vectorized code.
+  Resource URL: https://arm-software.github.io/acle/neon_intrinsics/advsimd.html
+- P4 Supplemental · Intel — Intrinsics Guide [R219] — Consult x86 SIMD intrinsics to contrast available operations and compile target-specific variants.
+  Resource URL: https://www.intel.com/content/www/us/en/docs/intrinsics-guide/index.html
+- P2 Required practical work · Build a low-latency event-processing engine (e.g., market-data replay, inference scheduler or stream processor). Compare queue designs, alignment and cache behavior; benchmark scalar/auto-vectorized/intrinsic implementations, measure p50/p95/p99 latency and throughput, and report reproducible experiments. If only one ISA is available, cross-compile and inspect the other; do not claim unmeasured hardware performance.
+Topics covered: Performance methodology and measurement; CPU, memory, filesystem, storage and networking bottlenecks; Hardware performance counters and profiling; Latency distributions, tail latency and jitter; Cache-aware data layout and false sharing; Branch prediction and instruction throughput; Compiler optimization reports and auto-vectorization; SIMD intrinsics: NEON and x86 SIMD; Benchmark design, noise and reproducibility; Low-latency event processing
+Coverage / required combination: Gregg provides systems-wide diagnostic methodology; MIT 6.172 supplies code-level optimization and projects. Apply architecture, concurrency and parallel computing foundations. Advanced Compilers and Optimization is valuable complementary study but not a mandatory gate for this subject; compiler specialization is a separate branch. No finance-specific mechanics assumed.
+Study in order: Methodology → CPU/memory → locality and vectorization → system profiling and I/O → latency experiments → integrated performance project.
+Completion test: Deliver a correct event engine with reproducible benchmark report, explain measured bottlenecks from first principles, and justify every optimization using measurements and correctness tests.
+
 ### Reinforcement learning mastery
 
 #### M15 — Stochastic processes for AI
@@ -1953,7 +2109,7 @@ Completion test: Build multimodal document QA or consented voice assistant with 
 - R082 MIT 6.1810 — Operating System Engineering, xv6 book and labs (Course/book) — https://pdos.csail.mit.edu/6.828/2025/overview.html
 - R083 MIT xv6 RISC-V source (Code) — https://github.com/mit-pdos/xv6-riscv
 - R084 Robert Nystrom — Crafting Interpreters (Textbook) — https://craftinginterpreters.com/
-- R085 Stanford CS143 — Compilers (Course) — https://web.stanford.edu/class/cs143/
+- R085 Stanford CS143 / Alex Aiken — Compilers (Course and COOL project) — https://web.stanford.edu/class/cs143/ ; https://www.edx.org/learn/computer-science/stanford-university-compilers
 - R086 Alfred Aho, Monica Lam, Ravi Sethi & Jeffrey Ullman — Compilers: Principles, Techniques, and Tools, 2nd ed. (Textbook • book lookup) — https://books.google.com/books?q=Alfred+Aho%2C+Monica+Lam%2C+Ravi+Sethi+%26+Jeffrey+Ullman+%E2%80%94+Compilers%3A+Principles%2C+Techniques%2C+and+Tools%2C+2nd+ed.
 - R087 Michael Sipser — Introduction to the Theory of Computation, 3rd ed. (Textbook) — https://ocw.mit.edu/courses/18-404j-theory-of-computation-fall-2020/pages/readings/
 - R088 MIT 18.404J — Theory of Computation (Course) — https://ocw.mit.edu/courses/18-404j-theory-of-computation-fall-2020/
@@ -2071,6 +2227,23 @@ Completion test: Build multimodal document QA or consented voice assistant with 
 - R200 Stanford CS229 — Machine Learning, Spring 2022 (Course) — https://www.youtube.com/playlist?list=PLoROMvodv4rNyWOpJg_Yh4NSqI4Z4vOYy ; https://cs229.stanford.edu/lectures-spring2022/main_notes.pdf ; https://cs229.stanford.edu/syllabus-spring2022.html
 - R201 Trevor Hastie, Robert Tibshirani & Jerome Friedman — The Elements of Statistical Learning, 2nd ed. (Textbook) — https://hastie.su.domains/ElemStatLearn/
 - R202 Stanford CS229 — Machine Learning, Spring 2026 (Course) — https://cs229.stanford.edu/index.html-spr26 ; https://www.youtube.com/watch?v=DATnpGoGhM8 ; https://cs229.stanford.edu/main_notes.pdf
+- R203 John L. Hennessy & David A. Patterson — Computer Architecture: A Quantitative Approach, 6th ed. (Textbook) — https://shop.elsevier.com/books/computer-architecture/hennessy/978-0-12-811905-1
+- R204 MIT 6.823 — Computer System Architecture, Fall 2005 (OpenCourseWare) — https://ocw.mit.edu/courses/6-823-computer-system-architecture-fall-2005/
+- R205 Vijay Nagarajan, Daniel J. Sorin, Mark D. Hill & David A. Wood — A Primer on Memory Consistency and Cache Coherence, 2nd ed. (Textbook) — https://link.springer.com/book/10.1007/978-3-031-01764-3
+- R206 herdtools7 — memory-model litmus-test tools — https://github.com/herd/herdtools7
+- R207 Anthony Williams — C++ Concurrency in Action, 2nd ed. (Textbook) — https://www.manning.com/books/c-plus-plus-concurrency-in-action-second-edition
+- R208 Keith Cooper & Linda Torczon — Engineering a Compiler, 3rd ed. (Textbook) — https://shop.elsevier.com/books/engineering-a-compiler/cooper/978-0-12-815412-0
+- R209 Nora Sandler — Writing a C Compiler (Textbook and tests) — https://nostarch.com/writing-c-compiler ; https://github.com/nlsandler/writing-a-c-compiler-tests
+- R210 Jeremy Siek — Essentials of Compilation (Python edition; alternative book/course) — https://github.com/IUCompilerCourse/Essentials-of-Compilation ; https://iucompilercourse.github.io/IU-Fall-2025/
+- R211 Andrew Appel & Jens Palsberg — Modern Compiler Implementation in Java, 2nd ed. (Textbook) — https://www.cs.princeton.edu/~appel/modern/java/
+- R212 Cornell CS6120 — Advanced Compilers, Spring 2025 self-guided course — https://www.cs.cornell.edu/courses/cs6120/2025sp/self-guided/
+- R213 LLVM — Kaleidoscope: My First Language Frontend (Tutorial) — https://llvm.org/docs/tutorial/MyFirstLanguageFrontend/index.html
+- R214 MLIR — Toy tutorial (Tutorial) — https://mlir.llvm.org/docs/Tutorials/Toy/
+- R215 Brendan Gregg — Systems Performance: Enterprise and the Cloud, 2nd ed. (Textbook) — https://www.brendangregg.com/systems-performance-2nd-edition-book.html
+- R216 MIT 6.172 — Performance Engineering of Software Systems, Fall 2018 (OpenCourseWare) — https://ocw.mit.edu/courses/6-172-performance-engineering-of-software-systems-fall-2018/
+- R217 Apple Silicon CPU Optimization Guide (Platform documentation) — https://developer.apple.com/documentation/apple-silicon/cpu-optimization-guide
+- R218 Arm — Neon Intrinsics Reference (Platform documentation) — https://arm-software.github.io/acle/neon_intrinsics/advsimd.html
+- R219 Intel — Intrinsics Guide (Platform documentation) — https://www.intel.com/content/www/us/en/docs/intrinsics-guide/index.html
 
 ## Source lesson mapping and study method
 SOURCE GUIDEAI Engineering from Scratch — Lesson Mapping & Books
