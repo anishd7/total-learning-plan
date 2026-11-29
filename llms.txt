@@ -1,6 +1,5 @@
-# MASTER LEARNING ROADMAP — V11
+# MASTER LEARNING ROADMAP — V12
 Source: https://anishd7.github.io/total-learning-plan/
-Baseline V10 blobs: 994fd806bc50ddcb13cb7a7c73a9afe86fd0014f (HTML), 93c3655a8ebc5f472cf712a0b8c9db083657f147 (text)
 
 ## Curriculum purpose and interpretation
 First-principles mastery for an experienced engineer. Preserve all content and use full study blocks. P1 primary, P2 required companion, P3 alternative, P4 optional supplement, P5 optional extension.
