@@ -1,9 +1,9 @@
-# LLM HANDOFF — Total Learning Plan (V12 production)
-Last updated: 2026-11-29
+# LLM HANDOFF — Total Learning Plan (V13 production)
+Last updated: 2026-12-22
 Repository: https://github.com/anishd7/total-learning-plan
 Current production: https://anishd7.github.io/total-learning-plan/
 Canonical files: root curriculum.json and build.mjs; root llms.txt is the complete current curriculum.
-Current version: V12. The original V11 pre-advanced-systems-track snapshot is archived under v11/. Historical instructions below are retained for provenance; the production promotion and later updates supersede all preview-only instructions.
+Current version: V13. V12 is archived under v12/. See the V13 production update at the end for current sequencing and validation. The original V11 pre-advanced-systems-track snapshot is archived under v11/. Historical instructions below are retained for provenance; the production promotion and later updates supersede all preview-only instructions.
 
 ## Read this first
 The user is an experienced software engineer building a long-term, rigorous first-principles curriculum across mathematics, computer systems, machine learning, deep learning, model inference, AI application engineering and advanced AI model/systems engineering. They are not optimizing for the fastest possible completion of Chip Huyen or merely using AI APIs. They want to understand mechanisms sufficiently to reason independently about unfamiliar problems, then deepen that knowledge in advanced subjects. They explicitly want breadth and depth, coherent whole-course/textbook study blocks, and educational progression without unnecessarily blocking dependencies.
@@ -101,3 +101,12 @@ User approved a separate seven-subject track for advanced systems depth (includi
 
 ## V12 version promotion — 2026-11-29
 User explicitly requested V12 and removal of the V10 reference from the current page. Version is now sourced from curriculum.json by the generator. Removed the old archive link from current HTML and the old baseline line from current llms.txt; retained historical baseline metadata and files. Archived the complete pre-advanced-systems V11 site from commit bf48d1dbbac016c52c49d777ed32d9da7130687c under v11/ (including its relative V10 archive target). No educational changes: all 76 subjects, 10 tracks, 219 resources, 192 edges, 35 recommended stages, 44/50 milestone closures unchanged. Live GitHub Pages deployment not independently verified.
+
+## V13 production update
+
+- The current plan has 10 tracks, 88 subjects, 298 directory entries and 47 recommended stages, plus optional stage 0. The hard prerequisite graph has 31 levels. Milestone maps contain 57 and 62 subjects including the optional E15 collection.
+- A18–A22 add introductory ML, deep learning, KV caching, reasoning and Hugging Face tooling. A7 expands serving and benchmarks. Mathematics, binary analysis, training, diffusion, audio and multimodal subjects gain additional readings and labs.
+- After shared foundations, study parallel computing, inference and CUDA, then Stanford CS336 (Spring 2026 primary, Spring 2025 alternative) and CS329Z. CS336 now belongs to Milestone 1. GPU kernels, distributed ML, stochastic processes, RL and advanced training follow the application phase. This supersedes earlier CS336 deferral instructions.
+- E11–E17 cover agent engineering, statistics for evaluation, AI-assisted development, customer projects, electives, the complete AI Engineering from Scratch repository and interview preparation. Evaluation (E5) precedes retrieval, tools and agents. The repository assignments from E0–E8 are preserved together in E16 in phase order. All V12 resources are retained.
+- The supplied V13 patch ends at R284. R285–R298 add Claude introductions in E1, risk in E5, architecture and deployment in E6, and delivery and adoption in E14. E1, E6 and E14 link to the Developer, Architect and Forward Deployed Engineer checklists. Keep all distinct overlapping materials, including the original Academy resources and links in E1, E3, E6, E13 and E14. The earlier Spring 2025 completion test remains with the alternative.
+- Edit curriculum.json and build.mjs and run `node build.mjs` to regenerate the five published outputs. Keep the archived versions unchanged.
