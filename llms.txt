@@ -165,6 +165,7 @@ Build mathematics and computer systems in parallel; start model subjects as thei
 - M3: Trigonometry — geometry, rotations and periodic functions (Foundational mathematics; Core / required)
   Complete first: Basic mathematics: algebra, geometry and trigonometry (stage 2)
   - P1 Primary · I. M. Gelfand & Mark Saul — Trigonometry [R138] — Complete all ten chapters (2001 edition, 229 numbered pages), with derivations and representative exercises in one continuous block.
+  - P2 Required companion · Philip Healy and contributors — Solutions for Trigonometry by Gelfand & Saul [R324] — After attempting an exercise, look up the textbook page and problem number to check your reasoning. This unofficial manual covers chapters 0–9 and may omit individual exercises.
   - P2 Required companion · Khan Academy — Trigonometry [R136] — Use targeted practice and mastery checks, especially radians, unit-circle values, graphs, identities and equations; do not repeat the entire course.
 - S3: Operating systems and concurrency (Foundational computer systems; Core / required)
   Complete first: Computer architecture and systems programming (stage 2); C programming and Linux development tools (stage 1)
@@ -774,6 +775,9 @@ Before starting (syllabus): Complete M2, including both Serge Lang — Basic Mat
 Resources and assigned scope:
 - P1 Primary · I. M. Gelfand & Mark Saul — Trigonometry [R138] — Complete all ten chapters (2001 edition, 229 numbered pages), with derivations and representative exercises in one continuous block.
   Resource URL: https://link.springer.com/book/10.1007/978-1-4612-0149-6
+- P2 Required companion · Philip Healy and contributors — Solutions for Trigonometry by Gelfand & Saul [R324] — After attempting an exercise, look up the textbook page and problem number to check your reasoning. This unofficial manual covers chapters 0–9 and may omit individual exercises.
+  Resource URL: https://philip-healy.github.io/gelfand-trigonometry-solutions/gelfand-trigonometry-solutions.pdf
+  Resource URL: https://philip-healy.github.io/gelfand-trigonometry-solutions/gelfand-trigonometry-solutions.html
 - P2 Required companion · Khan Academy — Trigonometry [R136] — Use targeted practice and mastery checks, especially radians, unit-circle values, graphs, identities and equations; do not repeat the entire course.
   Resource URL: https://www.khanacademy.org/math/trigonometry
 Topics covered: Right-triangle ratios; Triangle geometry; Sine and cosine laws; Angles and rotations; Radians and unit circle; Addition formulas; Trigonometric identities; Graphs and periodicity; Inverse functions and equations
@@ -2961,6 +2965,7 @@ Completion test: Build multimodal document QA or consented voice assistant with 
 - R321 Hamel Husain — A Field Guide to Rapidly Improving AI Products — https://hamel.dev/blog/posts/field-guide/index.html
 - R322 Educative — Grokking the Generative AI System Design Interview — https://www.educative.io/courses/generative-ai-system-design
 - R323 ByteByteGo — Generative AI System Design Interview — https://bytebytego.com/courses/genai-system-design-interview/introduction-and-overview
+- R324 Philip Healy and contributors — Solutions for Trigonometry by Gelfand & Saul (Unofficial solutions manual) — https://philip-healy.github.io/gelfand-trigonometry-solutions/gelfand-trigonometry-solutions.pdf ; https://philip-healy.github.io/gelfand-trigonometry-solutions/gelfand-trigonometry-solutions.html
 
 ## Source lesson mapping and study method
 SOURCE GUIDEAI Engineering from Scratch — Lesson Mapping & Books

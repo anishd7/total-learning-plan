@@ -104,7 +104,7 @@ User explicitly requested V12 and removal of the V10 reference from the current 
 
 ## V13 production update
 
-- The current plan has 10 tracks, 88 subjects, 323 directory entries and 47 recommended stages, plus optional stage 0. The hard prerequisite graph has 31 levels. Milestone maps contain 57 and 62 subjects including the optional E15 collection.
+- The current plan has 10 tracks, 88 subjects, 324 directory entries and 47 recommended stages, plus optional stage 0. The hard prerequisite graph has 31 levels. Milestone maps contain 57 and 62 subjects including the optional E15 collection.
 - A18–A22 add introductory ML, deep learning, KV caching, reasoning and Hugging Face tooling. A7 expands serving and benchmarks. Mathematics, binary analysis, training, diffusion, audio and multimodal subjects gain additional readings and labs.
 - After shared foundations, study parallel computing, inference and CUDA, then Stanford CS336 (Spring 2026 primary, Spring 2025 alternative) and CS329Z. CS336 now belongs to Milestone 1. GPU kernels, distributed ML, stochastic processes, RL and advanced training follow the application phase. This supersedes earlier CS336 deferral instructions.
 - E11–E17 cover agent engineering, statistics for evaluation, AI-assisted development, customer projects, electives, the complete AI Engineering from Scratch repository and interview preparation. Evaluation (E5) precedes retrieval, tools and agents. The repository assignments from E0–E8 are preserved together in E16 in phase order. All V12 resources are retained.
@@ -117,3 +117,7 @@ User explicitly requested V12 and removal of the V10 reference from the current 
 - Added directory entries R299–R323 for previously unindexed readings, courses and documentation. Exercises link to their assigned texts, labs or project references. Replaced generic book searches with book-specific pages and repaired malformed links. Use linkLabels for readable source names where a row has several links.
 - Part 2 begins with the complete AI inference engineering track in Stages 24–25. CS336 and CS329Z follow in Stages 26–27. Tracks group subjects by skill. Study journey groups the same subjects by recommended sequence.
 - The build checks source URL syntax and presence. Recheck external availability independently when updating the resources.
+
+## M3 trigonometry update
+
+R324 links to the unofficial worked solutions by Philip Healy and contributors in PDF and HTML. Use this P2 reference to check attempted exercises by page. Gelfand and Saul remain primary, and Khan Academy remains a required companion. The curriculum now has 380 assignments.
