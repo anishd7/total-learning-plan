@@ -126,6 +126,7 @@ Foundational mathematics + systems → shared AI model foundations → inference
 - E9: Multimodal application and agent integration | Core / required | Recommended stage 46 | earliest DAG level 27 | direct prerequisites: A16, E4, E5 | direct dependents: E10
 
 ## Recommended study stages
+Tracks group subjects by skill. Study stages show when to take them. Resources are listed by priority within each subject. Follow the topic order for the sequence of study.
 Optional parallel-track head starts: professional-path subjects may be taken before recommended placement if every hard prerequisite is complete. Earliest eligibility levels are listed in the subject graph.
 Optional stage 0: M0 arithmetic refresher, not a prerequisite.
 ### Foundations & shared AI model foundations
@@ -332,12 +333,13 @@ Build mathematics and computer systems in parallel; start model subjects as thei
 #### Stage 21 — parallel group
 - A21: Reasoning models (Shared AI model foundations; Core / required)
   Complete first: Language models and transformers (stage 19); KV cache and efficient generation (stage 20)
-  - P1 Primary · Sebastian Raschka — Build a Reasoning Model (From Scratch) — Whole book, with its companion code.
+  - P1 Primary · Sebastian Raschka — Build a Reasoning Model (From Scratch) — Whole book, with its companion code. [R299]
 
 #### Stage 22 — parallel group
 - A6: Modern transformer architectures (Shared AI model foundations; Core / required)
   Complete first: Language models and transformers (stage 19); NLP foundations and retrieval concepts (stage 17); Reasoning models (stage 21)
   - P1 Primary · AI Engineering from Scratch — Phase 07: Transformers deep dive [R146] — Lessons 01–11, 13–15: all architecture and scaling lessons (12/16 belong to A7). Implement encoder/decoder, BERT, GPT, T5/BART, RoPE, ALiBi, MoE, sliding/sparse/differential attention; ViT and Whisper architecture overview.
+  - P1 Primary · Stanford CME295 — Transformers and Large Language Models [R238] — All 9 lectures plus the midterm and final with solutions; a second primary alongside the repository phase 7 lessons.
   - P2 Required companion · Vaswani et al. — Attention Is All You Need [R185] — Read and reproduce encoder-decoder attention shapes.
   - P2 Required companion · Devlin et al. — BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding [R184] — Masked-language modeling and bidirectional attention.
   - P2 Required companion · Raffel et al. — Exploring the Limits of Transfer Learning with a Unified Text-to-Text Transformer [R188] — Text-to-text encoder-decoder architecture.
@@ -345,7 +347,6 @@ Build mathematics and computer systems in parallel; start model subjects as thei
   - P2 Required companion · Press et al. — Train Short, Test Long: Attention with Linear Biases [R189] — Linear attention biases.
   - P2 Required companion · Fedus et al. — Switch Transformers [R187] — Sparse expert routing and load balancing.
   - P2 Required companion · AI Engineering from Scratch — Phase 10: LLMs from scratch [R149] — Lessons 14, 16–18, 20–21 and other architecture-only lessons: model walkthroughs, differential/native sparse attention, MTP, DeepSeek and hybrid SSMs.
-  - P1 Primary · Stanford CME295 — Transformers and Large Language Models [R238] — All 9 lectures plus the midterm and final with solutions; a second primary alongside the repository phase 7 lessons.
 
 #### Stage 23 — parallel group
 - A22: Hugging Face LLM tooling (Shared AI model foundations; Core / required)
@@ -354,8 +355,8 @@ Build mathematics and computer systems in parallel; start model subjects as thei
   - P2 Required companion · Unsloth — documentation [R236] — Efficient fine-tuning companion.
   - P2 Required companion · Hugging Face — TRL documentation [R237] — Supervised fine-tuning, DPO and GRPO trainers.
 
-### Inference foundations & language modeling from scratch
-LLM inference and serving, parallel computing, GPU/CUDA programming, full Stanford CS336 and Stanford CS329Z as the overview of AI engineering, before the application track.
+### AI inference engineering & language modeling
+Study parallel computing and LLM serving in Stage 24, then GPU architecture and CUDA in Stage 25. Apply those skills in Stanford CS336 at Stage 26. Stanford CS329Z introduces agent engineering at Stage 27.
 #### Stage 24 — parallel group
 - S8: Parallel computing and programming (AI inference engineering; Core / required)
   Complete first: C programming and Linux development tools (stage 1); Computer architecture and systems programming (stage 2); Operating systems and concurrency (stage 3); Computer networking (stage 4); Modern C++ programming and resource management (stage 2)
@@ -364,10 +365,10 @@ LLM inference and serving, parallel computing, GPU/CUDA programming, full Stanfo
 - A7: LLM inference and serving (AI inference engineering; Core / required)
   Complete first: Language models and transformers (stage 19); Computer architecture and systems programming (stage 2); Operating systems and concurrency (stage 3); Modern transformer architectures (stage 22); Hugging Face LLM tooling (stage 23)
   - P1 Primary · DeepLearning.AI — Fast & Efficient LLM Inference with vLLM [R105] — Complete course on efficient inference, memory, batching, caching and quantization.
+  - P1 Primary · Philip Kiely — Inference Engineering [R240] — Whole book (free online).
   - P2 Required companion · Raschka — LLMs-from-scratch companion code and bonus material [R103] ; Hugging Face Transformers — How caching works [R104] ; Stanford CS336 — Language Modeling from Scratch, Spring 2025 [R111] ; Yu et al. — Orca: A Distributed Serving System for Transformer-Based Generative Models (2022) [R107] ; Kwon et al. — Efficient Memory Management for Large Language Model Serving with PagedAttention (2023) [R108] ; vLLM — Serve benchmark [R116] — Implement KV cache; read HF cache guide; CS336 inference lecture; read Orca/PagedAttention after course; benchmark serving.
   - P2 Required companion · AI Engineering from Scratch — Phase 07: Transformers deep dive [R146] — Lessons 12 and 16: KV cache, FlashAttention overview, speculative decoding. Implement basic cache and draft/verify; GPU kernels follow in A8.
   - P2 Required companion · AI Engineering from Scratch — Phase 10: LLMs from scratch [R149] — Lessons 11–12, 15, 22, 25: quantization, inference, speculative/EAGLE and asynchronous inference.
-  - P1 Primary · Philip Kiely — Inference Engineering [R240] — Whole book (free online).
   - P2 Required companion · SGLang — documentation [R241] — Quickstart, Server Arguments, Benchmark and Profiling.
   - P2 Required companion · Zheng et al. — SGLang: Efficient Execution of Structured Language Model Programs [R242] — RadixAttention and KV cache reuse.
   - P2 Required companion · Leviathan et al. — Fast Inference from Transformers via Speculative Decoding [R243] — Speculative decoding.
@@ -385,17 +386,17 @@ LLM inference and serving, parallel computing, GPU/CUDA programming, full Stanfo
 #### Stage 26 — parallel group
 - A12: Language modeling from scratch — capstone (Advanced AI model and systems engineering; Core / required)
   Complete first: Language models and transformers (stage 19); Statistical learning and rigorous machine learning (stage 14); Modern transformer architectures (stage 22); LLM inference and serving (stage 24); Parallel computing and programming (stage 24); GPU architecture and CUDA programming (stage 25); KV cache and efficient generation (stage 20); Reasoning models (stage 21); Hugging Face LLM tooling (stage 23)
-  - P2 Required companion · Use course handouts: model, systems, scaling, data, alignment. Reuse earlier projects where compatible.
   - P1 Primary · Stanford CS336 — Language Modeling from Scratch, Spring 2026 [R250] — All lectures (public on Stanford Online's YouTube channel) and assignments 1–5 from the assignment repositories (main branch = 2026). Each assignment ships automated tests; no official solutions exist. Assignment 3 needs the self-hosted training service ("For non-students") and rented GPU time. Do one offering end to end; the Spring 2025 offering (kept as the alternative) is the repositories' spring2025 tag.
+  - P2 Required companion · Use course handouts: model, systems, scaling, data, alignment. Reuse earlier projects where compatible.
 
 #### Stage 27 — parallel group
 - E11: Engineering AI agents (Stanford CS329Z) (AI application engineering; Core / required)
   Complete first: Language modeling from scratch — capstone (stage 26)
   - P1 Primary · Stanford CS329Z — Engineering AI Agents, Fall 2026 [R251] — Lectures, weekly readings, assignment 1 (an agent harness built without frameworks) and assignment 2 (agent evaluation with Docker, Harbor, HumanEval, SWE-bench Verified and Terminal-Bench). Both assignment repositories are public with handouts and tests. Substitute a self-defined agent project for the course project; quizzes and peer review are not available to self-learners.
-  - P2 Required companion · Omar Khattab — Engineering AI Systems that Endure the Bitter Lesson (talk) — DSPy background before the optimization lecture.
+  - P2 Required companion · Omar Khattab — Engineering AI Systems that Endure the Bitter Lesson (talk) — DSPy background before the optimization lecture. [R320]
 
 ### AI application engineering
-The AI production engineering track, evaluation first, ending with the standalone AI Engineering from Scratch repository subject and interview preparation.
+Build production AI applications. Study evaluation before retrieval, tools and agents, then finish with the AI Engineering from Scratch repository and interview preparation.
 #### Stage 28 — parallel group
 - E0: Production classical ML and ML lifecycle (AI application engineering; Core / required)
   Complete first: Statistical learning and rigorous machine learning (stage 14); Computer networking (stage 4)
@@ -403,17 +404,17 @@ The AI production engineering track, evaluation first, ending with the standalon
   - P2 Required companion · Martin Zinkevich — Rules of Machine Learning [R254] — Training-serving skew section and the rest of the guide.
 - E1: Applied AI product engineering (AI application engineering; Core / required)
   Complete first: Language models and transformers (stage 19); Computer networking (stage 4)
+  - P1 Primary · Chip Huyen — AI Engineering: Building Applications with Foundation Models [R176] — Complete the full book, not merely selected chapters.
+  - P1 Primary · Anthropic Academy — Building with the Claude API [R253] — Whole course.
   - P2 Required companion · Claude Academy — Claude 101 [R285] — Whole course. Practice using Claude for a small task and check the result.
   - P2 Required companion · Claude Academy — AI Fluency: Framework and Foundations [R286] — Whole course. Decide what to delegate, describe success and review the output.
   - P2 Required companion · Claude Academy — AI Capabilities and Limitations [R287] — Whole course. Identify context limits and failure cases that require human review.
   - P2 Required companion · Anthropic Partner Academy — Claude Platform & Model Foundations [R288] — Whole course. Choose a platform, model and context strategy for the E1 application.
   - P2 Required companion · Claude Academy — Choosing the Right Claude Model (now Choosing a Claude model for work) [R289] — Whole tutorial. Compare model choices and effort levels for a routine task and an ambiguous one.
   - P2 Required companion · Claude Academy — Claude Platform 101 [R290] — Whole course. Make an API call, add tools and compare a custom agent loop with a managed agent.
-  - P1 Primary · Chip Huyen — AI Engineering: Building Applications with Foundation Models [R176] — Complete the full book, not merely selected chapters.
   - P2 Required companion · Full Stack Deep Learning [R118] — Selected deployment, evaluation and application units.
   - P2 Required companion · Build a small deployed, evaluated AI application.
   - P2 Required companion · Full Stack Deep Learning — LLM Bootcamp [R178] — Complete application, prompting, deployment and evaluation units.
-  - P1 Primary · Anthropic Academy — Building with the Claude API [R253] — Whole course.
   - P2 Required companion · Anthropic — courses GitHub repository [R252] — Prompt engineering interactive tutorial, Real world prompting and Prompt evaluations; optionally Anthropic API fundamentals and Tool use.
 
 #### Stage 29 — parallel group
@@ -425,14 +426,14 @@ The AI production engineering track, evaluation first, ending with the standalon
 #### Stage 30 — parallel group
 - E5: AI evaluation, security, ethics and alignment (AI application engineering; Core / required)
   Complete first: Applied AI product engineering (stage 28); Statistics for evaluation (stage 29); Modern transformer architectures (stage 22)
-  - P2 Required companion · OWASP Top 10 for LLM Applications [R181] — Threat modeling, mitigations and safe test methodology.
-  - P1 Primary · Shreya Shankar & Hamel Husain — Evals for AI Engineers — Whole book.
+  - P1 Primary · Shreya Shankar & Hamel Husain — Evals for AI Engineers — Whole book. [R310]
   - P1 Primary · Dan Hendrycks — Introduction to AI Safety, Ethics, and Society [R260] — Whole book (ethics and alignment primary).
-  - P2 Required companion · OWASP Top 10 for Agentic Applications 2026 — Agent-specific threats and mitigations.
+  - P2 Required companion · OWASP Top 10 for LLM Applications [R181] — Threat modeling, mitigations and safe test methodology.
+  - P2 Required companion · OWASP Top 10 for Agentic Applications 2026 — Agent-specific threats and mitigations. [R311]
   - P2 Required companion · Simon Willison — The lethal trifecta for AI agents [R263] — Prompt-injection risk model; also his wider prompt-injection writing.
-  - P2 Required companion · Hamel Husain & Shreya Shankar — free evals material; Anthropic — Demystifying evals for AI agents — Companion evaluation reading.
+  - P2 Required companion · Hamel Husain & Shreya Shankar — free evals material; Anthropic — Demystifying evals for AI agents — Companion evaluation reading. [R312] [R313]
   - P2 Required companion · Guo et al. — On Calibration of Modern Neural Networks [R261] — Model-confidence calibration.
-  - P2 Required companion · Anthropic — Responsible Scaling Policy — Safety frameworks.
+  - P2 Required companion · Anthropic — Responsible Scaling Policy — Safety frameworks. [R314]
   - P2 Required companion · Anthropic Partner Academy — Responsible AI, Safety & Risk for Architects [R291] — Whole course. Use the E5 evaluation results to document risks, release criteria and who approves exceptions.
 
 #### Stage 31 — parallel group
@@ -441,31 +442,31 @@ The AI production engineering track, evaluation first, ending with the standalon
   - P1 Primary · Manning, Raghavan & Schütze — Introduction to Information Retrieval [R255] — Chapters 1, 6, 8 and 11 (inverted index, tf-idf scoring, evaluation, BM25).
   - P1 Primary · Alammar & Grootendorst — Hands-On Large Language Models [R256] — Whole book.
   - P2 Required companion · Anthropic — Introducing Contextual Retrieval [R257] — Hybrid retrieval and reranking.
-  - P2 Required companion · Jason Liu — Systematically Improving RAG — Context assembly, metrics and end-to-end improvement.
+  - P2 Required companion · Jason Liu — Systematically Improving RAG — Context assembly, metrics and end-to-end improvement. [R301]
 - E3: Tool calling, MCP and agent protocols (AI application engineering; Core / required)
   Complete first: Applied AI product engineering (stage 28); Computer networking (stage 4); Distributed systems (stage 12); AI evaluation, security, ethics and alignment (stage 30)
-  - P2 Required companion · Model Context Protocol — official documentation [R179] — Use current official specification for the version you implement; repo snapshots may differ.
   - P1 Primary · Anthropic Academy — Introduction to Model Context Protocol and Model Context Protocol: Advanced Topics [R253] — Both courses.
   - P1 Primary · Hugging Face — MCP Course [R258] — Whole course.
-  - P2 Required companion · MCP Registry documentation — Registry and versioning.
+  - P2 Required companion · Model Context Protocol — official documentation [R179] — Use current official specification for the version you implement; repo snapshots may differ.
+  - P2 Required companion · MCP Registry documentation — Registry and versioning. [R302]
   - P2 Required companion · Anthropic Academy — Introduction to agent skills [R253] — Whole course.
-  - P2 Required companion · Anthropic — Writing effective tools for agents — Tool design.
+  - P2 Required companion · Anthropic — Writing effective tools for agents — Tool design. [R303]
 
 #### Stage 32 — parallel group
 - E4: Agent engineering and reliable runtimes (AI application engineering; Core / required)
   Complete first: Retrieval-augmented generation and search (stage 31); Tool calling, MCP and agent protocols (stage 31); Distributed systems (stage 12)
-  - P1 Primary · DeepLearning.AI (Andrew Ng) — Agentic AI — Whole course, first.
+  - P1 Primary · DeepLearning.AI (Andrew Ng) — Agentic AI — Whole course, first. [R305]
   - P1 Primary · Hugging Face — Agents Course [R259] — Whole course.
-  - P1 Primary · Michael Albada — Building Applications with AI Agents — Whole book, read alongside the courses.
-  - P2 Required companion · LangChain Academy — Introduction to LangGraph — Whole course.
-  - P2 Required companion · Anthropic — Effective context engineering for AI agents; Building agents with the Claude Agent SDK — Both posts.
+  - P1 Primary · Michael Albada — Building Applications with AI Agents — Whole book, read alongside the courses. [R306]
+  - P2 Required companion · LangChain Academy — Introduction to LangGraph — Whole course. [R307]
+  - P2 Required companion · Anthropic — Effective context engineering for AI agents; Building agents with the Claude Agent SDK — Both posts. [R308] [R309]
 
 #### Stage 33 — parallel group
 - E6: AI production infrastructure, gateways and observability (AI application engineering; Core / required)
   Complete first: Production classical ML and ML lifecycle (stage 28); Agent engineering and reliable runtimes (stage 32); LLM inference and serving (stage 24); Distributed systems (stage 12)
-  - P2 Required companion · OpenTelemetry — generative AI semantic conventions [R182] — Instrument using current generative AI conventions.
   - P1 Primary · Google — Site Reliability Engineering [R195] — Chapters on handling overload, addressing cascading failures and postmortems; also the reference for reliability and incident handling.
   - P1 Primary · Iusztin, Labonne & Vesa — LLM Engineer's Handbook [R264] — Whole book (end-to-end project).
+  - P2 Required companion · OpenTelemetry — generative AI semantic conventions [R182] — Instrument using current generative AI conventions.
   - P2 Required companion · Langfuse — documentation [R265] — Tracing and cost tracking.
   - P2 Required companion · LiteLLM — proxy documentation [R266] — Gateway, policy and spend tracking.
   - P2 Required companion · Anthropic Academy — Claude with Amazon Bedrock or Claude with Google Cloud's Vertex AI [R253] — One of the two courses.
@@ -481,21 +482,21 @@ The AI production engineering track, evaluation first, ending with the standalon
 #### Stage 34 — parallel group
 - E7: Bounded autonomous systems (AI application engineering; Core / required)
   Complete first: Agent engineering and reliable runtimes (stage 32); AI evaluation, security, ethics and alignment (stage 30); AI production infrastructure, gateways and observability (stage 33)
-  - P1 Primary · Anthropic — Effective harnesses for long-running agents; Beyond permission prompts — Both posts.
+  - P1 Primary · Anthropic — Effective harnesses for long-running agents; Beyond permission prompts — Both posts. [R315] [R316]
   - P1 Primary · METR — Measuring AI Ability to Complete Long Tasks [R267] — Long-horizon evaluation.
-  - P1 Primary · Claude Agent SDK documentation (permissions and hooks) and Claude Code documentation (checkpointing) — Permission gates and rollback.
+  - P1 Primary · Claude Agent SDK documentation (permissions and hooks) and Claude Code documentation (checkpointing) — Permission gates and rollback. [R317] [R318]
 
 #### Stage 35 — parallel group
 - E8: Multi-agent systems and orchestration (AI application engineering; Core / required)
   Complete first: Bounded autonomous systems (stage 34); Distributed systems (stage 12)
   - P1 Primary · DeepLearning.AI — Multi AI Agent Systems with crewAI [R268] — Whole course.
-  - P2 Required companion · Anthropic — How we built our multi-agent research system — Supervisor-worker design and economics.
+  - P2 Required companion · Anthropic — How we built our multi-agent research system — Supervisor-worker design and economics. [R319]
   - P2 Required companion · Cemri et al. — Why Do Multi-Agent LLM Systems Fail? [R269] — Failure taxonomy.
 
 #### Stage 36 — parallel group
 - E14: Product and customer skills (AI application engineering; Core / required)
   Complete first: Applied AI product engineering (stage 28); Multi-agent systems and orchestration (stage 35)
-  - P1 Primary · Hamel Husain — A Field Guide to Rapidly Improving AI Products — Whole guide.
+  - P1 Primary · Hamel Husain — A Field Guide to Rapidly Improving AI Products — Whole guide. [R321]
   - P1 Primary · Alexey Grigorev — AI Engineering Field Guide [R272] — Forward-deployed engineer chapter.
   - P2 Required companion · Anthropic Academy — AI Fluency for Builders [R253] — Whole course.
   - P2 Required companion · Anthropic Partner Academy — Delivery Methodology [R298] — Whole course. Turn the customer brief into a pilot with a baseline, success measures and handoff criteria.
@@ -531,7 +532,7 @@ The AI production engineering track, evaluation first, ending with the standalon
 - E17: Interview preparation (AI application engineering; Core / required)
   Complete first: AI Engineering from Scratch repository (stage 37)
   - P1 Primary · Alexey Grigorev — AI Engineering Field Guide [R272] — Interview sections.
-  - P1 Primary · Educative — Grokking the Generative AI System Design Interview — Whole course.
+  - P1 Primary · Educative — Grokking the Generative AI System Design Interview — Whole course. [R322]
   - P1 Primary · Hello Interview — system design [R284] — System design practice.
   - P1 Primary · NeetCode — algorithm practice [R283] — Algorithms practice.
 
@@ -540,8 +541,8 @@ Proceed into GPU kernels, distributed ML, stochastic processes, reinforcement le
 #### Stage 39 — parallel group
 - M15: Stochastic processes for AI (Reinforcement learning mastery; Core / required)
   Complete first: Probability theory (stage 11)
-  - P2 Required companion · AI Engineering from Scratch — Phase 01: Math foundations [R140] — Lesson 22: stochastic processes. Include Markov chains, stationarity, random walks and simple simulations.
   - P1 Primary · Joseph K. Blitzstein & Jessica Hwang — Introduction to Probability, 2nd ed. [R020] — Markov chain chapters (the probability textbook from M11).
+  - P2 Required companion · AI Engineering from Scratch — Phase 01: Math foundations [R140] — Lesson 22: stochastic processes. Include Markov chains, stationarity, random walks and simple simulations.
 - A8: GPU kernels and inference performance (Advanced AI model and systems engineering; Core / required)
   Complete first: GPU architecture and CUDA programming (stage 25); Language models and transformers (stage 19); LLM inference and serving (stage 24)
   - P1 Primary · Triton — Tutorials [R109] — Complete vector addition, fused softmax, matrix multiplication and fused attention tutorials.
@@ -564,12 +565,12 @@ Proceed into GPU kernels, distributed ML, stochastic processes, reinforcement le
 #### Stage 41 — parallel group
 - A11: LLM pretraining, fine-tuning and post-training (Advanced AI model and systems engineering; Core / required)
   Complete first: Modern transformer architectures (stage 22); Reinforcement learning (stage 40); Distributed ML training and inference (stage 39)
+  - P1 Primary · Nathan Lambert — Reinforcement Learning from Human Feedback [R278] — Whole book (free online; Manning print 2026). Review: CS336 assignments 4 and 5, Raschka's two books and the Hugging Face LLM Course.
   - P2 Required companion · AI Engineering from Scratch — Phase 10: LLMs from scratch [R149] — Lessons 01–04, 06–10, 13 and remaining training/evaluation/post-training lessons not assigned to A7/A10/A6: tokenizers, corpora, mini-GPT, SFT, RLHF/PPO, DPO, Constitutional AI, evaluations and complete pipeline.
   - P2 Required companion · Hu et al. — LoRA: Low-Rank Adaptation of Large Language Models [R190] — Read low-rank adaptation and implement a tiny adapter.
   - P2 Required companion · Rafailov et al. — Direct Preference Optimization [R191] — Derive preference objective and compare to reward-model training.
   - P2 Required companion · AI Engineering from Scratch — Phase 11: LLM engineering [R150] — Lesson 08: LoRA/QLoRA.
   - P2 Required companion · AI Engineering from Scratch — Phase 19: Capstone projects [R158] — Lessons 30–49: tokenizer through evaluation, corpus, mixed precision, clipping, accumulation, checkpointing and distributed training. Reuse prior implementations; complete this defined pipeline.
-  - P1 Primary · Nathan Lambert — Reinforcement Learning from Human Feedback [R278] — Whole book (free online; Manning print 2026). Review: CS336 assignments 4 and 5, Raschka's two books and the Hugging Face LLM Course.
 
 ### Independent later mastery & electives
 Advanced mathematics, specialized AI and optional systems depth, including the independent Advanced Computer Systems Mastery track. The new systems mastery subjects are not gates for either professional milestone or the portfolio. Begin sooner only if you deliberately choose to.
@@ -585,8 +586,8 @@ Advanced mathematics, specialized AI and optional systems depth, including the i
   - P2 Required companion · AI Engineering from Scratch — Phase 01: Math foundations [R140] — Lessons 08 and 18: optimization and convexity.
 - M19: Complex numbers and Fourier methods for AI (Advanced mathematical mastery; Elective / optional)
   Complete first: Calculus III — multivariable calculus (stage 7); Linear algebra I — computational (stage 9)
-  - P2 Required companion · AI Engineering from Scratch — Phase 01: Math foundations [R140] — Lessons 19–20: complex numbers and Fourier transform.
   - P1 Primary · MIT 6.003 — Signals and Systems [R192] — Selected discrete-time signals and Fourier transform lecture/assignments; complete this scope in one block.
+  - P2 Required companion · AI Engineering from Scratch — Phase 01: Math foundations [R140] — Lessons 19–20: complex numbers and Fourier transform.
 - M20: Ordinary differential equations (Advanced mathematical mastery; Elective / optional)
   Complete first: Calculus II — integration and series (stage 6); Linear algebra I — computational (stage 9)
   - P1 Primary · Morris Tenenbaum & Harry Pollard — Ordinary Differential Equations [R040] — First/second-order ODEs, systems, qualitative and numerical methods.
@@ -640,9 +641,9 @@ Advanced mathematics, specialized AI and optional systems depth, including the i
   - P2 Required companion · Textbook exercises.
 - A14: Generative models and diffusion (Specialized AI architectures; Core / required)
   Complete first: Neural networks and deep learning fundamentals (stage 16); Modern transformer architectures (stage 22); Computer vision (stage 42)
+  - P1 Primary · MIT 6.S184 — Introduction to Flow Matching and Diffusion Models, 2026 [R279] — Lectures, notes and three labs. Review: Prince's generative chapters.
   - P2 Required companion · AI Engineering from Scratch — Phase 08: Generative AI [R147] — All lessons: autoencoders/VAEs, GANs, diffusion/DDPM, latent diffusion, conditioning, video/audio/3D generation, flow matching, visual autoregression and evaluation.
   - P2 Required companion · AI Engineering from Scratch — Phase 04: Computer vision [R143] — Lessons 09–11, 22–23, 28: GANs, diffusion, Gaussian splatting, diffusion transformers, world models/video diffusion.
-  - P1 Primary · MIT 6.S184 — Introduction to Flow Matching and Diffusion Models, 2026 [R279] — Lectures, notes and three labs. Review: Prince's generative chapters.
 - S16: Memory consistency and cache coherence (Advanced computer systems mastery; Elective / optional)
   Complete first: Advanced computer architecture and microarchitecture (stage 42); Operating systems and concurrency (stage 3)
   - P1 Primary · Vijay Nagarajan, Daniel J. Sorin, Mark D. Hill & David A. Wood — A Primer on Memory Consistency and Cache Coherence, 2nd ed. [R205] — Read the full second edition (open-access text) in order, including coherence protocols and consistency models; work through representative examples and exercises.
@@ -656,8 +657,8 @@ Advanced mathematics, specialized AI and optional systems depth, including the i
 #### Stage 44 — parallel group
 - A15: Speech and audio AI (Specialized AI architectures; Core / required)
   Complete first: Modern transformer architectures (stage 22); Generative models and diffusion (stage 43)
-  - P2 Required companion · AI Engineering from Scratch — Phase 06: Speech & audio [R145] — All lessons: waveforms, sampling, spectrograms, speech recognition, Whisper, speaker verification, TTS, voice conversion, audio codecs, VAD, streaming, evaluation and anti-spoofing.
   - P1 Primary · Hugging Face — Audio Course [R280] — Whole course; the repository lessons remain companions for neural codecs, streaming speech-to-speech and anti-spoofing.
+  - P2 Required companion · AI Engineering from Scratch — Phase 06: Speech & audio [R145] — All lessons: waveforms, sampling, spectrograms, speech recognition, Whisper, speaker verification, TTS, voice conversion, audio codecs, VAD, streaming, evaluation and anti-spoofing.
 - S17: Advanced C++ and concurrent programming (Advanced computer systems mastery; Elective / optional)
   Complete first: Modern C++ programming and resource management (stage 2); Memory consistency and cache coherence (stage 43)
   - P1 Primary · Anthony Williams — C++ Concurrency in Action, 2nd ed. [R207] — Complete the full second edition with representative exercises, examples and implementations; the book targets C++17, so consult current standard/library documentation for newer primitives where needed.
@@ -788,11 +789,12 @@ Direct dependents (graph): M5, M8, M9, M10, A0, A1
 Before starting (syllabus): Complete M1, M2 and M3 (dedicated trigonometry); no calculus required.
 Resources and assigned scope:
 - P1 Primary · Dennis G. Zill & Jacqueline M. Dewar — Precalculus with Calculus Previews, 6th ed. [R001] — Read algebra review, equations, functions, exponentials/logs, trigonometry, analytic geometry; do chapter reviews.
+  Resource URL: https://books.google.com/books/about/Precalculus_with_Calculus_Previews.html?id=Ue8BCwAAQBAJ
   Resource URL: https://www.oreilly.com/library/view/precalculus-with-calculus/9781284077261/
 - P2 Required companion · Khan Academy — Precalculus [R005] — Use diagnostic and targeted practice; no need to repeat the whole course.
   Resource URL: https://www.khanacademy.org/math/precalculus
 - P3 Alternative · Sheldon Axler — Precalculus: A Prelude to Calculus [R002] ; OpenStax — Precalculus 2e [R006] — Either can replace Zill.
-  Resource URL: https://books.google.com/books?q=Sheldon+Axler+%E2%80%94+Precalculus%3A+A+Prelude+to+Calculus
+  Resource URL: https://precalculus.axler.net/
   Resource URL: https://openstax.org/details/books/precalculus-2e
 - P4 Supplemental · Khan Academy — Algebra II [R134] ; Khan Academy — Trigonometry [R136] — Target any remaining gaps. Functions and Graphs is already required in M2; revisit as a reference if useful.
   Resource URL: https://www.khanacademy.org/math/algebra2
@@ -814,7 +816,7 @@ Resources and assigned scope:
 - P2 Required companion · MIT 18.01SC — Single Variable Calculus [R009] — Differentiation problem sets and exams; match units to the book.
   Resource URL: https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/
 - P3 Alternative · Thomas’ Calculus [R008] — Replace Stewart for all calculus subjects.
-  Resource URL: https://books.google.com/books?q=Thomas%E2%80%99+Calculus
+  Resource URL: https://www.pearson.com/en-us/subject-catalog/p/thomas-calculus/P200000007103
 - P4 Supplemental · 3Blue1Brown — Essence of Calculus [R010] — Visual intuition.
   Resource URL: https://www.3blue1brown.com/topics/calculus
 Topics covered: Limits and continuity; Derivatives from first principles; Product, quotient and chain rules; Implicit differentiation; Rates of change; Extrema and optimization; Linear approximation; Introductory integrals
@@ -834,7 +836,7 @@ Resources and assigned scope:
 - P2 Required companion · MIT 18.01SC — Single Variable Calculus [R009] — Integration/series problem sets and exams.
   Resource URL: https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/
 - P3 Alternative · Thomas’ Calculus [R008] — Use only if replacing Stewart.
-  Resource URL: https://books.google.com/books?q=Thomas%E2%80%99+Calculus
+  Resource URL: https://www.pearson.com/en-us/subject-catalog/p/thomas-calculus/P200000007103
 - P4 Supplemental · 3Blue1Brown — Essence of Calculus [R010] — Review if needed.
   Resource URL: https://www.3blue1brown.com/topics/calculus
 Topics covered: Definite and indefinite integrals; Fundamental theorem of calculus; Substitution and integration by parts; Improper integrals; Applications of integration; Sequences and convergence; Power and Taylor series; Parametric and polar curves
@@ -856,9 +858,9 @@ Resources and assigned scope:
 - P2 Required companion · AI Engineering from Scratch — Phase 01: Math foundations [R140] — Lessons 04–05: gradients, chain rule; mathematical examples now, automatic differentiation in A0/A3.
   Resource URL: https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/01-math-foundations
 - P3 Alternative · Thomas’ Calculus [R008] — Use only if replacing Stewart.
-  Resource URL: https://books.google.com/books?q=Thomas%E2%80%99+Calculus
+  Resource URL: https://www.pearson.com/en-us/subject-catalog/p/thomas-calculus/P200000007103
 - P5 Advanced extension · Susan Jane Colley — Vector Calculus [R018] — Deeper vector calculus second pass.
-  Resource URL: https://books.google.com/books?q=Susan+Jane+Colley+%E2%80%94+Vector+Calculus
+  Resource URL: https://www.pearson.com/en-us/subject-catalog/p/vector-calculus/P200000007574/9780136799986
 Topics covered: Three-dimensional coordinates and vectors; Multivariate functions; Partial and directional derivatives; Gradients and total derivatives; Multivariable chain rule; Jacobians and Hessians; Extrema and Lagrange multipliers; Multiple integrals; Vector fields; Green, Stokes and divergence theorems
 Coverage / required combination: Complete the entire multivariable calculus subject, including vectors, differentiation, integration and vector calculus, before starting M9 or later probability and optimization.
 Study in order: 3D coordinates and vectors → multivariate functions → partial derivatives → gradient, directional derivatives, total derivative, chain rule, Jacobian/Hessian → extrema and Lagrange multipliers → multiple integrals → vector fields, Green/Stokes/divergence theorems.
@@ -872,8 +874,9 @@ Direct dependents (graph): M9, M10, M11, M21, M22, M25, S4, S10
 Before starting (syllabus): Complete M4. In the recommended schedule, complete all three calculus subjects before beginning proofs.
 Resources and assigned scope:
 - P1 Primary · Daniel J. Velleman — How to Prove It: A Structured Approach, 3rd ed. [R011] — Sets, logic, quantifiers, proof methods, induction, functions and relations.
-  Resource URL: https://books.google.com/books?q=Daniel+J.+Velleman+%E2%80%94+How+to+Prove+It%3A+A+Structured+Approach%2C+3rd+ed.
+  Resource URL: https://www.cambridge.org/highereducation/books/how-to-prove-it/6D2965D625C6836CD4A785A2C843B3DA
 - P2 Required companion · Selected end-of-section proof exercises; get feedback.
+  Resource URL: https://www.cambridge.org/highereducation/books/how-to-prove-it/6D2965D625C6836CD4A785A2C843B3DA
 - P3 Alternative · Richard Hammack — Book of Proof, 3rd ed. [R012] — Complete equivalent chapters instead.
   Resource URL: https://richardhammack.github.io/BookOfProof/
 - P3 Alternative · Gary Chartrand, Albert D. Polimeni & Ping Zhang — Mathematical Proofs: A Transition to Advanced Mathematics, 4th ed. [R125] — Slower-paced proof instruction with varied examples; replaces Velleman, not additional required reading.
@@ -924,6 +927,7 @@ Resources and assigned scope:
 - P2 Required companion · AI Engineering from Scratch — Phase 01: Math foundations [R140] — Lesson 21: graph theory for ML.
   Resource URL: https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/01-math-foundations
 - P4 Supplemental · Eric Lehman, F. Thomson Leighton & Albert R. Meyer — Mathematics for Computer Science [R027] — Additional explanations and harder exercises; not a primary or replacement.
+  Resource URL: https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-spring-2015/resources/mit6_042js15_textbook_pdf/
   Resource URL: https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-spring-2015/
 Topics covered: Logic and proofs; Induction and recursion; Modular arithmetic; Counting and combinatorics; Graph theory; Recurrences; Asymptotic analysis; Discrete probability
 Coverage / required combination: Epp is the primary and sufficient teaching text for this subject. MIT adds independent assessment and rigor; no cover-to-cover second book.
@@ -940,6 +944,7 @@ Resources and assigned scope:
 - P1 Primary · AI Engineering from Scratch — Phase 01: Math foundations [R140] — Lesson 13: numerical stability; include floating-point rounding, overflow, underflow, cancellation and stable softmax/log-sum-exp.
   Resource URL: https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/01-math-foundations
 - P5 Advanced extension · Nicholas J. Higham — Accuracy and Stability of Numerical Algorithms, 2nd ed. [R171] — Advanced numerical analysis reference; not assigned cover-to-cover.
+  Resource URL: https://nhigham.com/accuracy-and-stability-of-numerical-algorithms/
   Resource URL: https://doi.org/10.1137/1.9780898718027
 Topics covered: IEEE floating point; Rounding and cancellation; Exponential overflow and underflow; Stable softmax; Log-sum-exp; Stable cross-entropy; Finite differences and gradient checks
 Coverage / required combination: A complete applied stability unit before ML. M18 is a later full numerical linear algebra subject, not a prerequisite for this one.
@@ -954,7 +959,8 @@ Direct dependents (graph): none
 Before starting (syllabus): M9; programming; S2 floating-point representation helpful.
 Resources and assigned scope:
 - P1 Primary · Lloyd N. Trefethen & David Bau III — Numerical Linear Algebra [R031] — Conditioning, floating-point stability, least squares/QR, SVD, eigenvalue and iterative methods.
-  Resource URL: https://books.google.com/books?q=Lloyd+N.+Trefethen+%26+David+Bau+III+%E2%80%94+Numerical+Linear+Algebra
+  Resource URL: https://people.maths.ox.ac.uk/trefethen/text.html
+  Resource URL: https://epubs.siam.org/doi/10.1137/1.9780898719574
 - P2 Required companion · MIT 18.335J — Introduction to Numerical Methods [R032] — Select matching numerical linear algebra units and exercises.
   Resource URL: https://ocw.mit.edu/courses/18-335j-introduction-to-numerical-methods-spring-2019/
 Topics covered: Floating-point error; Conditioning and stability; QR decomposition and least squares; Singular value decomposition; Eigenvalue algorithms; Iterative numerical methods
@@ -970,13 +976,16 @@ Direct dependents (graph): M12, M13, M15, M16, A1, A2, A3, A5
 Before starting (syllabus): Complete M6 and M7 (Calculus II and III), M8 and M10 (proofs and discrete mathematics). Study the entire probability subject in one continuous block.
 Resources and assigned scope:
 - P1 Primary · Joseph K. Blitzstein & Jessica Hwang — Introduction to Probability, 2nd ed. [R020] — Read full introductory probability sequence.
+  Resource URL: https://www.routledge.com/Introduction-to-Probability/Blitzstein-Hwang/p/book/9781138369917
   Resource URL: https://stat110.hsites.harvard.edu/
 - P2 Required companion · Harvard Stat 110 — Probability [R022] — Practice exams and matching problem sets.
+  Resource URL: https://stat110.hsites.harvard.edu/strategic-practice-problems
+  Resource URL: https://www.youtube.com/playlist?list=PL2SOU6wwxB0uwwH80KTQ6ht66KWxbzTIo
   Resource URL: https://stat110.hsites.harvard.edu/
 - P2 Required companion · AI Engineering from Scratch — Phase 01: Math foundations [R140] — Lessons 06–07 and 16: distributions, Bayes and sampling methods.
   Resource URL: https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/01-math-foundations
 - P3 Alternative · Sheldon Ross — A First Course in Probability [R021] — Alternative textbook.
-  Resource URL: https://books.google.com/books?q=Sheldon+Ross+%E2%80%94+A+First+Course+in+Probability
+  Resource URL: https://www.pearson.com/en-us/subject-catalog/p/first-course-in-probability-a/P200000006334/9780138027889
 Topics covered: Counting and conditional probability; Bayes' theorem; Random variables; PMFs, PDFs and CDFs; Expectation and variance; Standard probability distributions; Joint and conditional distributions; Covariance; Law of large numbers; Central limit theorem; Introductory Markov chains; Sampling
 Coverage / required combination: 
 Study in order: Counting, conditional probability and Bayes → random variables, PMF/PDF/CDF → expectation/variance → standard distributions → joint/conditional distributions, covariance → LLN/CLT, Markov chains.
@@ -990,13 +999,13 @@ Direct dependents (graph): A2, E12
 Before starting (syllabus): Complete M11, M9 and M7.
 Resources and assigned scope:
 - P1 Primary · Larry Wasserman — All of Statistics: A Concise Course in Statistical Inference [R023] — Selected chapters on estimation, confidence intervals, tests, regression and Bayesian inference.
-  Resource URL: https://books.google.com/books?q=Larry+Wasserman+%E2%80%94+All+of+Statistics%3A+A+Concise+Course+in+Statistical+Inference
+  Resource URL: https://link.springer.com/book/10.1007/978-0-387-21736-9
 - P2 Required companion · MIT 18.650 — Statistics for Applications [R025] — Aligned problem sets and exams.
   Resource URL: https://ocw.mit.edu/courses/18-650-statistics-for-applications-fall-2016/
 - P2 Required companion · AI Engineering from Scratch — Phase 01: Math foundations [R140] — Lesson 15: statistics for ML.
   Resource URL: https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/01-math-foundations
 - P3 Alternative · Robert Hogg, Joseph McKean & Allen Craig — Introduction to Mathematical Statistics [R024] — More traditional replacement.
-  Resource URL: https://books.google.com/books?q=Robert+Hogg%2C+Joseph+McKean+%26+Allen+Craig+%E2%80%94+Introduction+to+Mathematical+Statistics
+  Resource URL: https://www.pearson.com/en-us/subject-catalog/p/introduction-to-mathematical-statistics/P200000006211
 Topics covered: Sampling and estimators; Bias and variance; Likelihood and maximum likelihood estimation; Confidence intervals; Hypothesis tests; Regression; Bayesian inference basics
 Coverage / required combination: 
 Study in order: Sampling and estimators → bias/variance, likelihood and MLE → confidence intervals → hypothesis tests → regression → Bayesian inference basics.
@@ -1037,12 +1046,20 @@ Direct dependents (graph): S2, S12, S13
 Before starting (syllabus): No hardware prerequisites for Part I. Part II assumes introductory programming ability; your existing programming experience meets this. S0 may run alongside S1.
 Resources and assigned scope:
 - P1 Primary · Noam Nisan & Shimon Schocken — The Elements of Computing Systems, 2nd ed. [R050] — Entire textbook, chapters 1–12 (Parts I and II). Official textbook for Nand2Tetris.
+  Resource URL: https://www.penguinrandomhouse.com/books/653507/the-elements-of-computing-systems-second-edition-by-noam-nisan-and-shimon-schocken/9780262361002/
   Resource URL: https://mitpress.mit.edu/9780262361002/the-elements-of-computing-systems/
 - P2 Required companion · Nand2Tetris — Parts I and II [R051] — Complete projects 1–12 in order. Use the official project instructions, simulators and tests.
-  Resource URL: https://www.nand2tetris.org/course ; https://www.coursera.org/learn/build-a-computer ; https://www.coursera.org/learn/nand2tetris2 ; https://www.nand2tetris.org/software ; https://www.coursera.org/learn/build-a-computer ; https://www.coursera.org/learn/nand2tetris2 ; https://www.nand2tetris.org/
+  Resource URL: https://www.nand2tetris.org/course
+  Resource URL: https://www.coursera.org/learn/build-a-computer
+  Resource URL: https://www.coursera.org/learn/nand2tetris2
+  Resource URL: https://www.nand2tetris.org/software
+  Resource URL: https://www.nand2tetris.org/
 - P4 Supplemental video lectures (official) · Official Coursera Part I · Official Coursera Part II — Hebrew University of Jerusalem; Part I taught by Shimon Schocken and Noam Nisan, Part II by Shimon Schocken. Watch the matching units when needed, not as a separate required course. Part II includes a machine-language review; no need to repeat completed Project 4. Official course site and videos . Coursera may require payment; free project instructions and slides are available on the official site.
+  Resource URL: https://www.coursera.org/learn/build-a-computer
+  Resource URL: https://www.coursera.org/learn/nand2tetris2
+  Resource URL: https://www.nand2tetris.org/
 - P4 Supplemental · Charles Petzold — Code: The Hidden Language of Computer Hardware and Software, 2nd ed. [R052] — Optional introductory orientation.
-  Resource URL: https://books.google.com/books?q=Charles+Petzold+%E2%80%94+Code%3A+The+Hidden+Language+of+Computer+Hardware+and+Software%2C+2nd+ed.
+  Resource URL: https://www.informit.com/store/code-the-hidden-language-of-computer-hardware-and-software-9780137909339
 Topics covered: Boolean logic and gates; Boolean arithmetic and ALU; Sequential logic and memory; Machine language; CPU architecture; Assembler; VM stack arithmetic and program control; Jack language; Compiler parsing and code generation; Jack OS services; All twelve Nand2Tetris projects
 Coverage / required combination: P1 and P2 form one integrated course: the complete book and all 12 projects are required. Lectures are optional explanations of the same material, not a second required course. S2 adds modern architecture; S3 and S12 provide deeper OS and compiler coverage.
 Study in order: Part I: Boolean logic → Boolean arithmetic and ALU → memory and sequential logic → machine language → CPU and computer architecture → assembler. Part II: VM stack arithmetic → VM program control → Jack high-level programming → compiler parsing → compiler code generation → Jack OS services.
@@ -1060,7 +1077,8 @@ Resources and assigned scope:
 - P2 Required companion · Carnegie Mellon 15-213 — Introduction to Computer Systems [R054] ; CS:APP — Self-study laboratory assignments [R055] ; David Patterson & John Hennessy — Computer Organization and Design: RISC-V Edition, 2nd ed. [R056] ; UC Berkeley CS61C — Great Ideas in Computer Architecture [R057] — Data, Bomb, Cache, Malloc labs; selected Patterson/Hennessy and CS61C units on datapaths, pipelining, caches and parallelism. Shell/Proxy labs can overlap later courses.
   Resource URL: https://www.cs.cmu.edu/afs/cs/academic/class/15213-s25/www/
   Resource URL: https://csapp.cs.cmu.edu/3e/labs.html
-  Resource URL: https://books.google.com/books?q=David+Patterson+%26+John+Hennessy+%E2%80%94+Computer+Organization+and+Design%3A+RISC-V+Edition%2C+2nd+ed.
+  Resource URL: https://books.google.com/books?id=tTiVzQEACAAJ
+  Resource URL: https://shop.elsevier.com/books/computer-organization-and-design-risc-v-edition/patterson/978-0-12-820331-6
   Resource URL: https://notes.cs61c.org/
 - P4 Supplemental · UC Berkeley CS61C — Fall 2026 syllabus [R058] — Additional course schedule.
   Resource URL: https://cs61c.org/fa26/
@@ -1083,6 +1101,8 @@ Resources and assigned scope:
 - P2 Required companion · Stanford CS106L — Standard C++ Programming (Fall 2025 archive) [R197] — Complete the published lecture materials and available assignments, including the unique pointer assignment. Use local tests where Stanford submission infrastructure is restricted.
   Resource URL: https://web.stanford.edu/class/archive/cs/cs106l/cs106l.1262/
 - P2 Required practical work · Implement an RAII resource wrapper, move-only object, generic container/algorithm and a small threaded C++ program; use compiler warnings and AddressSanitizer. Compare explicit C allocation with C++ ownership and Java-style tracing garbage collection.
+  Resource URL: https://www.stroustrup.com/tour3.html
+  Resource URL: https://clang.llvm.org/docs/AddressSanitizer.html
 Topics covered: Modern C++ compilation and types; References, pointers and const correctness; Classes and object lifetimes; Constructors and destructors; RAII and exception safety; Ownership and unique/shared/weak pointers; Copy and move semantics; Standard containers and iterators; Algorithms, lambdas and ranges; Templates and generic programming; Concurrency basics; Memory layout, debugging and performance
 Coverage / required combination: Stroustrup gives a coherent modern C++ survey; Stanford CS106L supplies practical language exercises. Read and implement together. C++ resource lifetime is not tracing garbage collection; the allocator and garbage collection mechanisms are covered in Computer architecture and systems programming. No extra full C++ reference textbook required.
 Study in order: Modern types and references → classes and object lifetimes → RAII and ownership → smart pointers → copy and move semantics → containers and iterators → algorithms and lambdas → templates and generic programming → concurrency, memory layout and performance.
@@ -1136,6 +1156,8 @@ Resources and assigned scope:
 - P1 Primary · Abraham Silberschatz, Henry Korth & S. Sudarshan — Database System Concepts [R071] — Storage, indexes, query execution/optimization, transactions, concurrency and recovery.
   Resource URL: https://www.db-book.com/
 - P2 Required companion · Carnegie Mellon 15-445/645 — Database Systems [R072] — Selected lectures and implementation labs: buffer pool, indexes, execution and transactions.
+  Resource URL: https://www.youtube.com/playlist?list=PLSE8ODhjZXjYMAgsGH-GtY5rJYZ6zjsd5
+  Resource URL: https://github.com/cmu-db/bustub
   Resource URL: https://15445.courses.cs.cmu.edu/
 - P3 Alternative · UC Berkeley CS186 — Introduction to Database Systems [R073] — Alternative to CMU course.
   Resource URL: https://cs186berkeley.net/
@@ -1158,9 +1180,11 @@ Resources and assigned scope:
 - P2 Required companion · MIT 6.006 — Introduction to Algorithms [R066] — Selected problem sets on correctness, complexity and implementation.
   Resource URL: https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/
 - P3 Alternative · Tim Roughgarden — Algorithms Illuminated (Parts 1–4) [R064] — Use corresponding Algorithms Illuminated volumes and exercises instead of Skiena.
+  Resource URL: https://www.cambridge.org/highereducation/books/algorithms-illuminated/3985B4112D84FF51DBE6E072463C1350
   Resource URL: https://www.algorithmsilluminated.org/
 - P4 Supplemental · Thomas Cormen, Charles Leiserson, Ronald Rivest & Clifford Stein — Introduction to Algorithms, 4th ed. [R065] ; Jeff Erickson — Algorithms [R067] — Proof/reference depth; read by topic, not cover to cover.
-  Resource URL: https://books.google.com/books?q=Thomas+Cormen%2C+Charles+Leiserson%2C+Ronald+Rivest+%26+Clifford+Stein+%E2%80%94+Introduction+to+Algorithms%2C+4th+ed.
+  Resource URL: https://www.penguinrandomhouse.com/books/704214/introduction-to-algorithms-fourth-edition-by-thomas-h-cormen-charles-e-leiserson-ronald-l-rivest-and-clifford-stein/
+  Resource URL: https://mitpress.mit.edu/9780262046305/introduction-to-algorithms/
   Resource URL: https://jeffe.cs.illinois.edu/teaching/algorithms/
 Topics covered: Asymptotic analysis; Arrays, hashing, heaps and trees; Sorting; Breadth-first and depth-first search; Shortest paths; Greedy algorithms; Dynamic programming; Correctness and complexity
 Coverage / required combination: Skiena plus MIT assessments is the core; CLRS and Erickson support proof gaps. Roughgarden is a substitute, not a fourth required book.
@@ -1191,6 +1215,7 @@ Direct dependents (graph): S18
 Before starting (syllabus): M8, M10; S4 useful.
 Resources and assigned scope:
 - P1 Primary · Michael Sipser — Introduction to the Theory of Computation, 3rd ed. [R087] — Read automata, regular/context-free languages, computability and complexity.
+  Resource URL: https://www.cengage.com/c/introduction-to-the-theory-of-computation-3e-sipser/9781133187790
   Resource URL: https://ocw.mit.edu/courses/18-404j-theory-of-computation-fall-2020/pages/readings/
 - P2 Required companion · MIT 18.404J — Theory of Computation [R088] — Selected lectures, proofs and problem sets.
   Resource URL: https://ocw.mit.edu/courses/18-404j-theory-of-computation-fall-2020/
@@ -1225,6 +1250,7 @@ Resources and assigned scope:
 - P1 Primary · AI Engineering from Scratch — Phase 13: Tools & protocols [R152] — Lessons 32–45: ELF, disassembly, control flow, calling conventions, linking, compiler idioms, type recovery, dynamic analysis, bytecode, binary diffing, symbolic execution and AI-assisted analysis.
   Resource URL: https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/13-tools-and-protocols
 - P2 Required companion · Dennis Andriesse — Practical Binary Analysis [R281] — Whole book as a companion.
+  Resource URL: https://www.penguinrandomhouse.com/books/576877/practical-binary-analysis-by-dennis-andriesse/
   Resource URL: https://nostarch.com/binaryanalysis
 Topics covered: ELF and disassembly; Calling conventions and control flow; Compiler idioms and optimization; Linking and loading; Type recovery; Dynamic analysis; Bytecode; Binary diffing; Symbolic execution; AI-assisted analysis in authorized labs
 Coverage / required combination: Separate systems specialization; not required for MCP. Only analyze software you own or have permission to inspect.
@@ -1279,6 +1305,7 @@ Resources and assigned scope:
 - P1 Primary · Andrew Ng / DeepLearning.AI & Stanford Online — Machine Learning Specialization [R092] — Complete all three courses in the specialization: supervised learning; advanced learning algorithms; unsupervised learning, recommenders and RL.
   Resource URL: https://www.deeplearning.ai/specializations/machine-learning
 - P2 Required companion · Complete course labs and exercises.
+  Resource URL: https://www.deeplearning.ai/specializations/machine-learning
 - P2 Required companion · AI Engineering from Scratch — Phase 02: ML fundamentals [R141] — Lessons 01–07 and 14: taxonomy, regression, trees, SVM, KNN, clustering, Naive Bayes; implement examples after corresponding Ng units.
   Resource URL: https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/02-ml-fundamentals
 - P4 Supplemental · Gareth James, Daniela Witten, Trevor Hastie, Robert Tibshirani & Jonathan Taylor — An Introduction to Statistical Learning: with Applications in Python [R093] — Consult relevant chapters if a concept needs more explanation.
@@ -1298,6 +1325,7 @@ Resources and assigned scope:
 - P1 Primary · Marc Peter Deisenroth, A. Aldo Faisal & Cheng Soon Ong — Mathematics for Machine Learning [R126] — Entire book, chapters 1–12 in order.
   Resource URL: https://mml-book.github.io/
 - P2 Required companion · Complete representative exercises in every chapter and implement the four ML applications in Part II. No additional textbook or course required for M16.
+  Resource URL: https://mml-book.github.io/
 Topics covered: Linear algebra; Analytic geometry; Matrix decompositions; Vector calculus; Probability and distributions; Continuous optimization; Mathematical ML models; Linear regression; PCA; Gaussian mixture models; Support vector machines
 Coverage / required combination: Full-book bridge from foundational mathematics to machine learning; review familiar material without skipping chapters. Does not replace Strang, calculus, probability or the broader ML courses. The applied Strang book is optional further depth.
 Study in order: Ch. 1 introduction; 2 linear algebra; 3 analytic geometry; 4 matrix decompositions; 5 vector calculus; 6 probability and distributions; 7 continuous optimization; 8 ML models; 9 linear regression; 10 PCA; 11 Gaussian mixture models; 12 support vector machines.
@@ -1357,6 +1385,7 @@ Resources and assigned scope:
 - P1 Primary · DeepLearning.AI (Andrew Ng) — Deep Learning Specialization [R221] — All five courses in order: Neural Networks and Deep Learning; Improving Deep Neural Networks: Hyperparameter Tuning, Regularization and Optimization; Structuring Machine Learning Projects; Convolutional Neural Networks; Sequence Models (about 127 hours).
   Resource URL: https://www.deeplearning.ai/courses/deep-learning-specialization/
 - P2 Required companion · Course programming assignments — Complete every programming assignment in the five courses.
+  Resource URL: https://www.deeplearning.ai/courses/deep-learning-specialization/
 Topics covered: Neural network basics and vectorization; Deep network forward and backward propagation; Initialization, regularization and optimization; Hyperparameter tuning and batch normalization; Structuring machine learning projects and error analysis; Convolutional neural networks; Sequence models, attention and transformers
 Coverage / required combination: The intuition-first pass in Andrew Ng's style before the rigorous Prince textbook (A3). Its later assignments use TensorFlow; the concepts transfer to PyTorch.
 Study in order: Courses 1 → 2 → 3 → 4 → 5.
@@ -1378,10 +1407,10 @@ Resources and assigned scope:
 - P4 Supplemental · 3Blue1Brown — Neural Networks [R099] ; Stanford CS231n — Neural network notes [R100] — Visual or alternate explanations.
   Resource URL: https://www.3blue1brown.com/topics/neural-networks
   Resource URL: https://cs231n.github.io/
-- P5 Advanced extension · Ian Goodfellow, Yoshua Bengio & Aaron Courville — Deep Learning [R101] — Advanced deep-learning theory.
-  Resource URL: https://www.deeplearningbook.org/
 - P4 Supplemental · fast.ai — Practical Deep Learning for Coders [R117] — Part 1, optional top-down companion.
   Resource URL: https://course.fast.ai/
+- P5 Advanced extension · Ian Goodfellow, Yoshua Bengio & Aaron Courville — Deep Learning [R101] — Advanced deep-learning theory.
+  Resource URL: https://www.deeplearningbook.org/
 Topics covered: Perceptrons and XOR; Shallow and deep networks; Activations and forward pass; Loss functions and cross-entropy; Gradient descent and backpropagation; Initialization and normalization; Optimization and regularization; Performance and generalization; Convolutional and residual networks; Transformers and graph networks; Unsupervised and generative models; Diffusion; Introductory reinforcement learning; Theory and ethics; Mini-framework, PyTorch, JAX and debugging
 Coverage / required combination: Prince in full is the theory foundation. D2L supplies targeted tensor/softmax/MLP exercises; not a second full textbook. Backprop and XOR are explicitly required. Complete Karpathy as a separate uninterrupted course in A17.
 Study in order: Perceptrons AND/OR and why XOR fails → nonlinear activations → multilayer forward pass → loss/MSE/cross-entropy → gradient descent and backprop → initialization, normalization, overfitting and regularization. → convolutional/residual, transformer and graph networks → unsupervised/generative models and diffusion → introductory RL → theory and ethics, following Prince's published order. Watch the 3Blue1Brown Neural Networks series first as a warm-up.
@@ -1430,12 +1459,12 @@ Resources and assigned scope:
   Resource URL: https://sebastianraschka.com/llms-from-scratch/
 - P2 Required companion · Raschka — LLMs-from-scratch companion code and bonus material [R103] — Build and train a GPT with the full textbook. Karpathy's Makemore, GPT and tokenizer lectures/exercises are retained in full in A17.
   Resource URL: https://github.com/rasbt/LLMs-from-scratch
+- P2 Required companion · Jay Alammar — The Illustrated Transformer [R239] — Read alongside the attention chapter; also rewatch the 3Blue1Brown transformer chapters.
+  Resource URL: https://jalammar.github.io/illustrated-transformer/
 - P4 Supplemental · Aston Zhang, Zachary Lipton, Mu Li & Alexander Smola et al. — Dive into Deep Learning (online PyTorch edition) [R089] — Attention and transformer chapters for alternative explanations.
   Resource URL: https://d2l.ai/
 - P5 Advanced extension · Stanford CS224n — Natural Language Processing with Deep Learning [R120] — Broader NLP.
   Resource URL: https://web.stanford.edu/class/cs224n/
-- P2 Required companion · Jay Alammar — The Illustrated Transformer [R239] — Read alongside the attention chapter; also rewatch the 3Blue1Brown transformer chapters.
-  Resource URL: https://jalammar.github.io/illustrated-transformer/
 Topics covered: Tokenization and BPE; Embeddings; Bigram probabilities; Stable softmax and negative log-likelihood; MLP language models; Query, key and value attention; Causal masking and multi-head attention; Transformer blocks; Residuals and normalization; GPT training and generation; Evaluation and fine-tuning
 Coverage / required combination: Raschka's complete textbook follows the full Karpathy course and covers a structured transformer training and fine-tuning pipeline. Neither replaces inference or GPU systems.
 Study in order: Tokenization/BPE → embeddings → bigram probabilities, stable softmax and NLL → MLP models → Q/K/V attention and masks → multi-head attention → transformer blocks, normalization/residuals → train, generate, evaluate and fine-tune.
@@ -1488,7 +1517,9 @@ Direct prerequisites (graph): A5, A20
 Direct dependents (graph): A6, A12
 Before starting (syllabus): Complete Language models and transformers (A5) and KV cache and efficient generation (A20).
 Resources and assigned scope:
-- P1 Primary · Sebastian Raschka — Build a Reasoning Model (From Scratch) — Whole book, with its companion code.
+- P1 Primary · Sebastian Raschka — Build a Reasoning Model (From Scratch) — Whole book, with its companion code. [R299]
+  Resource URL: https://www.manning.com/books/build-a-reasoning-model-from-scratch
+  Resource URL: https://github.com/rasbt/reasoning-from-scratch
 Topics covered: Text generation and KV caching; Evaluating reasoning with verifiers; Inference-time scaling; Reinforcement learning with verifiable rewards; GRPO; Distillation
 Coverage / required combination: Builds on Raschka's LLM book; introduces reasoning and RL-based post-training conceptually before model development.
 Study in order: Read in published order and run the companion code.
@@ -1503,6 +1534,8 @@ Before starting (syllabus): Complete A5 , A4 . M13 is not required beforehand. A
 Resources and assigned scope:
 - P1 Primary · AI Engineering from Scratch — Phase 07: Transformers deep dive [R146] — Lessons 01–11, 13–15: all architecture and scaling lessons (12/16 belong to A7). Implement encoder/decoder, BERT, GPT, T5/BART, RoPE, ALiBi, MoE, sliding/sparse/differential attention; ViT and Whisper architecture overview.
   Resource URL: https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/07-transformers-deep-dive
+- P1 Primary · Stanford CME295 — Transformers and Large Language Models [R238] — All 9 lectures plus the midterm and final with solutions; a second primary alongside the repository phase 7 lessons.
+  Resource URL: https://cme295.stanford.edu/
 - P2 Required companion · Vaswani et al. — Attention Is All You Need [R185] — Read and reproduce encoder-decoder attention shapes.
   Resource URL: https://arxiv.org/abs/1706.03762
 - P2 Required companion · Devlin et al. — BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding [R184] — Masked-language modeling and bidirectional attention.
@@ -1517,8 +1550,6 @@ Resources and assigned scope:
   Resource URL: https://arxiv.org/abs/2101.03961
 - P2 Required companion · AI Engineering from Scratch — Phase 10: LLMs from scratch [R149] — Lessons 14, 16–18, 20–21 and other architecture-only lessons: model walkthroughs, differential/native sparse attention, MTP, DeepSeek and hybrid SSMs.
   Resource URL: https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/10-llms-from-scratch
-- P1 Primary · Stanford CME295 — Transformers and Large Language Models [R238] — All 9 lectures plus the midterm and final with solutions; a second primary alongside the repository phase 7 lessons.
-  Resource URL: https://cme295.stanford.edu/
 Topics covered: Self-attention and multi-head attention; Sinusoidal positions, RoPE and ALiBi; BERT and masked language modeling; GPT and causal language modeling; T5/BART encoder-decoder models; Mixture of experts, routers and load balancing; Sliding, sparse and differential attention; Long-context models; SSM hybrids; DeepSeek and multi-token prediction; Scaling laws; Architecture paper implementations
 Coverage / required combination: Complete Raschka first. The repo and papers are now a full second architecture subject; no other model family is assumed.
 Study in order: Review self/multi-head attention → sinusoidal/RoPE/ALiBi → encoder-only BERT/MLM → decoder-only GPT/CLM → encoder-decoder T5/BART → MoE/router/load balance → long-context attention, SSM hybrids and model comparisons → scaling laws.
@@ -1554,7 +1585,8 @@ Resources and assigned scope:
 - P1 Primary · Stanford CS329Z — Engineering AI Agents, Fall 2026 [R251] — Lectures, weekly readings, assignment 1 (an agent harness built without frameworks) and assignment 2 (agent evaluation with Docker, Harbor, HumanEval, SWE-bench Verified and Terminal-Bench). Both assignment repositories are public with handouts and tests. Substitute a self-defined agent project for the course project; quizzes and peer review are not available to self-learners.
   Resource URL: https://cs329z.stanford.edu/
   Resource URL: https://github.com/cs329z
-- P2 Required companion · Omar Khattab — Engineering AI Systems that Endure the Bitter Lesson (talk) — DSPy background before the optimization lecture.
+- P2 Required companion · Omar Khattab — Engineering AI Systems that Endure the Bitter Lesson (talk) — DSPy background before the optimization lecture. [R320]
+  Resource URL: https://www.youtube.com/watch?v=qdmxApz3EJI
 Topics covered: Agentic system landscape; LLMs for builders; RAG building blocks; Tool use and function calling; Frameworks, orchestration and design patterns; Memory and multi-agent systems; Prompt and program optimization (DSPy); Data for agentic systems; Evaluation, benchmarks and LLM-as-judge; Agent safety and guardrails; Coding and proactive agents
 Coverage / required combination: Overview of the AI production engineering track. Public access to every lecture video is unconfirmed; readings, slides and assignments are public.
 Study in order: Follow the course schedule; complete assignment 1 before assignment 2.
@@ -1583,6 +1615,11 @@ Direct prerequisites (graph): A5, S5
 Direct dependents (graph): E2, E3, E5, E12, E14
 Before starting (syllabus): Complete A5 and S5; system design experience. No GPU or distributed training prerequisite. Begin with the Claude introductions below. If you need API practice for Stanford CS329Z, study Claude Platform 101 before E11.
 Resources and assigned scope:
+- P1 Primary · Chip Huyen — AI Engineering: Building Applications with Foundation Models [R176] — Complete the full book, not merely selected chapters.
+  Resource URL: https://github.com/chiphuyen/aie-book
+- P1 Primary · Anthropic Academy — Building with the Claude API [R253] — Whole course.
+  Resource URL: https://anthropic-partners.skilljar.com/claude-with-the-anthropic-api
+  Resource URL: https://anthropic.skilljar.com/
 - P2 Required companion · Claude Academy — Claude 101 [R285] — Whole course. Practice using Claude for a small task and check the result.
   Resource URL: https://academy.claude.com/courses/claude-101
 - P2 Required companion · Claude Academy — AI Fluency: Framework and Foundations [R286] — Whole course. Decide what to delegate, describe success and review the output.
@@ -1595,26 +1632,24 @@ Resources and assigned scope:
   Resource URL: https://academy.claude.com/tutorials/choosing-a-claude-model-for-work
 - P2 Required companion · Claude Academy — Claude Platform 101 [R290] — Whole course. Make an API call, add tools and compare a custom agent loop with a managed agent.
   Resource URL: https://academy.claude.com/courses/claude-platform-101
-- P4 Supplemental · Anthropic Partner Academy — Claude Developer path checklist — Track shared courses across E1, E3, E5, E6, E13 and E14.
-  Resource URL: https://anthropic-partners.skilljar.com/path/claude-developer
-- P1 Primary · Chip Huyen — AI Engineering: Building Applications with Foundation Models [R176] — Complete the full book, not merely selected chapters.
-  Resource URL: https://github.com/chiphuyen/aie-book
 - P2 Required companion · Full Stack Deep Learning [R118] — Selected deployment, evaluation and application units.
   Resource URL: https://fullstackdeeplearning.com/
 - P2 Required companion · Build a small deployed, evaluated AI application.
+  Resource URL: https://fullstackdeeplearning.com/llm-bootcamp/
 - P2 Required companion · Full Stack Deep Learning — LLM Bootcamp [R178] — Complete application, prompting, deployment and evaluation units.
   Resource URL: https://fullstackdeeplearning.com/llm-bootcamp/
+- P2 Required companion · Anthropic — courses GitHub repository [R252] — Prompt engineering interactive tutorial, Real world prompting and Prompt evaluations; optionally Anthropic API fundamentals and Tool use.
+  Resource URL: https://github.com/anthropics/courses
 - P3 Alternative · fast.ai — Practical Deep Learning for Coders [R117] — Alternative practical deep-learning course.
   Resource URL: https://course.fast.ai/
+- P4 Supplemental · Anthropic Partner Academy — Claude Developer path checklist — Track shared courses across E1, E3, E5, E6, E13 and E14.
+  Resource URL: https://anthropic-partners.skilljar.com/path/claude-developer
+- P4 Supplemental · Berryman & Ziegler — Prompt Engineering for LLMs — Optional. [R300]
+  Resource URL: https://books.google.com/books/about/Prompt_Engineering_for_LLMs.html?id=9kQvEQAAQBAJ
+  Resource URL: https://www.oreilly.com/library/view/prompt-engineering-for/9781098156145/
 - P5 Advanced extension · Stanford CS231n — Deep Learning for Computer Vision [R119] ; Stanford CS224n — Natural Language Processing with Deep Learning [R120] — Vision and NLP specializations.
   Resource URL: https://cs231n.stanford.edu/
   Resource URL: https://web.stanford.edu/class/cs224n/
-- P1 Primary · Anthropic Academy — Building with the Claude API [R253] — Whole course.
-  Resource URL: https://anthropic-partners.skilljar.com/claude-with-the-anthropic-api
-  Resource URL: https://anthropic.skilljar.com/
-- P2 Required companion · Anthropic — courses GitHub repository [R252] — Prompt engineering interactive tutorial, Real world prompting and Prompt evaluations; optionally Anthropic API fundamentals and Tool use.
-  Resource URL: https://github.com/anthropics/courses
-- P4 Supplemental · Berryman & Ziegler — Prompt Engineering for LLMs — Optional.
 Topics covered: Foundation-model APIs and selection; Prompt and context engineering; Structured output; Embeddings and RAG overview; Caching and cost; Evaluation; Deployment and monitoring; Product iteration; Claude Developer path; Claude platform fundamentals and model selection
 Coverage / required combination: Core application subject. Complete Chip Huyen plus assigned FSDL modules; deeper RAG, agents and production have separate full subjects. Does not block A12. Topic coverage: APIs and selection: Building with the Claude API, AI Engineering ch4; prompt and context engineering: Building with the Claude API, AI Engineering ch5, Anthropic tutorials, LLM Bootcamp; structured output: Building with the Claude API, AI Engineering ch2; embeddings and RAG overview: Building with the Claude API, AI Engineering ch6; caching and cost: Building with the Claude API, AI Engineering ch9–10; evaluation: Building with the Claude API, AI Engineering ch3–4, Prompt evaluations; deployment and monitoring: AI Engineering ch10, FSDL; product iteration: AI Engineering ch10.
 Study in order: Start with the six Claude introductions in the listed order, then complete Building with the Claude API alongside the existing readings. Foundation-model APIs → model selection → prompt/context engineering → structured outputs → embeddings and RAG overview → evaluations → deployment, monitoring, cost and iteration.
@@ -1643,18 +1678,25 @@ Direct prerequisites (graph): E1, E12, A6
 Direct dependents (graph): E2, E3, E7, E9, E10
 Before starting (syllabus): Complete Applied AI product engineering (E1), Statistics for evaluation (E12) and Modern transformer architectures (A6). Evaluation comes before retrieval, tools and agents because every later project needs an evaluation harness. Introductory RL in Andrew Ng and Prince supports conceptual reward hacking and alignment; full reinforcement learning is not a gate for application evaluation/security.
 Resources and assigned scope:
-- P2 Required companion · OWASP Top 10 for LLM Applications [R181] — Threat modeling, mitigations and safe test methodology.
-  Resource URL: https://genai.owasp.org/llm-top-10/
-- P1 Primary · Shreya Shankar & Hamel Husain — Evals for AI Engineers — Whole book.
+- P1 Primary · Shreya Shankar & Hamel Husain — Evals for AI Engineers — Whole book. [R310]
+  Resource URL: https://ai-evals.com/
+  Resource URL: https://www.oreilly.com/library/view/evals-for-ai/9798341660717/
 - P1 Primary · Dan Hendrycks — Introduction to AI Safety, Ethics, and Society [R260] — Whole book (ethics and alignment primary).
   Resource URL: https://www.aisafetybook.com/
-- P2 Required companion · OWASP Top 10 for Agentic Applications 2026 — Agent-specific threats and mitigations.
+- P2 Required companion · OWASP Top 10 for LLM Applications [R181] — Threat modeling, mitigations and safe test methodology.
+  Resource URL: https://genai.owasp.org/llm-top-10/
+- P2 Required companion · OWASP Top 10 for Agentic Applications 2026 — Agent-specific threats and mitigations. [R311]
+  Resource URL: https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/
 - P2 Required companion · Simon Willison — The lethal trifecta for AI agents [R263] — Prompt-injection risk model; also his wider prompt-injection writing.
   Resource URL: https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/
-- P2 Required companion · Hamel Husain & Shreya Shankar — free evals material; Anthropic — Demystifying evals for AI agents — Companion evaluation reading.
+- P2 Required companion · Hamel Husain & Shreya Shankar — free evals material; Anthropic — Demystifying evals for AI agents — Companion evaluation reading. [R312] [R313]
+  Resource URL: https://hamel.dev/blog/posts/evals-faq/
+  Resource URL: https://ai.hamel.dev/eval-course
+  Resource URL: https://www.anthropic.com/research/demystifying-evals-for-ai-agents
 - P2 Required companion · Guo et al. — On Calibration of Modern Neural Networks [R261] — Model-confidence calibration.
   Resource URL: https://arxiv.org/abs/1706.04599
-- P2 Required companion · Anthropic — Responsible Scaling Policy — Safety frameworks.
+- P2 Required companion · Anthropic — Responsible Scaling Policy — Safety frameworks. [R314]
+  Resource URL: https://www.anthropic.com/responsible-scaling-policy
 - P2 Required companion · Anthropic Partner Academy — Responsible AI, Safety & Risk for Architects [R291] — Whole course. Use the E5 evaluation results to document risks, release criteria and who approves exceptions.
   Resource URL: https://anthropic-partners.skilljar.com/path/claude-certified-architect-professional/responsible-ai-safety-risk-for-architects
 Topics covered: Evaluation datasets; Model, application and agent metrics; Calibration; Reward hacking and alignment; Fairness and privacy; Defensive threat models and guardrails; Data governance and provenance; Safety frameworks; Evaluation runners; Release gates and controlled tests; Claude risk review and release decisions
@@ -1676,7 +1718,8 @@ Resources and assigned scope:
   Resource URL: https://github.com/HandsOnLLM/Hands-On-Large-Language-Models
 - P2 Required companion · Anthropic — Introducing Contextual Retrieval [R257] — Hybrid retrieval and reranking.
   Resource URL: https://www.anthropic.com/news/contextual-retrieval
-- P2 Required companion · Jason Liu — Systematically Improving RAG — Context assembly, metrics and end-to-end improvement.
+- P2 Required companion · Jason Liu — Systematically Improving RAG — Context assembly, metrics and end-to-end improvement. [R301]
+  Resource URL: https://maven.com/applied-llms/rag-playbook
 Topics covered: Document processing and chunking; Embeddings and indexing; BM25, dense and hybrid retrieval; Reranking; Query rewriting; Context assembly; Citations; Structured output and constrained decoding; Long-context evaluation; Recall, MRR, nDCG and faithfulness; End-to-end RAG
 Coverage / required combination: Build on Chip Huyen and FSDL with the retrieval readings here. The phase exercises follow in E16. Topic coverage: Chunking: Hands-On LLMs, AI Engineering ch6 (review); embeddings and indexing: Hands-On LLMs, IIR ch1; BM25, dense and hybrid: IIR ch6, ch11, Hands-On LLMs, Contextual Retrieval; reranking: Hands-On LLMs, Contextual Retrieval; query rewriting: AI Engineering ch6 (review); context assembly: Systematically Improving RAG; citations: Building with the Claude API (review); constrained decoding: AI Engineering ch2 (review); long-context evaluation: AI Engineering ch5 (review); recall, MRR, nDCG and faithfulness: IIR ch8, Evals for AI Engineers ch7 (review), Systematically Improving RAG; end-to-end RAG: Hands-On LLMs, Systematically Improving RAG. For Introduction to Information Retrieval, the first link is Stanford’s free edition and the second is Cambridge’s publisher page for library access.
 Study in order: Documents → chunking → embeddings/indexing → BM25/dense/hybrid retrieval → reranking → query rewrite → context assembly → citations → evaluation (recall/MRR/nDCG/faithfulness).
@@ -1689,22 +1732,25 @@ Direct prerequisites (graph): E1, S5, S7, E5
 Direct dependents (graph): E4, E13
 Before starting (syllabus): Complete E1 , S5 , S7 . Also complete AI evaluation, security, ethics and alignment (E5).
 Resources and assigned scope:
-- P2 Required companion · Model Context Protocol — official documentation [R179] — Use current official specification for the version you implement; repo snapshots may differ.
-  Resource URL: https://modelcontextprotocol.io/docs/learn/architecture
-- P4 Supplemental · Agent2Agent Protocol — official documentation [R180] — Protocol reference; deeper multi-agent use in E8.
-  Resource URL: https://a2a-protocol.org/latest/
 - P1 Primary · Anthropic Academy — Introduction to Model Context Protocol and Model Context Protocol: Advanced Topics [R253] — Both courses.
   Resource URL: https://anthropic-partners.skilljar.com/path/claude-developer/introduction-to-model-context-protocol
   Resource URL: https://anthropic-partners.skilljar.com/model-context-protocol-advanced-topics
   Resource URL: https://anthropic.skilljar.com/
 - P1 Primary · Hugging Face — MCP Course [R258] — Whole course.
   Resource URL: https://huggingface.co/learn/mcp-course
-- P2 Required companion · MCP Registry documentation — Registry and versioning.
+- P2 Required companion · Model Context Protocol — official documentation [R179] — Use current official specification for the version you implement; repo snapshots may differ.
+  Resource URL: https://modelcontextprotocol.io/docs/learn/architecture
+- P2 Required companion · MCP Registry documentation — Registry and versioning. [R302]
+  Resource URL: https://modelcontextprotocol.io/registry/about
 - P2 Required companion · Anthropic Academy — Introduction to agent skills [R253] — Whole course.
   Resource URL: https://anthropic-partners.skilljar.com/path/claude-developer/introduction-to-agent-skills
   Resource URL: https://anthropic.skilljar.com/
-- P2 Required companion · Anthropic — Writing effective tools for agents — Tool design.
-- P4 Supplemental · DeepLearning.AI — MCP: Build Rich-Context AI Apps with Anthropic — Optional.
+- P2 Required companion · Anthropic — Writing effective tools for agents — Tool design. [R303]
+  Resource URL: https://www.anthropic.com/research/writing-tools-for-agents
+- P4 Supplemental · Agent2Agent Protocol — official documentation [R180] — Protocol reference; deeper multi-agent use in E8.
+  Resource URL: https://a2a-protocol.org/latest/
+- P4 Supplemental · DeepLearning.AI — MCP: Build Rich-Context AI Apps with Anthropic — Optional. [R304]
+  Resource URL: https://www.deeplearning.ai/courses/mcp-build-rich-context-ai-apps-with-anthropic
 Topics covered: Tool schemas and structured arguments; Validation and execution; Parallel and streaming tools; JSON-RPC; MCP clients, servers and transports; Resources, prompts and sampling; Authentication and authorization; Scopes, sandboxing and trust; Cancellation, registry and versioning; Skills, A2A and conformance
 Coverage / required combination: Start with the MCP courses and check protocol details against the official documentation. The repository labs follow in E16. Use local test tools; no real secrets in examples. Topic coverage: Tool schemas: Writing effective tools for agents; JSON-RPC, clients, servers and transports: Anthropic Academy MCP courses, Hugging Face MCP Course, MCP official documentation; resources, prompts and sampling: Hugging Face MCP Course, MCP Advanced Topics; authorization, scopes and security: MCP official documentation; cancellation, registry and versioning: MCP documentation, MCP Registry; skills and A2A: Introduction to agent skills, Agent2Agent documentation; conformance: AI Engineering from Scratch repository subject (E16).
 Study in order: Tool schema → structured arguments → validation and execution → parallel/streaming tools → JSON-RPC → MCP client/server/transports → resources/prompts/sampling → auth/scopes, sandbox, trust, registry, versioning and reliability → skills and A2A overview.
@@ -1717,14 +1763,20 @@ Direct prerequisites (graph): E2, E3, S7
 Direct dependents (graph): E6, E7, E9, E13
 Before starting (syllabus): Complete E2 , E3 , S7 .
 Resources and assigned scope:
-- P4 Supplemental · Anthropic — Building effective agents [R193] — Workflow and agent patterns.
-  Resource URL: https://www.anthropic.com/research/building-effective-agents
-- P1 Primary · DeepLearning.AI (Andrew Ng) — Agentic AI — Whole course, first.
+- P1 Primary · DeepLearning.AI (Andrew Ng) — Agentic AI — Whole course, first. [R305]
+  Resource URL: https://www.deeplearning.ai/courses/agentic-ai/
 - P1 Primary · Hugging Face — Agents Course [R259] — Whole course.
   Resource URL: https://huggingface.co/learn/agents-course
-- P1 Primary · Michael Albada — Building Applications with AI Agents — Whole book, read alongside the courses.
-- P2 Required companion · LangChain Academy — Introduction to LangGraph — Whole course.
-- P2 Required companion · Anthropic — Effective context engineering for AI agents; Building agents with the Claude Agent SDK — Both posts.
+- P1 Primary · Michael Albada — Building Applications with AI Agents — Whole book, read alongside the courses. [R306]
+  Resource URL: https://www.oreilly.com/library/view/building-applications-with/9781098176495/
+  Resource URL: https://github.com/michaelalbada/BuildingApplicationsWithAIAgents
+- P2 Required companion · LangChain Academy — Introduction to LangGraph — Whole course. [R307]
+  Resource URL: https://academy.langchain.com/courses/intro-to-langgraph
+- P2 Required companion · Anthropic — Effective context engineering for AI agents; Building agents with the Claude Agent SDK — Both posts. [R308] [R309]
+  Resource URL: https://www.anthropic.com/research/effective-context-engineering-for-ai-agents
+  Resource URL: https://www.anthropic.com/engineering/building-agents-with-the-claude-agent-sdk
+- P4 Supplemental · Anthropic — Building effective agents [R193] — Workflow and agent patterns.
+  Resource URL: https://www.anthropic.com/research/building-effective-agents
 Topics covered: Minimal agent loops; Deterministic workflows and state machines; Planning and memory; Durable state and checkpoints; Task constraints and verification; Tool registry and dispatch; SDKs and agent frameworks; Sandboxing; Tracing and benchmarks; Failure recovery; Product judgment and feedback
 Coverage / required combination: Build from scratch before agent frameworks; product judgment material is included, not a separate prerequisite. Topic coverage: Agent loops: Hugging Face Agents Course, Agentic AI; workflows and state machines: Building effective agents, Introduction to LangGraph; planning and memory: Albada ch5–6; durable state: Introduction to LangGraph; verification: Albada ch9; tool registry: Albada ch4; SDKs and frameworks: Hugging Face Agents Course, LangGraph, Claude Agent SDK; sandboxing: Albada ch12; tracing and benchmarks: Albada ch9–10; failure recovery: E16; product judgment: Albada ch3, ch11, Agentic AI.
 Study in order: Minimal loop → deterministic workflows → planning → memory → durable state/checkpoints → task constraints and verification → tools/SDKs → tracing and benchmarks → failure recovery → product requirements and feedback.
@@ -1737,12 +1789,13 @@ Direct prerequisites (graph): E0, E4, A7, S7
 Direct dependents (graph): E7, E10
 Before starting (syllabus): Complete E0 , E4 , A7 , S7 .
 Resources and assigned scope:
-- P2 Required companion · OpenTelemetry — generative AI semantic conventions [R182] — Instrument using current generative AI conventions.
-  Resource URL: https://opentelemetry.io/docs/specs/semconv/gen-ai/
 - P1 Primary · Google — Site Reliability Engineering [R195] — Chapters on handling overload, addressing cascading failures and postmortems; also the reference for reliability and incident handling.
   Resource URL: https://sre.google/books/
 - P1 Primary · Iusztin, Labonne & Vesa — LLM Engineer's Handbook [R264] — Whole book (end-to-end project).
   Resource URL: https://github.com/PacktPublishing/LLM-Engineers-Handbook
+- P2 Required companion · OpenTelemetry — generative AI semantic conventions [R182] — Instrument using current generative AI conventions.
+  Resource URL: https://github.com/open-telemetry/semantic-conventions-genai
+  Resource URL: https://opentelemetry.io/docs/specs/semconv/gen-ai/
 - P2 Required companion · Langfuse — documentation [R265] — Tracing and cost tracking.
   Resource URL: https://langfuse.com/docs
 - P2 Required companion · LiteLLM — proxy documentation [R266] — Gateway, policy and spend tracking.
@@ -1792,10 +1845,15 @@ Direct prerequisites (graph): E4, E5, E6
 Direct dependents (graph): E8
 Before starting (syllabus): Complete E4 , E5 , E6 .
 Resources and assigned scope:
-- P1 Primary · Anthropic — Effective harnesses for long-running agents; Beyond permission prompts — Both posts.
+- P1 Primary · Anthropic — Effective harnesses for long-running agents; Beyond permission prompts — Both posts. [R315] [R316]
+  Resource URL: https://www.anthropic.com/research/effective-harnesses-for-long-running-agents
+  Resource URL: https://www.anthropic.com/research/claude-code-sandboxing
 - P1 Primary · METR — Measuring AI Ability to Complete Long Tasks [R267] — Long-horizon evaluation.
   Resource URL: https://arxiv.org/abs/2503.14499
-- P1 Primary · Claude Agent SDK documentation (permissions and hooks) and Claude Code documentation (checkpointing) — Permission gates and rollback.
+- P1 Primary · Claude Agent SDK documentation (permissions and hooks) and Claude Code documentation (checkpointing) — Permission gates and rollback. [R317] [R318]
+  Resource URL: https://code.claude.com/docs/en/agent-sdk/permissions
+  Resource URL: https://code.claude.com/docs/en/agent-sdk/hooks
+  Resource URL: https://code.claude.com/docs/en/checkpointing
 Topics covered: Long-horizon evaluation; Durable autonomous jobs; Bounded plans and action budgets; Permissions and approval gates; Autonomous coding case studies; Checkpointing and rollback; Circuit breakers and kill switches; Prompt-injection risks; Safety governance
 Coverage / required combination: Study autonomy research conceptually; no unbounded self-modification or real-world autonomous changes without approval. Topic coverage: Long-horizon evaluation: METR; durable jobs and coding case studies: Effective harnesses for long-running agents; permissions: Beyond permission prompts, Claude Agent SDK; checkpointing: Claude Code documentation; prompt injection: OWASP, Willison (review); safety governance: Hendrycks (review); action budgets, circuit breakers and kill switches: E16.
 Study in order: Long-horizon evaluation → durable jobs → bounded plans → permission and action budgets → approval gates → rollback and circuit breakers → research case studies and safety governance.
@@ -1810,7 +1868,8 @@ Before starting (syllabus): Complete E7 and S7. Full reinforcement learning is n
 Resources and assigned scope:
 - P1 Primary · DeepLearning.AI — Multi AI Agent Systems with crewAI [R268] — Whole course.
   Resource URL: https://www.deeplearning.ai/short-courses/multi-ai-agent-systems-with-crewai/
-- P2 Required companion · Anthropic — How we built our multi-agent research system — Supervisor-worker design and economics.
+- P2 Required companion · Anthropic — How we built our multi-agent research system — Supervisor-worker design and economics. [R319]
+  Resource URL: https://www.anthropic.com/research/multi-agent-research-system
 - P2 Required companion · Cemri et al. — Why Do Multi-Agent LLM Systems Fail? [R269] — Failure taxonomy.
   Resource URL: https://arxiv.org/abs/2503.13657
 Topics covered: Multi-agent communication; Roles and handoffs; Supervisor-worker hierarchies and swarms; Shared state and memory; Coordination, voting and consensus; Failure and evaluation; Multi-agent RL overview; Economics and production scaling
@@ -1825,20 +1884,21 @@ Direct prerequisites (graph): E1, E8
 Direct dependents (graph): E15, E16
 Before starting (syllabus): Complete Applied AI product engineering (E1) and Multi-agent systems and orchestration (E8).
 Resources and assigned scope:
-- P1 Primary · Hamel Husain — A Field Guide to Rapidly Improving AI Products — Whole guide.
+- P1 Primary · Hamel Husain — A Field Guide to Rapidly Improving AI Products — Whole guide. [R321]
+  Resource URL: https://hamel.dev/blog/posts/field-guide/index.html
 - P1 Primary · Alexey Grigorev — AI Engineering Field Guide [R272] — Forward-deployed engineer chapter.
   Resource URL: https://github.com/alexeygrigorev/ai-engineering-field-guide
 - P2 Required companion · Anthropic Academy — AI Fluency for Builders [R253] — Whole course.
   Resource URL: https://anthropic-partners.skilljar.com/path/claude-developer/ai-fluency-for-builders
   Resource URL: https://anthropic.skilljar.com/
-- P4 Supplemental · Full Stack Deep Learning — UX for Language User Interfaces [R178] — Optional lecture.
-  Resource URL: https://fullstackdeeplearning.com/llm-bootcamp/
 - P2 Required companion · Anthropic Partner Academy — Delivery Methodology [R298] — Whole course. Turn the customer brief into a pilot with a baseline, success measures and handoff criteria.
   Resource URL: https://anthropic-partners.skilljar.com/path/claude-fde/delivery-methodology
 - P2 Required companion · Claude Academy — Deploying Claude Enterprise with Confidence: The Five Decisions That Shape Your Rollout [R295] — Whole course. Plan groups, connector permissions, governance, spend limits and adoption measurement.
   Resource URL: https://academy.claude.com/courses/deploying-claude-enterprise-with-confidence
 - P2 Required companion · Anthropic Partner Academy — Driving Enterprise Adoption of Claude [R296] — Whole course. Define a pilot, assign support ownership and choose a measure of sustained use.
   Resource URL: https://anthropic-partners.skilljar.com/path/claude-fde/driving-enterprise-adoption-of-claude
+- P4 Supplemental · Full Stack Deep Learning — UX for Language User Interfaces [R178] — Optional lecture.
+  Resource URL: https://fullstackdeeplearning.com/llm-bootcamp/
 - P4 Supplemental · Anthropic Partner Academy — Claude Forward Deployed Engineer path checklist — Track shared courses across E1, E3, E5, E6, E13 and E14.
   Resource URL: https://anthropic-partners.skilljar.com/path/claude-fde
 Topics covered: Improving AI products from data; Forward-deployed engineering; Customer conversations and scoping; AI fluency for builders; UX for language interfaces; Claude Forward Deployed Engineer path; Pilot design, enterprise rollout and adoption
@@ -1925,12 +1985,14 @@ Before starting (syllabus): Complete AI Engineering from Scratch repository (E16
 Resources and assigned scope:
 - P1 Primary · Alexey Grigorev — AI Engineering Field Guide [R272] — Interview sections.
   Resource URL: https://github.com/alexeygrigorev/ai-engineering-field-guide
-- P1 Primary · Educative — Grokking the Generative AI System Design Interview — Whole course.
+- P1 Primary · Educative — Grokking the Generative AI System Design Interview — Whole course. [R322]
+  Resource URL: https://www.educative.io/courses/generative-ai-system-design
 - P1 Primary · Hello Interview — system design [R284] — System design practice.
   Resource URL: https://www.hellointerview.com/
 - P1 Primary · NeetCode — algorithm practice [R283] — Algorithms practice.
   Resource URL: https://neetcode.io/
-- P4 Supplemental · ByteByteGo — Generative AI System Design Interview — Optional; only its ChatGPT and RAG chapters are application-level.
+- P4 Supplemental · ByteByteGo — Generative AI System Design Interview — Optional; only its ChatGPT and RAG chapters are application-level. [R323]
+  Resource URL: https://bytebytego.com/courses/genai-system-design-interview/introduction-and-overview
 Topics covered: Practical coding; Algorithms; LLM theory questions; Generative AI system design; Take-home projects; Project deep dives; Customer simulations
 Coverage / required combination: Prepares for AI engineer interview loops.
 Study in order: Field Guide → Grokking GenAI System Design → Hello Interview → NeetCode alongside.
@@ -1965,6 +2027,8 @@ Before starting (syllabus): Complete A5, S2 and S3. S9 is useful but not require
 Resources and assigned scope:
 - P1 Primary · DeepLearning.AI — Fast & Efficient LLM Inference with vLLM [R105] — Complete course on efficient inference, memory, batching, caching and quantization.
   Resource URL: https://www.deeplearning.ai/courses/fast-and-efficient-llm-inference-with-vllm
+- P1 Primary · Philip Kiely — Inference Engineering [R240] — Whole book (free online).
+  Resource URL: https://www.baseten.co/inference-engineering/
 - P2 Required companion · Raschka — LLMs-from-scratch companion code and bonus material [R103] ; Hugging Face Transformers — How caching works [R104] ; Stanford CS336 — Language Modeling from Scratch, Spring 2025 [R111] ; Yu et al. — Orca: A Distributed Serving System for Transformer-Based Generative Models (2022) [R107] ; Kwon et al. — Efficient Memory Management for Large Language Model Serving with PagedAttention (2023) [R108] ; vLLM — Serve benchmark [R116] — Implement KV cache; read HF cache guide; CS336 inference lecture; read Orca/PagedAttention after course; benchmark serving.
   Resource URL: https://github.com/rasbt/LLMs-from-scratch
   Resource URL: https://huggingface.co/docs/transformers/main/cache_explanation
@@ -1976,10 +2040,6 @@ Resources and assigned scope:
   Resource URL: https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/07-transformers-deep-dive
 - P2 Required companion · AI Engineering from Scratch — Phase 10: LLMs from scratch [R149] — Lessons 11–12, 15, 22, 25: quantization, inference, speculative/EAGLE and asynchronous inference.
   Resource URL: https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/10-llms-from-scratch
-- P4 Supplemental · vLLM — Course outline [R106] — Course outline.
-  Resource URL: https://vllm.ai/blog/2026-06-03-deeplearning-ai-vllm-course
-- P1 Primary · Philip Kiely — Inference Engineering [R240] — Whole book (free online).
-  Resource URL: https://www.baseten.co/inference-engineering/
 - P2 Required companion · SGLang — documentation [R241] — Quickstart, Server Arguments, Benchmark and Profiling.
   Resource URL: https://docs.sglang.io/
 - P2 Required companion · Zheng et al. — SGLang: Efficient Execution of Structured Language Model Programs [R242] — RadixAttention and KV cache reuse.
@@ -1994,6 +2054,8 @@ Resources and assigned scope:
   Resource URL: https://docs.vllm.ai/en/latest/features/disagg_prefill.html
 - P2 Required companion · SGLang — PD Disaggregation documentation [R247] — Alternative disaggregation example.
   Resource URL: https://docs.sglang.io/docs/advanced_features/pd_disaggregation.md
+- P4 Supplemental · vLLM — Course outline [R106] — Course outline.
+  Resource URL: https://vllm.ai/blog/2026-06-03-deeplearning-ai-vllm-course
 - P4 Supplemental · Frantar et al. — GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformers [R248] — Optional quantization depth.
   Resource URL: https://arxiv.org/abs/2210.17323
 - P4 Supplemental · Lin et al. — AWQ: Activation-aware Weight Quantization [R249] — Optional quantization depth.
@@ -2011,6 +2073,7 @@ Direct dependents (graph): A8, A10, A12
 Before starting (syllabus): Complete S8, S2 and M9.
 Resources and assigned scope:
 - P1 Primary · Wen-mei Hwu, David Kirk & Izzat El Hajj — Programming Massively Parallel Processors: A Hands-On Approach, 4th ed. [R079] — Fourth edition chapters 1–6, 10 and 16; later patterns as needed.
+  Resource URL: https://books.google.com/books/about/Programming_Massively_Parallel_Processor.html?id=7H9dEAAAQBAJ
   Resource URL: https://shop.elsevier.com/books/programming-massively-parallel-processors/hwu/978-0-323-91231-0
 - P2 Required companion · NVIDIA — CUDA Programming Guide [R080] — Use official guide to implement CUDA labs: vector add, tiled matrix multiplication and reduction.
   Resource URL: https://docs.nvidia.com/cuda/cuda-programming-guide/index.html
@@ -2031,9 +2094,14 @@ Direct prerequisites (graph): A5, A2, A6, A7, S8, S9, A20, A21, A22
 Direct dependents (graph): E10, E11
 Before starting (syllabus): Complete Language models and transformers (A5), Statistical learning (A2), Modern transformer architectures (A6), LLM inference and serving (A7), Parallel computing and programming (S8), GPU architecture and CUDA programming (S9), KV cache and efficient generation (A20), Reasoning models (A21) and Hugging Face LLM tooling (A22). The course itself asks for Python, PyTorch, the memory hierarchy, calculus, linear algebra, probability and statistics, and one machine learning course. GPU kernels (A8), Distributed ML (A10) and LLM pretraining, fine-tuning and post-training (A11) are now deeper follow-ups after the AI production engineering track rather than entry gates.
 Resources and assigned scope:
+- P1 Primary · Stanford CS336 — Language Modeling from Scratch, Spring 2026 [R250] — All lectures (public on Stanford Online's YouTube channel) and assignments 1–5 from the assignment repositories (main branch = 2026). Each assignment ships automated tests; no official solutions exist. Assignment 3 needs the self-hosted training service ("For non-students") and rented GPU time. Do one offering end to end; the Spring 2025 offering (kept as the alternative) is the repositories' spring2025 tag.
+  Resource URL: https://cs336.stanford.edu/
+  Resource URL: https://github.com/stanford-cs336
+- P2 Required companion · Use course handouts: model, systems, scaling, data, alignment. Reuse earlier projects where compatible.
+  Resource URL: https://cs336.stanford.edu/
+  Resource URL: https://github.com/stanford-cs336
 - P3 Alternative · Stanford CS336 — Language Modeling from Scratch, Spring 2025 [R111] — Complete Spring 2025 lectures and assignments A1–A5.
   Resource URL: https://cs336.stanford.edu/spring2025/
-- P2 Required companion · Use course handouts: model, systems, scaling, data, alignment. Reuse earlier projects where compatible.
 - P4 Supplemental · Simon J. D. Prince — Understanding Deep Learning (2023) [R096] ; Sebastian Raschka — Build a Large Language Model (From Scratch) [R102] ; Stanford CS336 — current course page [R112] — Reference; do not mix assignment versions.
   Resource URL: https://udlbook.github.io/udlbook/
   Resource URL: https://sebastianraschka.com/llms-from-scratch/
@@ -2041,9 +2109,6 @@ Resources and assigned scope:
 - P5 Advanced extension · Stanford CS231n — Deep Learning for Computer Vision [R119] ; Stanford CS224n — Natural Language Processing with Deep Learning [R120] — Further specialization.
   Resource URL: https://cs231n.stanford.edu/
   Resource URL: https://web.stanford.edu/class/cs224n/
-- P1 Primary · Stanford CS336 — Language Modeling from Scratch, Spring 2026 [R250] — All lectures (public on Stanford Online's YouTube channel) and assignments 1–5 from the assignment repositories (main branch = 2026). Each assignment ships automated tests; no official solutions exist. Assignment 3 needs the self-hosted training service ("For non-students") and rented GPU time. Do one offering end to end; the Spring 2025 offering (kept as the alternative) is the repositories' spring2025 tag.
-  Resource URL: https://cs336.stanford.edu/
-  Resource URL: https://github.com/stanford-cs336
 Topics covered: Model architectures and tokenization; Compute and memory accounting; GPU kernels and parallelism; Scaling laws; Inference; Evaluation; Training data; Supervised fine-tuning; Alignment and reasoning; All five Stanford CS336 Spring 2025 assignments
 Coverage / required combination: Integrates the model foundations and tests depth before the AI production engineering track. Complete as one subject; some assignments need rented GPUs. If you choose the Spring 2025 alternative, use its original completion test. Complete all five Spring 2025 assignments in published order: 1 Basics, 2 Systems, 3 Scaling, 4 Data and 5 Alignment/reasoning. Full assignments may need rented GPUs and substantial extra study time; use CPU/small-model correctness tests first.
 Study in order: Model architectures and tokenization → compute/memory accounting → GPU kernels and parallelism → scaling laws → inference → evaluation → training data → supervised fine-tuning and alignment/RL.
@@ -2064,6 +2129,7 @@ Resources and assigned scope:
 - P2 Required companion · AI Engineering from Scratch — Phase 17: Infrastructure & production [R156] — Lessons 04–09 and 17–18: serving engine internals, cache reuse, low-precision compilation, inference metrics and disaggregated serving. Repeat earlier material at kernel depth.
   Resource URL: https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/17-infrastructure-and-production
 - P4 Supplemental · Wen-mei Hwu, David Kirk & Izzat El Hajj — Programming Massively Parallel Processors: A Hands-On Approach, 4th ed. [R079] ; NVIDIA — CUDA Programming Guide [R080] ; GPU MODE — Lectures [R081] — Reference to S9.
+  Resource URL: https://books.google.com/books/about/Programming_Massively_Parallel_Processor.html?id=7H9dEAAAQBAJ
   Resource URL: https://shop.elsevier.com/books/programming-massively-parallel-processors/hwu/978-0-323-91231-0
   Resource URL: https://docs.nvidia.com/cuda/cuda-programming-guide/index.html
   Resource URL: https://github.com/gpu-mode/lectures
@@ -2102,6 +2168,8 @@ Direct prerequisites (graph): A6, A9, A10
 Direct dependents (graph): none
 Before starting (syllabus): Complete A6 , A9 , A10 .
 Resources and assigned scope:
+- P1 Primary · Nathan Lambert — Reinforcement Learning from Human Feedback [R278] — Whole book (free online; Manning print 2026). Review: CS336 assignments 4 and 5, Raschka's two books and the Hugging Face LLM Course.
+  Resource URL: https://rlhfbook.com/
 - P2 Required companion · AI Engineering from Scratch — Phase 10: LLMs from scratch [R149] — Lessons 01–04, 06–10, 13 and remaining training/evaluation/post-training lessons not assigned to A7/A10/A6: tokenizers, corpora, mini-GPT, SFT, RLHF/PPO, DPO, Constitutional AI, evaluations and complete pipeline.
   Resource URL: https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/10-llms-from-scratch
 - P2 Required companion · Hu et al. — LoRA: Low-Rank Adaptation of Large Language Models [R190] — Read low-rank adaptation and implement a tiny adapter.
@@ -2112,8 +2180,6 @@ Resources and assigned scope:
   Resource URL: https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/11-llm-engineering
 - P2 Required companion · AI Engineering from Scratch — Phase 19: Capstone projects [R158] — Lessons 30–49: tokenizer through evaluation, corpus, mixed precision, clipping, accumulation, checkpointing and distributed training. Reuse prior implementations; complete this defined pipeline.
   Resource URL: https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects
-- P1 Primary · Nathan Lambert — Reinforcement Learning from Human Feedback [R278] — Whole book (free online; Manning print 2026). Review: CS336 assignments 4 and 5, Raschka's two books and the Hugging Face LLM Course.
-  Resource URL: https://rlhfbook.com/
 Topics covered: Training data provenance and deduplication; Tokenizers, corpora and batching; Pretraining, validation and scaling; Loading weights; Mixed precision, gradient clipping and accumulation; Checkpointing and distributed training; Supervised fine-tuning; LoRA and QLoRA; Preference data and reward models; PPO and RLHF; DPO and other post-training methods; Constitutional AI and alignment evaluation
 Coverage / required combination: Raschka was foundational; this full pipeline deepens training and adds alignment. Use small models and public non-sensitive datasets; large-scale runs are optional.
 Study in order: Data provenance/dedup → BPE and batching → pretraining → validation/scaling → loading weights → SFT → adapters/LoRA/QLoRA → preferences and reward models → PPO/RLHF → DPO and other post-training approaches → alignment evaluation.
@@ -2161,6 +2227,7 @@ Resources and assigned scope:
 - P1 Primary · Stephen Boyd & Lieven Vandenberghe — Convex Optimization [R029] — Convex sets/functions, unconstrained optimization, constraints, duality; selected algorithms.
   Resource URL: https://web.stanford.edu/~boyd/cvxbook/
 - P2 Required companion · Stanford EE364A — Convex Optimization [R030] — Selected exercises on these sections.
+  Resource URL: https://web.stanford.edu/class/ee364a/
   Resource URL: https://web.stanford.edu/~boyd/cvxbook/
 - P2 Required companion · AI Engineering from Scratch — Phase 01: Math foundations [R140] — Lessons 08 and 18: optimization and convexity.
   Resource URL: https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/01-math-foundations
@@ -2176,10 +2243,10 @@ Direct prerequisites (graph): M7, M9
 Direct dependents (graph): none
 Before starting (syllabus): Complete M7 , M9 .
 Resources and assigned scope:
-- P2 Required companion · AI Engineering from Scratch — Phase 01: Math foundations [R140] — Lessons 19–20: complex numbers and Fourier transform.
-  Resource URL: https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/01-math-foundations
 - P1 Primary · MIT 6.003 — Signals and Systems [R192] — Selected discrete-time signals and Fourier transform lecture/assignments; complete this scope in one block.
   Resource URL: https://ocw.mit.edu/courses/6-003-signals-and-systems-fall-2011/
+- P2 Required companion · AI Engineering from Scratch — Phase 01: Math foundations [R140] — Lessons 19–20: complex numbers and Fourier transform.
+  Resource URL: https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/01-math-foundations
 - P4 Supplemental · MIT 18.03 — Differential Equations (Fourier series units) [R183] — Fourier-series supplement.
   Resource URL: https://ocw.mit.edu/courses/18-03-differential-equations-spring-2010/
 Topics covered: Complex exponentials; Euler's identity; Fourier series; Discrete Fourier transform; Fast Fourier transform intuition; Frequency, sampling and aliasing
@@ -2195,7 +2262,7 @@ Direct dependents (graph): M24
 Before starting (syllabus): M6, M9; M7 helpful.
 Resources and assigned scope:
 - P1 Primary · Morris Tenenbaum & Harry Pollard — Ordinary Differential Equations [R040] — First/second-order ODEs, systems, qualitative and numerical methods.
-  Resource URL: https://books.google.com/books?q=Morris+Tenenbaum+%26+Harry+Pollard+%E2%80%94+Ordinary+Differential+Equations
+  Resource URL: https://store.doverpublications.com/products/9780486649405
 - P2 Required companion · MIT 18.03SC — Differential Equations [R041] — Aligned problem sets and exams.
   Resource URL: https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/
 Topics covered: First-order differential equations; Linear systems; Stability; Transforms; Numerical solutions
@@ -2211,10 +2278,12 @@ Direct dependents (graph): none
 Before starting (syllabus): M8; M25 helpful.
 Resources and assigned scope:
 - P1 Primary · Charles C. Pinter — A Book of Abstract Algebra [R034] — Groups, rings, fields and homomorphisms.
-  Resource URL: https://books.google.com/books?q=Charles+C.+Pinter+%E2%80%94+A+Book+of+Abstract+Algebra
+  Resource URL: https://store.doverpublications.com/products/9780486474175
 - P2 Required companion · Textbook proof exercises.
+  Resource URL: https://store.doverpublications.com/products/9780486474175
 - P5 Advanced extension · David Dummit & Richard Foote — Abstract Algebra [R035] — More advanced second pass.
-  Resource URL: https://books.google.com/books?q=David+Dummit+%26+Richard+Foote+%E2%80%94+Abstract+Algebra
+  Resource URL: https://books.google.com/books/about/Abstract_Algebra.html?id=znzJygAACAAJ
+  Resource URL: https://www.wiley.com/en-us/Abstract%20Algebra%2C%203rd%20Edition-p-9780471433347
 Topics covered: Groups and subgroups; Homomorphisms; Rings; Fields
 Coverage / required combination: 
 Study in order: Groups → subgroups → homomorphisms → rings and fields.
@@ -2228,10 +2297,11 @@ Direct dependents (graph): none
 Before starting (syllabus): M8, M6; M7 helpful.
 Resources and assigned scope:
 - P1 Primary · Stephen Abbott — Understanding Analysis [R036] — Sequences, series, limits, continuity, differentiation, integration.
-  Resource URL: https://books.google.com/books?q=Stephen+Abbott+%E2%80%94+Understanding+Analysis
+  Resource URL: https://link.springer.com/book/10.1007/978-1-4939-2712-8
 - P2 Required companion · Textbook proofs.
+  Resource URL: https://link.springer.com/book/10.1007/978-1-4939-2712-8
 - P5 Advanced extension · Walter Rudin — Principles of Mathematical Analysis [R037] — More rigorous second pass.
-  Resource URL: https://books.google.com/books?q=Walter+Rudin+%E2%80%94+Principles+of+Mathematical+Analysis
+  Resource URL: https://books.google.com/books/about/Principles_of_Mathematical_Analysis.html?id=1Z_TngEACAAJ
 Topics covered: Completeness; Convergence; Continuity; Differentiability; Integration
 Coverage / required combination: 
 Study in order: Completeness → convergence → continuity → differentiability → integration.
@@ -2245,10 +2315,11 @@ Direct dependents (graph): none
 Before starting (syllabus): M22 recommended; M6 and M7.
 Resources and assigned scope:
 - P1 Primary · Dennis Zill & Patrick Shanahan — Complex Analysis: A First Course with Applications [R038] — Complex functions, analytic functions, contour integration, residues.
-  Resource URL: https://books.google.com/books?q=Dennis+Zill+%26+Patrick+Shanahan+%E2%80%94+Complex+Analysis%3A+A+First+Course+with+Applications
+  Resource URL: https://www.jblearning.com/catalog/productdetails/9781449694616
 - P2 Required companion · Textbook problems.
+  Resource URL: https://www.jblearning.com/catalog/productdetails/9781449694616
 - P5 Advanced extension · Joseph Bak & Donald Newman — Complex Analysis [R039] — Advanced treatment.
-  Resource URL: https://books.google.com/books?q=Joseph+Bak+%26+Donald+Newman+%E2%80%94+Complex+Analysis
+  Resource URL: https://link.springer.com/book/10.1007/978-1-4419-7288-0
 Topics covered: Complex numbers; Analytic functions; Contour integrals; Residues
 Coverage / required combination: 
 Study in order: Complex numbers → analytic functions → contour integrals → residues.
@@ -2264,6 +2335,7 @@ Resources and assigned scope:
 - P1 Primary · Sheldon Axler — Linear Algebra Done Right, 4th ed. [R033] — Vector spaces, linear maps, invariant subspaces, eigenvalues, inner products, spectral theory.
   Resource URL: https://linear.axler.net/
 - P2 Required companion · Write proofs from the text; no second book required.
+  Resource URL: https://linear.axler.net/
 Topics covered: Vector spaces over fields; Linear maps; Invariant subspaces; Eigenvalues and operators; Inner products; Spectral theory
 Coverage / required combination: Optional abstract second pass. Prioritize the applied Strang extension (M9) and numerical linear algebra (M18) for ML/SWE; not an ML prerequisite.
 Study in order: Vector spaces over fields → linear maps → invariant subspaces → eigenvalues/operators → inner products → spectral theory.
@@ -2277,10 +2349,13 @@ Direct dependents (graph): none
 Before starting (syllabus): M20 and M7.
 Resources and assigned scope:
 - P1 Primary · Walter A. Strauss — Partial Differential Equations: An Introduction [R042] — Heat, wave and Laplace equations; separation of variables.
-  Resource URL: https://books.google.com/books?q=Walter+A.+Strauss+%E2%80%94+Partial+Differential+Equations%3A+An+Introduction
+  Resource URL: https://books.google.com/books/about/Partial_Differential_Equations.html?id=m2hvDwAAQBAJ
+  Resource URL: https://www.wiley.com/en-us/shop/general-introductory-mathematics/partial-differential-equations-an-introduction-2nd-edition-p-9781119496694
 - P2 Required companion · Textbook exercises.
+  Resource URL: https://books.google.com/books/about/Partial_Differential_Equations.html?id=m2hvDwAAQBAJ
+  Resource URL: https://www.wiley.com/en-us/shop/general-introductory-mathematics/partial-differential-equations-an-introduction-2nd-edition-p-9781119496694
 - P4 Supplemental · Georgi P. Tolstov — Fourier Series [R043] — Fourier-series reinforcement.
-  Resource URL: https://books.google.com/books?q=Georgi+P.+Tolstov+%E2%80%94+Fourier+Series
+  Resource URL: https://store.doverpublications.com/products/9780486633176
 Topics covered: Classical partial differential equations; Boundary conditions; Fourier methods
 Coverage / required combination: 
 Study in order: Classical PDEs → boundary conditions → Fourier methods.
@@ -2298,6 +2373,7 @@ Resources and assigned scope:
 - P1 Primary · Robert Nystrom — Crafting Interpreters [R084] — Complete the entire book in order, including both implementations of Lox and representative challenges.
   Resource URL: https://craftinginterpreters.com/
 - P2 Required practical work · Build and test jlox in Java and clox in C, including closures, object model, garbage collection and bytecode execution. Extend both or one implementation with an independently designed language feature.
+  Resource URL: https://craftinginterpreters.com/
 Topics covered: Lexical analysis and recursive-descent parsing; Abstract syntax trees and evaluation; Static scope and resolution; Closures, functions and classes; Java tree-walking interpreter; C bytecode compiler and virtual machine; Stack frames and object representation; Mark-and-sweep garbage collection; Runtime optimization and testing
 Coverage / required combination: Nand2Tetris introduces language translation; this is deeper language and runtime implementation, not a native optimizing compiler. Follow the book's integrated explanations and code; implement independently, using book code/tests as reference. The existing CS143 and Dragon Book material moves to Compiler Theory and Native Code Generation.
 Study in order: Tree-walking interpreter → bytecode compiler and VM → GC and runtime optimization → independent extension.
@@ -2311,10 +2387,12 @@ Direct dependents (graph): S16
 Before starting (syllabus): Complete Computer Architecture and Systems Programming; no AI or GPU specialization required.
 Resources and assigned scope:
 - P1 Primary · John L. Hennessy & David A. Patterson — Computer Architecture: A Quantitative Approach, 6th ed. [R203] — Read the complete sixth-edition main text in published order with representative quantitative exercises; use appendices for needed background.
+  Resource URL: https://books.google.com/books/about/Computer_Architecture.html?id=MBQFuAEACAAJ
   Resource URL: https://shop.elsevier.com/books/computer-architecture/hennessy/978-0-12-811905-1
 - P2 Required companion · MIT 6.823 — Computer System Architecture, Fall 2005 [R204] — Study public lecture notes and problem sets on ISA, pipelines/hazards, out-of-order execution, memory hierarchy and vector/thread parallelism. Older course examples complement the newer textbook; no matched full video series assumed.
   Resource URL: https://ocw.mit.edu/courses/6-823-computer-system-architecture-fall-2005/
 - P2 Required practical work · Compile simple C/C++ loops for x86-64 and AArch64 with compiler target flags; compare instructions, calling conventions and vectorization. Model pipeline hazards and cache effects; evaluate throughput, latency and branch behavior with controlled experiments.
+  Resource URL: https://ocw.mit.edu/courses/6-823-computer-system-architecture-fall-2005/
 Topics covered: ISA design, RISC/CISC, encoding and addressing; Quantitative performance and energy tradeoffs; Pipelines, superscalar and out-of-order execution; Register renaming and speculation; Branch prediction and instruction-level parallelism; Cache hierarchies, prefetching and memory bandwidth; Vector, SIMD and multicore architectures; Thread-level and request-level parallelism; Domain-specific architectures
 Coverage / required combination: Build on CS:APP and introductory Patterson/Hennessy. Separate ISA guarantees from implementation details; the MIT archive is a problem-solving companion, not a matching textbook edition. Read architecture manuals when a platform-specific question arises.
 Study in order: Quantitative principles → memory hierarchy → instruction-level parallelism → vector/data parallelism → multicore/request-level parallelism and domain-specific architectures.
@@ -2332,6 +2410,7 @@ Resources and assigned scope:
 - P2 Required companion · herdtools7 — memory-model litmus-test tools [R206] — Use herdtools7 to explore memory-model litmus tests for x86 TSO and AArch64, including message passing and store buffering.
   Resource URL: https://github.com/herd/herdtools7
 - P2 Required practical work · Draw coherence state transitions for shared locations; predict permitted outcomes of litmus tests before checking the model. Explain how barriers and atomic operations affect ordering; distinguish architectural guarantees from empirical observations.
+  Resource URL: https://github.com/herd/herdtools7
 Topics covered: Coherence versus consistency; Sequential consistency and total store order; Relaxed hardware memory models; Store buffers and visibility; MSI/MESI and directory coherence; Atomic read-modify-write and memory barriers; Litmus tests and allowed outcomes; Synchronization and formal correctness
 Coverage / required combination: Study hardware-level guarantees before the C++ language-level memory model. Use modeled litmus tests rather than assuming that an outcome not observed in a benchmark is forbidden.
 Study in order: Sequential consistency → TSO and relaxed models → coherence protocols → fences, atomic operations and litmus tests.
@@ -2345,18 +2424,20 @@ Direct dependents (graph): S19
 Before starting (syllabus): Complete Interpreters and Language Implementation and Theory of Computation; the latter is required only if pursuing this branch.
 Resources and assigned scope:
 - P1 Primary · Keith Cooper & Linda Torczon — Engineering a Compiler, 3rd ed. [R208] — Complete the entire third edition, in published order, with representative exercises on parsing, IR, runtime support, data flow, optimization and backend algorithms.
+  Resource URL: https://books.google.com/books/about/Engineering_a_Compiler.html?id=xcJrEAAAQBAJ
   Resource URL: https://shop.elsevier.com/books/engineering-a-compiler/cooper/978-0-12-815412-0
 - P2 Required companion · Stanford CS143 / Alex Aiken — Compilers (Course and COOL project) [R085] — Complete Alex Aiken's Compilers lecture series, available written exercises and COOL compiler project. Use the official course archive and online course as available; course access may vary. The lecture course and Engineering a Compiler are not a matched textbook pair.
   Resource URL: https://web.stanford.edu/class/cs143/
   Resource URL: https://www.edx.org/learn/computer-science/stanford-university-compilers
 - P3 Alternative · Nora Sandler — Writing a C Compiler [R209] — Alternative native-code implementation project: complete the full book and associated test suite instead of the COOL project. Keep the theoretical reading and lecture material.
+  Resource URL: https://norasandler.com/book/
   Resource URL: https://nostarch.com/writing-c-compiler
   Resource URL: https://github.com/nlsandler/writing-a-c-compiler-tests
 - P3 Alternative · Jeremy Siek — Essentials of Compilation (Python edition; alternative book/course) [R210] — Alternative integrated textbook/course route if a matched incremental curriculum is preferred; complete its full Python-edition compiler construction scope, and cover any missing theory/backend topics from Engineering a Compiler. Do not require both projects.
   Resource URL: https://github.com/IUCompilerCourse/Essentials-of-Compilation
   Resource URL: https://iucompilercourse.github.io/IU-Fall-2025/
 - P4 Supplemental · Alfred Aho, Monica Lam, Ravi Sethi & Jeffrey Ullman — Compilers: Principles, Techniques, and Tools, 2nd ed. [R086] — Formal reference for grammars, parsing, optimization and runtime systems; not a required cover-to-cover second book.
-  Resource URL: https://books.google.com/books?q=Alfred+Aho%2C+Monica+Lam%2C+Ravi+Sethi+%26+Jeffrey+Ullman+%E2%80%94+Compilers%3A+Principles%2C+Techniques%2C+and+Tools%2C+2nd+ed.
+  Resource URL: https://www.pearson.com/en-us/subject-catalog/p/compilers-principles-techniques-and-tools/P200000003472/9780321486813
 - P4 Supplemental · Andrew Appel & Jens Palsberg — Modern Compiler Implementation in Java, 2nd ed. [R211] — Alternative explanations of academic compiler construction; not an additional full project.
   Resource URL: https://www.cs.princeton.edu/~appel/modern/java/
 Topics covered: Formal grammars and LL/LR parsing; Semantic analysis and type checking; Intermediate representations and control flow; Activation records, calling conventions and runtime support; Data-flow analysis and SSA; Code optimization; Instruction selection and scheduling; Register allocation; Native assembly and executable generation
@@ -2374,6 +2455,8 @@ Resources and assigned scope:
 - P1 Primary · Anthony Williams — C++ Concurrency in Action, 2nd ed. [R207] — Complete the full second edition with representative exercises, examples and implementations; the book targets C++17, so consult current standard/library documentation for newer primitives where needed.
   Resource URL: https://www.manning.com/books/c-plus-plus-concurrency-in-action-second-edition
 - P2 Required practical work · Implement a mutex-based queue and SPSC lock-free ring buffer; test correctness under contention, justify acquire/release ordering and progress, compare against a more general queue, and examine ABA/reclamation where applicable. Use ThreadSanitizer where supported; test throughput and latency. A stress test alone is not a proof of correctness.
+  Resource URL: https://www.manning.com/books/c-plus-plus-concurrency-in-action-second-edition
+  Resource URL: https://clang.llvm.org/docs/ThreadSanitizer.html
 Topics covered: C++ memory model and data races; Happens-before, acquire/release and sequential consistency; Atomics and compare-exchange; Lock-free and wait-free progress guarantees; Concurrent stacks and queues; ABA and safe memory reclamation; Thread pools, futures and parallel algorithms; Design, verification, testing and benchmarking
 Coverage / required combination: Connect C++ abstract-machine guarantees to the hardware models studied earlier. Prioritize correctness and lifetime management before optimizing; use standard atomics rather than relying on x86-specific behavior.
 Study in order: Threads and synchronization → atomics and memory model → concurrent data structures → lock-free design and reclamation → testing and performance.
@@ -2391,6 +2474,7 @@ Resources and assigned scope:
 - P2 Required companion · LLVM — Kaleidoscope: My First Language Frontend [R213] — Complete the Kaleidoscope tutorial: frontend, LLVM IR, JIT, control flow, mutable variables, object-file emission and debug information; use a compatible LLVM version.
   Resource URL: https://llvm.org/docs/tutorial/MyFirstLanguageFrontend/index.html
 - P2 Required practical work · Implement and test an LLVM optimization pass; verify behavior on representative and adversarial inputs, inspect generated assembly and measure impact using reproducible benchmarks.
+  Resource URL: https://llvm.org/docs/WritingAnLLVMNewPMPass.html
 - P4 Supplemental · MLIR — Toy tutorial [R214] — Optional multilevel IR and lowering extension for ML/AI compilers; complete the Toy tutorial when pursuing AI compiler specialization.
   Resource URL: https://mlir.llvm.org/docs/Tutorials/Toy/
 Topics covered: Control-flow graphs, dominance and SSA; Local and global analysis and optimization; Data-flow frameworks; Loop transformations and alias analysis; Interprocedural analysis; LLVM IR and optimization passes; Memory management and garbage collection; JIT and dynamic compilers; Concurrency, parallelism and vectorization; Compiler correctness, evaluation and research
@@ -2413,9 +2497,10 @@ Resources and assigned scope:
   Resource URL: https://developer.apple.com/documentation/apple-silicon/cpu-optimization-guide
 - P2 Required companion · Arm — Neon Intrinsics Reference [R218] — Use the NEON reference to implement or inspect a vectorized kernel on AArch64; compare against scalar and auto-vectorized code.
   Resource URL: https://arm-software.github.io/acle/neon_intrinsics/advsimd.html
+- P2 Required practical work · Build a low-latency event-processing engine (e.g., market-data replay, inference scheduler or stream processor). Compare queue designs, alignment and cache behavior; benchmark scalar/auto-vectorized/intrinsic implementations, measure p50/p95/p99 latency and throughput, and report reproducible experiments. If only one ISA is available, cross-compile and inspect the other; do not claim unmeasured hardware performance.
+  Resource URL: https://ocw.mit.edu/courses/6-172-performance-engineering-of-software-systems-fall-2018/
 - P4 Supplemental · Intel — Intrinsics Guide [R219] — Consult x86 SIMD intrinsics to contrast available operations and compile target-specific variants.
   Resource URL: https://www.intel.com/content/www/us/en/docs/intrinsics-guide/index.html
-- P2 Required practical work · Build a low-latency event-processing engine (e.g., market-data replay, inference scheduler or stream processor). Compare queue designs, alignment and cache behavior; benchmark scalar/auto-vectorized/intrinsic implementations, measure p50/p95/p99 latency and throughput, and report reproducible experiments. If only one ISA is available, cross-compile and inspect the other; do not claim unmeasured hardware performance.
 Topics covered: Performance methodology and measurement; CPU, memory, filesystem, storage and networking bottlenecks; Hardware performance counters and profiling; Latency distributions, tail latency and jitter; Cache-aware data layout and false sharing; Branch prediction and instruction throughput; Compiler optimization reports and auto-vectorization; SIMD intrinsics: NEON and x86 SIMD; Benchmark design, noise and reproducibility; Low-latency event processing
 Coverage / required combination: Gregg provides systems-wide diagnostic methodology; MIT 6.172 supplies code-level optimization and projects. Apply architecture, concurrency and parallel computing foundations. Advanced Compilers and Optimization is valuable complementary study but not a mandatory gate for this subject; compiler specialization is a separate branch. No finance-specific mechanics assumed.
 Study in order: Methodology → CPU/memory → locality and vectorization → system profiling and I/O → latency experiments → integrated performance project.
@@ -2430,12 +2515,13 @@ Direct prerequisites (graph): M11
 Direct dependents (graph): A9
 Before starting (syllabus): Complete M11 .
 Resources and assigned scope:
+- P1 Primary · Joseph K. Blitzstein & Jessica Hwang — Introduction to Probability, 2nd ed. [R020] — Markov chain chapters (the probability textbook from M11).
+  Resource URL: https://www.routledge.com/Introduction-to-Probability/Blitzstein-Hwang/p/book/9781138369917
+  Resource URL: https://stat110.hsites.harvard.edu/
 - P2 Required companion · AI Engineering from Scratch — Phase 01: Math foundations [R140] — Lesson 22: stochastic processes. Include Markov chains, stationarity, random walks and simple simulations.
   Resource URL: https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/01-math-foundations
 - P4 Supplemental · J. R. Norris — Markov Chains [R170] — Reference on Markov chains, stationary distributions and hitting times; recommended by the repository lesson.
-  Resource URL: https://www.cambridge.org/core/books/markov-chains/
-- P1 Primary · Joseph K. Blitzstein & Jessica Hwang — Introduction to Probability, 2nd ed. [R020] — Markov chain chapters (the probability textbook from M11).
-  Resource URL: https://stat110.hsites.harvard.edu/
+  Resource URL: https://www.cambridge.org/core/books/markov-chains/A3F966B10633A32C8F06F37158031739
 Topics covered: Random processes; Transition matrices; Markov property; Stationary distributions; Random walks; Introductory Poisson processes; Simulations
 Coverage / required combination: Completes the applied introductory stochastic-process scope; full Norris is optional.
 Study in order: Random processes → transition matrices → Markov property → stationary distributions → random walks → introductory Poisson process.
@@ -2486,12 +2572,12 @@ Direct prerequisites (graph): A3, A6, A13
 Direct dependents (graph): A15, A16
 Before starting (syllabus): Complete A3 , A6 , A13 .
 Resources and assigned scope:
+- P1 Primary · MIT 6.S184 — Introduction to Flow Matching and Diffusion Models, 2026 [R279] — Lectures, notes and three labs. Review: Prince's generative chapters.
+  Resource URL: https://diffusion.csail.mit.edu/2026/
 - P2 Required companion · AI Engineering from Scratch — Phase 08: Generative AI [R147] — All lessons: autoencoders/VAEs, GANs, diffusion/DDPM, latent diffusion, conditioning, video/audio/3D generation, flow matching, visual autoregression and evaluation.
   Resource URL: https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/08-generative-ai
 - P2 Required companion · AI Engineering from Scratch — Phase 04: Computer vision [R143] — Lessons 09–11, 22–23, 28: GANs, diffusion, Gaussian splatting, diffusion transformers, world models/video diffusion.
   Resource URL: https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/04-computer-vision
-- P1 Primary · MIT 6.S184 — Introduction to Flow Matching and Diffusion Models, 2026 [R279] — Lectures, notes and three labs. Review: Prince's generative chapters.
-  Resource URL: https://diffusion.csail.mit.edu/2026/
 Topics covered: Generative model taxonomy; Autoencoders and VAEs; GANs; Diffusion and score intuition; DDPM, latent and conditional diffusion; Diffusion transformers; Flow matching; Gaussian splatting and 3D generation; Visual autoregression; Audio and video generation; World models and evaluation
 Coverage / required combination: Use MIT 6.S184 as the main course, complete the repository lessons alongside it and use Prince’s later generative chapters for optional theory depth.
 Study in order: Generative taxonomy → AE/VAE → GANs → diffusion and score intuition → latent/conditional diffusion → flow matching → 3D/audio/video generation and evaluation.
@@ -2504,12 +2590,12 @@ Direct prerequisites (graph): A6, A14
 Direct dependents (graph): A16
 Before starting (syllabus): Complete A6 , A14 . M19 is recommended for advanced audio signal processing but not a prerequisite; learn the necessary sampling, frequency, FFT and spectrogram fundamentals within A15.
 Resources and assigned scope:
+- P1 Primary · Hugging Face — Audio Course [R280] — Whole course; the repository lessons remain companions for neural codecs, streaming speech-to-speech and anti-spoofing.
+  Resource URL: https://huggingface.co/learn/audio-course
 - P2 Required companion · AI Engineering from Scratch — Phase 06: Speech & audio [R145] — All lessons: waveforms, sampling, spectrograms, speech recognition, Whisper, speaker verification, TTS, voice conversion, audio codecs, VAD, streaming, evaluation and anti-spoofing.
   Resource URL: https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/06-speech-and-audio
 - P4 Supplemental · Daniel Jurafsky & James H. Martin — Speech and Language Processing (online draft) [R172] — Consult the speech/ASR chapters and terminology.
   Resource URL: https://web.stanford.edu/~jurafsky/slp3/
-- P1 Primary · Hugging Face — Audio Course [R280] — Whole course; the repository lessons remain companions for neural codecs, streaming speech-to-speech and anti-spoofing.
-  Resource URL: https://huggingface.co/learn/audio-course
 Topics covered: Waveforms, sampling and FFT; Spectrograms and mel representations; Audio classification; ASR and Whisper; Speaker verification; Text-to-speech and voice conversion; Audio codecs and VAD; Audio-language models; Streaming; Evaluation and anti-spoofing
 Coverage / required combination: Learn or review sampling, frequency, the FFT and spectrograms using the assigned audio lessons before implementing audio models; M19 offers optional deeper theory. Study voice synthesis responsibly; use consented data and avoid impersonation.
 Study in order: Waveforms/FFT → spectrograms/mel → classification → ASR/Whisper → TTS → codecs/VAD → audio-language models → streaming and evaluation.
@@ -2552,62 +2638,62 @@ Study in order: Document/diagram understanding → multimodal retrieval → voic
 Completion test: Build multimodal document QA or consented voice assistant with measured quality and latency.
 
 ## Resource directory
-- R001 Dennis G. Zill & Jacqueline M. Dewar — Precalculus with Calculus Previews, 6th ed. (Textbook) — https://www.oreilly.com/library/view/precalculus-with-calculus/9781284077261/
-- R002 Sheldon Axler — Precalculus: A Prelude to Calculus (Textbook • book lookup) — https://books.google.com/books?q=Sheldon+Axler+%E2%80%94+Precalculus%3A+A+Prelude+to+Calculus
+- R001 Dennis G. Zill & Jacqueline M. Dewar — Precalculus with Calculus Previews, 6th ed. (Textbook) — https://books.google.com/books/about/Precalculus_with_Calculus_Previews.html?id=Ue8BCwAAQBAJ ; https://www.oreilly.com/library/view/precalculus-with-calculus/9781284077261/
+- R002 Sheldon Axler — Precalculus: A Prelude to Calculus (Textbook) — https://precalculus.axler.net/
 - R003 I. M. Gelfand & Alexander Shen — Algebra (Textbook) — https://link.springer.com/book/9780817636777
 - R004 Serge Lang — Basic Mathematics (Textbook) — https://link.springer.com/book/9780387967875
 - R005 Khan Academy — Precalculus (Course) — https://www.khanacademy.org/math/precalculus
 - R006 OpenStax — Precalculus 2e (Textbook) — https://openstax.org/details/books/precalculus-2e
 - R007 James Stewart, Daniel Clegg & Saleem Watson — Calculus: Early Transcendentals, 9th ed. (Textbook) — https://www.cengage.com/c/calculus-early-transcendentals-9e-stewart-clegg-watson/9781337613927
-- R008 Thomas’ Calculus (Textbook • book lookup) — https://books.google.com/books?q=Thomas%E2%80%99+Calculus
+- R008 Thomas’ Calculus (Textbook) — https://www.pearson.com/en-us/subject-catalog/p/thomas-calculus/P200000007103
 - R009 MIT 18.01SC — Single Variable Calculus (Course) — https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/
 - R010 3Blue1Brown — Essence of Calculus (Video series) — https://www.3blue1brown.com/topics/calculus
-- R011 Daniel J. Velleman — How to Prove It: A Structured Approach, 3rd ed. (Textbook • book lookup) — https://books.google.com/books?q=Daniel+J.+Velleman+%E2%80%94+How+to+Prove+It%3A+A+Structured+Approach%2C+3rd+ed.
+- R011 Daniel J. Velleman — How to Prove It: A Structured Approach, 3rd ed. (Textbook) — https://www.cambridge.org/highereducation/books/how-to-prove-it/6D2965D625C6836CD4A785A2C843B3DA
 - R012 Richard Hammack — Book of Proof, 3rd ed. (Textbook) — https://richardhammack.github.io/BookOfProof/
 - R013 Stanford — Introduction to Mathematical Thinking (Keith Devlin) (Course) — https://www.coursera.org/learn/mathematical-thinking
 - R014 Gilbert Strang — Introduction to Linear Algebra, 6th ed. (Textbook) — https://math.mit.edu/~gs/linearalgebra/
 - R015 Jim Hefferon — Linear Algebra (Textbook) — https://hefferon.net/linearalgebra/
 - R016 MIT 18.06 — Linear Algebra (Course) — https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/
 - R017 3Blue1Brown — Essence of Linear Algebra (Video series) — https://www.3blue1brown.com/topics/linear-algebra
-- R018 Susan Jane Colley — Vector Calculus (Textbook • book lookup) — https://books.google.com/books?q=Susan+Jane+Colley+%E2%80%94+Vector+Calculus
+- R018 Susan Jane Colley — Vector Calculus (Textbook) — https://www.pearson.com/en-us/subject-catalog/p/vector-calculus/P200000007574/9780136799986
 - R019 MIT 18.02SC — Multivariable Calculus (Course) — https://ocw.mit.edu/courses/18-02sc-multivariable-calculus-fall-2010/
-- R020 Joseph K. Blitzstein & Jessica Hwang — Introduction to Probability, 2nd ed. (Textbook) — https://stat110.hsites.harvard.edu/
-- R021 Sheldon Ross — A First Course in Probability (Textbook • book lookup) — https://books.google.com/books?q=Sheldon+Ross+%E2%80%94+A+First+Course+in+Probability
-- R022 Harvard Stat 110 — Probability (Course) — https://stat110.hsites.harvard.edu/
-- R023 Larry Wasserman — All of Statistics: A Concise Course in Statistical Inference (Textbook • book lookup) — https://books.google.com/books?q=Larry+Wasserman+%E2%80%94+All+of+Statistics%3A+A+Concise+Course+in+Statistical+Inference
-- R024 Robert Hogg, Joseph McKean & Allen Craig — Introduction to Mathematical Statistics (Textbook • book lookup) — https://books.google.com/books?q=Robert+Hogg%2C+Joseph+McKean+%26+Allen+Craig+%E2%80%94+Introduction+to+Mathematical+Statistics
+- R020 Joseph K. Blitzstein & Jessica Hwang — Introduction to Probability, 2nd ed. (Textbook) — https://www.routledge.com/Introduction-to-Probability/Blitzstein-Hwang/p/book/9781138369917 ; https://stat110.hsites.harvard.edu/
+- R021 Sheldon Ross — A First Course in Probability (Textbook) — https://www.pearson.com/en-us/subject-catalog/p/first-course-in-probability-a/P200000006334/9780138027889
+- R022 Harvard Stat 110 — Probability (Course) — https://stat110.hsites.harvard.edu/strategic-practice-problems ; https://www.youtube.com/playlist?list=PL2SOU6wwxB0uwwH80KTQ6ht66KWxbzTIo ; https://stat110.hsites.harvard.edu/
+- R023 Larry Wasserman — All of Statistics: A Concise Course in Statistical Inference (Textbook) — https://link.springer.com/book/10.1007/978-0-387-21736-9
+- R024 Robert Hogg, Joseph McKean & Allen Craig — Introduction to Mathematical Statistics (Textbook) — https://www.pearson.com/en-us/subject-catalog/p/introduction-to-mathematical-statistics/P200000006211
 - R025 MIT 18.650 — Statistics for Applications (Course) — https://ocw.mit.edu/courses/18-650-statistics-for-applications-fall-2016/
 - R026 Susanna S. Epp — Discrete Mathematics with Applications, 5th ed. (Textbook) — https://www.cengage.com/c/discrete-mathematics-with-applications-5e-epp/9781337694193
-- R027 Eric Lehman, F. Thomson Leighton & Albert R. Meyer — Mathematics for Computer Science (Textbook) — https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-spring-2015/
+- R027 Eric Lehman, F. Thomson Leighton & Albert R. Meyer — Mathematics for Computer Science (Textbook) — https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-spring-2015/resources/mit6_042js15_textbook_pdf/ ; https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-spring-2015/
 - R028 MIT 6.042J — Mathematics for Computer Science (Course) — https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-spring-2015/
 - R029 Stephen Boyd & Lieven Vandenberghe — Convex Optimization (Textbook) — https://web.stanford.edu/~boyd/cvxbook/
-- R030 Stanford EE364A — Convex Optimization (Course) — https://web.stanford.edu/~boyd/cvxbook/
-- R031 Lloyd N. Trefethen & David Bau III — Numerical Linear Algebra (Textbook • book lookup) — https://books.google.com/books?q=Lloyd+N.+Trefethen+%26+David+Bau+III+%E2%80%94+Numerical+Linear+Algebra
+- R030 Stanford EE364A — Convex Optimization (Course) — https://web.stanford.edu/class/ee364a/ ; https://web.stanford.edu/~boyd/cvxbook/
+- R031 Lloyd N. Trefethen & David Bau III — Numerical Linear Algebra (Textbook) — https://people.maths.ox.ac.uk/trefethen/text.html ; https://epubs.siam.org/doi/10.1137/1.9780898719574
 - R032 MIT 18.335J — Introduction to Numerical Methods (Course) — https://ocw.mit.edu/courses/18-335j-introduction-to-numerical-methods-spring-2019/
 - R033 Sheldon Axler — Linear Algebra Done Right, 4th ed. (Textbook) — https://linear.axler.net/
-- R034 Charles C. Pinter — A Book of Abstract Algebra (Textbook • book lookup) — https://books.google.com/books?q=Charles+C.+Pinter+%E2%80%94+A+Book+of+Abstract+Algebra
-- R035 David Dummit & Richard Foote — Abstract Algebra (Textbook • book lookup) — https://books.google.com/books?q=David+Dummit+%26+Richard+Foote+%E2%80%94+Abstract+Algebra
-- R036 Stephen Abbott — Understanding Analysis (Textbook • book lookup) — https://books.google.com/books?q=Stephen+Abbott+%E2%80%94+Understanding+Analysis
-- R037 Walter Rudin — Principles of Mathematical Analysis (Textbook • book lookup) — https://books.google.com/books?q=Walter+Rudin+%E2%80%94+Principles+of+Mathematical+Analysis
-- R038 Dennis Zill & Patrick Shanahan — Complex Analysis: A First Course with Applications (Textbook • book lookup) — https://books.google.com/books?q=Dennis+Zill+%26+Patrick+Shanahan+%E2%80%94+Complex+Analysis%3A+A+First+Course+with+Applications
-- R039 Joseph Bak & Donald Newman — Complex Analysis (Textbook • book lookup) — https://books.google.com/books?q=Joseph+Bak+%26+Donald+Newman+%E2%80%94+Complex+Analysis
-- R040 Morris Tenenbaum & Harry Pollard — Ordinary Differential Equations (Textbook • book lookup) — https://books.google.com/books?q=Morris+Tenenbaum+%26+Harry+Pollard+%E2%80%94+Ordinary+Differential+Equations
+- R034 Charles C. Pinter — A Book of Abstract Algebra (Textbook) — https://store.doverpublications.com/products/9780486474175
+- R035 David Dummit & Richard Foote — Abstract Algebra (Textbook) — https://books.google.com/books/about/Abstract_Algebra.html?id=znzJygAACAAJ ; https://www.wiley.com/en-us/Abstract%20Algebra%2C%203rd%20Edition-p-9780471433347
+- R036 Stephen Abbott — Understanding Analysis (Textbook) — https://link.springer.com/book/10.1007/978-1-4939-2712-8
+- R037 Walter Rudin — Principles of Mathematical Analysis (Textbook) — https://books.google.com/books/about/Principles_of_Mathematical_Analysis.html?id=1Z_TngEACAAJ
+- R038 Dennis Zill & Patrick Shanahan — Complex Analysis: A First Course with Applications (Textbook) — https://www.jblearning.com/catalog/productdetails/9781449694616
+- R039 Joseph Bak & Donald Newman — Complex Analysis (Textbook) — https://link.springer.com/book/10.1007/978-1-4419-7288-0
+- R040 Morris Tenenbaum & Harry Pollard — Ordinary Differential Equations (Textbook) — https://store.doverpublications.com/products/9780486649405
 - R041 MIT 18.03SC — Differential Equations (Course) — https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/
-- R042 Walter A. Strauss — Partial Differential Equations: An Introduction (Textbook • book lookup) — https://books.google.com/books?q=Walter+A.+Strauss+%E2%80%94+Partial+Differential+Equations%3A+An+Introduction
-- R043 Georgi P. Tolstov — Fourier Series (Textbook • book lookup) — https://books.google.com/books?q=Georgi+P.+Tolstov+%E2%80%94+Fourier+Series
+- R042 Walter A. Strauss — Partial Differential Equations: An Introduction (Textbook) — https://books.google.com/books/about/Partial_Differential_Equations.html?id=m2hvDwAAQBAJ ; https://www.wiley.com/en-us/shop/general-introductory-mathematics/partial-differential-equations-an-introduction-2nd-edition-p-9781119496694
+- R043 Georgi P. Tolstov — Fourier Series (Textbook) — https://store.doverpublications.com/products/9780486633176
 - R044 K. N. King — C Programming: A Modern Approach, 2nd ed. (Textbook) — https://wwnorton.co.uk/books/9780393979503-c-programming
 - R045 Beej’s Guide to C Programming (Online book) — https://beej.us/guide/bgc/
 - R046 MIT — The Missing Semester of Your CS Education (Course) — https://missing.csail.mit.edu/
 - R047 Harold Abelson & Gerald Jay Sussman with Julie Sussman — Structure and Interpretation of Computer Programs, 2nd ed. (Textbook) — https://sarabander.github.io/sicp/html/index.xhtml
 - R048 Matthias Felleisen et al. — How to Design Programs, 2nd ed. (Textbook) — https://htdp.org/
 - R049 University of Washington — Programming Languages, Part A (Dan Grossman) (Course) — https://www.coursera.org/learn/programming-languages
-- R050 Noam Nisan & Shimon Schocken — The Elements of Computing Systems, 2nd ed. (Textbook) — Official Nand2Tetris textbook; chapters 1–12 match projects 1–12. — https://mitpress.mit.edu/9780262361002/the-elements-of-computing-systems/
-- R051 Nand2Tetris — Parts I and II (Course and projects) — https://www.nand2tetris.org/course ; https://www.coursera.org/learn/build-a-computer ; https://www.coursera.org/learn/nand2tetris2 ; https://www.nand2tetris.org/software ; https://www.coursera.org/learn/build-a-computer ; https://www.coursera.org/learn/nand2tetris2 ; https://www.nand2tetris.org/
-- R052 Charles Petzold — Code: The Hidden Language of Computer Hardware and Software, 2nd ed. (Textbook • book lookup) — https://books.google.com/books?q=Charles+Petzold+%E2%80%94+Code%3A+The+Hidden+Language+of+Computer+Hardware+and+Software%2C+2nd+ed.
+- R050 Noam Nisan & Shimon Schocken — The Elements of Computing Systems, 2nd ed. (Textbook) — Official Nand2Tetris textbook; chapters 1–12 match projects 1–12. — https://www.penguinrandomhouse.com/books/653507/the-elements-of-computing-systems-second-edition-by-noam-nisan-and-shimon-schocken/9780262361002/ ; https://mitpress.mit.edu/9780262361002/the-elements-of-computing-systems/
+- R051 Nand2Tetris — Parts I and II (Course and projects) — https://www.nand2tetris.org/course ; https://www.coursera.org/learn/build-a-computer ; https://www.coursera.org/learn/nand2tetris2 ; https://www.nand2tetris.org/software ; https://www.nand2tetris.org/
+- R052 Charles Petzold — Code: The Hidden Language of Computer Hardware and Software, 2nd ed. (Textbook) — https://www.informit.com/store/code-the-hidden-language-of-computer-hardware-and-software-9780137909339
 - R053 Randal E. Bryant & David R. O’Hallaron — Computer Systems: A Programmer’s Perspective, 3rd ed. (Textbook) — https://csapp.cs.cmu.edu/3e/
 - R054 Carnegie Mellon 15-213 — Introduction to Computer Systems (Course) — https://www.cs.cmu.edu/afs/cs/academic/class/15213-s25/www/
 - R055 CS:APP — Self-study laboratory assignments (Labs) — https://csapp.cs.cmu.edu/3e/labs.html
-- R056 David Patterson & John Hennessy — Computer Organization and Design: RISC-V Edition, 2nd ed. (Textbook • book lookup) — https://books.google.com/books?q=David+Patterson+%26+John+Hennessy+%E2%80%94+Computer+Organization+and+Design%3A+RISC-V+Edition%2C+2nd+ed.
+- R056 David Patterson & John Hennessy — Computer Organization and Design: RISC-V Edition, 2nd ed. (Textbook) — https://books.google.com/books?id=tTiVzQEACAAJ ; https://shop.elsevier.com/books/computer-organization-and-design-risc-v-edition/patterson/978-0-12-820331-6
 - R057 UC Berkeley CS61C — Great Ideas in Computer Architecture (Course notes) — https://notes.cs61c.org/
 - R058 UC Berkeley CS61C — Fall 2026 syllabus (Course) — https://cs61c.org/fa26/
 - R059 MIT 6.004 — Computation Structures (Course) — https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/
@@ -2615,30 +2701,30 @@ Completion test: Build multimodal document QA or consented voice assistant with 
 - R061 OSTEP — Homework and simulations (Labs) — https://pages.cs.wisc.edu/~remzi/OSTEP/Homework/homework.html
 - R062 UC Berkeley CS162 — Operating Systems and System Programming (Course) — https://cs162.org/
 - R063 Steven S. Skiena — The Algorithm Design Manual, 3rd ed. (Textbook) — https://www.algorist.com/
-- R064 Tim Roughgarden — Algorithms Illuminated (Parts 1–4) (Textbook) — https://www.algorithmsilluminated.org/
-- R065 Thomas Cormen, Charles Leiserson, Ronald Rivest & Clifford Stein — Introduction to Algorithms, 4th ed. (Textbook • book lookup) — https://books.google.com/books?q=Thomas+Cormen%2C+Charles+Leiserson%2C+Ronald+Rivest+%26+Clifford+Stein+%E2%80%94+Introduction+to+Algorithms%2C+4th+ed.
+- R064 Tim Roughgarden — Algorithms Illuminated (Parts 1–4) (Textbook) — https://www.cambridge.org/highereducation/books/algorithms-illuminated/3985B4112D84FF51DBE6E072463C1350 ; https://www.algorithmsilluminated.org/
+- R065 Thomas Cormen, Charles Leiserson, Ronald Rivest & Clifford Stein — Introduction to Algorithms, 4th ed. (Textbook) — https://www.penguinrandomhouse.com/books/704214/introduction-to-algorithms-fourth-edition-by-thomas-h-cormen-charles-e-leiserson-ronald-l-rivest-and-clifford-stein/ ; https://mitpress.mit.edu/9780262046305/introduction-to-algorithms/
 - R066 MIT 6.006 — Introduction to Algorithms (Course) — https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/
 - R067 Jeff Erickson — Algorithms (Textbook) — https://jeffe.cs.illinois.edu/teaching/algorithms/
 - R068 James Kurose & Keith Ross — Computer Networking: A Top-Down Approach (Textbook) — https://gaia.cs.umass.edu/kurose_ross/index.php
 - R069 Larry Peterson & Bruce Davie — Computer Networks: A Systems Approach (Textbook) — https://book.systemsapproach.org/
 - R070 Stanford CS144 — Introduction to Computer Networking (Course) — https://cs144.github.io/
 - R071 Abraham Silberschatz, Henry Korth & S. Sudarshan — Database System Concepts (Textbook) — https://www.db-book.com/
-- R072 Carnegie Mellon 15-445/645 — Database Systems (Course) — https://15445.courses.cs.cmu.edu/
+- R072 Carnegie Mellon 15-445/645 — Database Systems (Course) — https://www.youtube.com/playlist?list=PLSE8ODhjZXjYMAgsGH-GtY5rJYZ6zjsd5 ; https://github.com/cmu-db/bustub ; https://15445.courses.cs.cmu.edu/
 - R073 UC Berkeley CS186 — Introduction to Database Systems (Course) — https://cs186berkeley.net/
 - R074 Peter Bailis, Joseph Hellerstein & Michael Stonebraker (eds.) — Readings in Database Systems, 5th ed. (Textbook) — http://www.redbook.io/
 - R075 Martin Kleppmann — Designing Data-Intensive Applications (Textbook) — https://dataintensive.net/
 - R076 MIT 6.5840 — Distributed Systems (Course) — https://pdos.csail.mit.edu/6.5840/
 - R077 Peter Pacheco & Matthew Malensek — An Introduction to Parallel Programming, 2nd ed. (Textbook) — https://ippbook.com/
 - R078 Stanford CS149 — Parallel Computing, Fall 2025 (Course) — https://gfxcourses.stanford.edu/cs149/fall25/
-- R079 Wen-mei Hwu, David Kirk & Izzat El Hajj — Programming Massively Parallel Processors: A Hands-On Approach, 4th ed. (Textbook) — https://shop.elsevier.com/books/programming-massively-parallel-processors/hwu/978-0-323-91231-0
+- R079 Wen-mei Hwu, David Kirk & Izzat El Hajj — Programming Massively Parallel Processors: A Hands-On Approach, 4th ed. (Textbook) — https://books.google.com/books/about/Programming_Massively_Parallel_Processor.html?id=7H9dEAAAQBAJ ; https://shop.elsevier.com/books/programming-massively-parallel-processors/hwu/978-0-323-91231-0
 - R080 NVIDIA — CUDA Programming Guide (Documentation) — https://docs.nvidia.com/cuda/cuda-programming-guide/index.html
 - R081 GPU MODE — Lectures (Video/notes) — https://github.com/gpu-mode/lectures
 - R082 MIT 6.1810 — Operating System Engineering, xv6 book and labs (Course/book) — https://pdos.csail.mit.edu/6.828/2025/overview.html
 - R083 MIT xv6 RISC-V source (Code) — https://github.com/mit-pdos/xv6-riscv
 - R084 Robert Nystrom — Crafting Interpreters (Textbook) — https://craftinginterpreters.com/
 - R085 Stanford CS143 / Alex Aiken — Compilers (Course and COOL project) — https://web.stanford.edu/class/cs143/ ; https://www.edx.org/learn/computer-science/stanford-university-compilers
-- R086 Alfred Aho, Monica Lam, Ravi Sethi & Jeffrey Ullman — Compilers: Principles, Techniques, and Tools, 2nd ed. (Textbook • book lookup) — https://books.google.com/books?q=Alfred+Aho%2C+Monica+Lam%2C+Ravi+Sethi+%26+Jeffrey+Ullman+%E2%80%94+Compilers%3A+Principles%2C+Techniques%2C+and+Tools%2C+2nd+ed.
-- R087 Michael Sipser — Introduction to the Theory of Computation, 3rd ed. (Textbook) — https://ocw.mit.edu/courses/18-404j-theory-of-computation-fall-2020/pages/readings/
+- R086 Alfred Aho, Monica Lam, Ravi Sethi & Jeffrey Ullman — Compilers: Principles, Techniques, and Tools, 2nd ed. (Textbook) — https://www.pearson.com/en-us/subject-catalog/p/compilers-principles-techniques-and-tools/P200000003472/9780321486813
+- R087 Michael Sipser — Introduction to the Theory of Computation, 3rd ed. (Textbook) — https://www.cengage.com/c/introduction-to-the-theory-of-computation-3e-sipser/9781133187790 ; https://ocw.mit.edu/courses/18-404j-theory-of-computation-fall-2020/pages/readings/
 - R088 MIT 18.404J — Theory of Computation (Course) — https://ocw.mit.edu/courses/18-404j-theory-of-computation-fall-2020/
 - R089 Aston Zhang, Zachary Lipton, Mu Li & Alexander Smola et al. — Dive into Deep Learning (online PyTorch edition) (Textbook) — https://d2l.ai/
 - R090 PyTorch — Learn the Basics (Tutorial) — https://docs.pytorch.org/tutorials/beginner/basics/intro.html
@@ -2721,8 +2807,8 @@ Completion test: Build multimodal document QA or consented voice assistant with 
 - R167 AI Engineering from Scratch — Volume 5: Agents (PDF) (Repository book (latest release)) — https://github.com/rohitg00/ai-engineering-from-scratch/releases/latest/download/aiefs-vol5-agents.pdf
 - R168 AI Engineering from Scratch — Volume 6: Production (PDF) (Repository book (latest release)) — https://github.com/rohitg00/ai-engineering-from-scratch/releases/latest/download/aiefs-vol6-production.pdf
 - R169 David J. C. MacKay — Information Theory, Inference, and Learning Algorithms (Textbook) — https://www.inference.org.uk/mackay/itila/
-- R170 J. R. Norris — Markov Chains (Textbook (publisher catalog)) — https://www.cambridge.org/core/books/markov-chains/
-- R171 Nicholas J. Higham — Accuracy and Stability of Numerical Algorithms, 2nd ed. (Textbook) — https://doi.org/10.1137/1.9780898718027
+- R170 J. R. Norris — Markov Chains (Textbook (publisher catalog)) — https://www.cambridge.org/core/books/markov-chains/A3F966B10633A32C8F06F37158031739
+- R171 Nicholas J. Higham — Accuracy and Stability of Numerical Algorithms, 2nd ed. (Textbook) — https://nhigham.com/accuracy-and-stability-of-numerical-algorithms/ ; https://doi.org/10.1137/1.9780898718027
 - R172 Daniel Jurafsky & James H. Martin — Speech and Language Processing (online draft) (Textbook) — https://web.stanford.edu/~jurafsky/slp3/
 - R173 Richard S. Sutton & Andrew G. Barto — Reinforcement Learning: An Introduction, 2nd ed. (Textbook) — http://incompleteideas.net/book/the-book-2nd.html
 - R174 Stanford CS234 — Reinforcement Learning (Course) — https://web.stanford.edu/class/cs234/
@@ -2733,7 +2819,7 @@ Completion test: Build multimodal document QA or consented voice assistant with 
 - R179 Model Context Protocol — official documentation (Official documentation) — https://modelcontextprotocol.io/docs/learn/architecture
 - R180 Agent2Agent Protocol — official documentation (Official documentation) — https://a2a-protocol.org/latest/
 - R181 OWASP Top 10 for LLM Applications (Security guide) — https://genai.owasp.org/llm-top-10/
-- R182 OpenTelemetry — generative AI semantic conventions (Specification) — https://opentelemetry.io/docs/specs/semconv/gen-ai/
+- R182 OpenTelemetry — generative AI semantic conventions (Specification) — https://github.com/open-telemetry/semantic-conventions-genai ; https://opentelemetry.io/docs/specs/semconv/gen-ai/
 - R183 MIT 18.03 — Differential Equations (Fourier series units) (Course) — https://ocw.mit.edu/courses/18-03-differential-equations-spring-2010/
 - R184 Devlin et al. — BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding (Paper) — https://arxiv.org/abs/1810.04805
 - R185 Vaswani et al. — Attention Is All You Need (Paper) — https://arxiv.org/abs/1706.03762
@@ -2754,13 +2840,13 @@ Completion test: Build multimodal document QA or consented voice assistant with 
 - R200 Stanford CS229 — Machine Learning, Spring 2022 (Course) — https://www.youtube.com/playlist?list=PLoROMvodv4rNyWOpJg_Yh4NSqI4Z4vOYy ; https://cs229.stanford.edu/lectures-spring2022/main_notes.pdf ; https://cs229.stanford.edu/syllabus-spring2022.html
 - R201 Trevor Hastie, Robert Tibshirani & Jerome Friedman — The Elements of Statistical Learning, 2nd ed. (Textbook) — https://hastie.su.domains/ElemStatLearn/
 - R202 Stanford CS229 — Machine Learning, Spring 2026 (Course) — https://cs229.stanford.edu/index.html-spr26 ; https://www.youtube.com/watch?v=DATnpGoGhM8 ; https://cs229.stanford.edu/main_notes.pdf
-- R203 John L. Hennessy & David A. Patterson — Computer Architecture: A Quantitative Approach, 6th ed. (Textbook) — https://shop.elsevier.com/books/computer-architecture/hennessy/978-0-12-811905-1
+- R203 John L. Hennessy & David A. Patterson — Computer Architecture: A Quantitative Approach, 6th ed. (Textbook) — https://books.google.com/books/about/Computer_Architecture.html?id=MBQFuAEACAAJ ; https://shop.elsevier.com/books/computer-architecture/hennessy/978-0-12-811905-1
 - R204 MIT 6.823 — Computer System Architecture, Fall 2005 (OpenCourseWare) — https://ocw.mit.edu/courses/6-823-computer-system-architecture-fall-2005/
 - R205 Vijay Nagarajan, Daniel J. Sorin, Mark D. Hill & David A. Wood — A Primer on Memory Consistency and Cache Coherence, 2nd ed. (Textbook) — https://link.springer.com/book/10.1007/978-3-031-01764-3
 - R206 herdtools7 — memory-model litmus-test tools — https://github.com/herd/herdtools7
 - R207 Anthony Williams — C++ Concurrency in Action, 2nd ed. (Textbook) — https://www.manning.com/books/c-plus-plus-concurrency-in-action-second-edition
-- R208 Keith Cooper & Linda Torczon — Engineering a Compiler, 3rd ed. (Textbook) — https://shop.elsevier.com/books/engineering-a-compiler/cooper/978-0-12-815412-0
-- R209 Nora Sandler — Writing a C Compiler (Textbook and tests) — https://nostarch.com/writing-c-compiler ; https://github.com/nlsandler/writing-a-c-compiler-tests
+- R208 Keith Cooper & Linda Torczon — Engineering a Compiler, 3rd ed. (Textbook) — https://books.google.com/books/about/Engineering_a_Compiler.html?id=xcJrEAAAQBAJ ; https://shop.elsevier.com/books/engineering-a-compiler/cooper/978-0-12-815412-0
+- R209 Nora Sandler — Writing a C Compiler (Textbook and tests) — https://norasandler.com/book/ ; https://nostarch.com/writing-c-compiler ; https://github.com/nlsandler/writing-a-c-compiler-tests
 - R210 Jeremy Siek — Essentials of Compilation (Python edition; alternative book/course) — https://github.com/IUCompilerCourse/Essentials-of-Compilation ; https://iucompilercourse.github.io/IU-Fall-2025/
 - R211 Andrew Appel & Jens Palsberg — Modern Compiler Implementation in Java, 2nd ed. (Textbook) — https://www.cs.princeton.edu/~appel/modern/java/
 - R212 Cornell CS6120 — Advanced Compilers, Spring 2025 self-guided course — https://www.cs.cornell.edu/courses/cs6120/2025sp/self-guided/
@@ -2806,7 +2892,7 @@ Completion test: Build multimodal document QA or consented voice assistant with 
 - R252 Anthropic — courses GitHub repository (Course notebooks) — https://github.com/anthropics/courses
 - R253 Anthropic Academy — course catalog (Courses) — https://anthropic.skilljar.com/
 - R254 Martin Zinkevich — Rules of Machine Learning (Guide) — https://developers.google.com/machine-learning/guides/rules-of-ml
-- R255 Manning, Raghavan & Schütze — Introduction to Information Retrieval (Textbook, free online) — https://nlp.stanford.edu/IR-book/
+- R255 Manning, Raghavan & Schütze — Introduction to Information Retrieval (Textbook, free online) — https://nlp.stanford.edu/IR-book/ ; https://www.cambridge.org/highereducation/books/introduction-to-information-retrieval/669D108D20F556C5C30957D63B5AB65C
 - R256 Alammar & Grootendorst — Hands-On Large Language Models (Textbook and code) — https://github.com/HandsOnLLM/Hands-On-Large-Language-Models
 - R257 Anthropic — Introducing Contextual Retrieval (Article) — https://www.anthropic.com/news/contextual-retrieval
 - R258 Hugging Face — MCP Course (Course) — https://huggingface.co/learn/mcp-course
@@ -2832,7 +2918,7 @@ Completion test: Build multimodal document QA or consented voice assistant with 
 - R278 Nathan Lambert — Reinforcement Learning from Human Feedback (Textbook, free online) — https://rlhfbook.com/
 - R279 MIT 6.S184 — Introduction to Flow Matching and Diffusion Models, 2026 (Course) — https://diffusion.csail.mit.edu/2026/
 - R280 Hugging Face — Audio Course (Course) — https://huggingface.co/learn/audio-course
-- R281 Dennis Andriesse — Practical Binary Analysis (Textbook) — https://nostarch.com/binaryanalysis
+- R281 Dennis Andriesse — Practical Binary Analysis (Textbook) — https://www.penguinrandomhouse.com/books/576877/practical-binary-analysis-by-dennis-andriesse/ ; https://nostarch.com/binaryanalysis
 - R282 CMU 11-777 — Multimodal Machine Learning (Course) — https://cmu-mmml.github.io/fall2022
 - R283 NeetCode — algorithm practice (Practice site) — https://neetcode.io/
 - R284 Hello Interview — system design (Practice site) — https://www.hellointerview.com/
@@ -2850,6 +2936,31 @@ Completion test: Build multimodal document QA or consented voice assistant with 
 - R296 Anthropic Partner Academy — Driving Enterprise Adoption of Claude (Course) — https://anthropic-partners.skilljar.com/path/claude-fde/driving-enterprise-adoption-of-claude
 - R297 Anthropic Partner Academy — Product Foundations (Course) — https://anthropic-partners.skilljar.com/path/claude-architect/product-foundations
 - R298 Anthropic Partner Academy — Delivery Methodology (Course) — https://anthropic-partners.skilljar.com/path/claude-fde/delivery-methodology
+- R299 Sebastian Raschka — Build a Reasoning Model (From Scratch) — https://www.manning.com/books/build-a-reasoning-model-from-scratch ; https://github.com/rasbt/reasoning-from-scratch
+- R300 John Berryman & Albert Ziegler — Prompt Engineering for LLMs — https://books.google.com/books/about/Prompt_Engineering_for_LLMs.html?id=9kQvEQAAQBAJ ; https://www.oreilly.com/library/view/prompt-engineering-for/9781098156145/
+- R301 Jason Liu — Systematically Improving RAG Applications — https://maven.com/applied-llms/rag-playbook
+- R302 Model Context Protocol — MCP Registry documentation — https://modelcontextprotocol.io/registry/about
+- R303 Anthropic — Writing effective tools for AI agents — https://www.anthropic.com/research/writing-tools-for-agents
+- R304 DeepLearning.AI — MCP: Build Rich-Context AI Apps with Anthropic — https://www.deeplearning.ai/courses/mcp-build-rich-context-ai-apps-with-anthropic
+- R305 Andrew Ng — Agentic AI — https://www.deeplearning.ai/courses/agentic-ai/
+- R306 Michael Albada — Building Applications with AI Agents — https://www.oreilly.com/library/view/building-applications-with/9781098176495/ ; https://github.com/michaelalbada/BuildingApplicationsWithAIAgents
+- R307 LangChain Academy — Introduction to LangGraph — https://academy.langchain.com/courses/intro-to-langgraph
+- R308 Anthropic — Effective context engineering for AI agents — https://www.anthropic.com/research/effective-context-engineering-for-ai-agents
+- R309 Anthropic — Building agents with the Claude Agent SDK — https://www.anthropic.com/engineering/building-agents-with-the-claude-agent-sdk
+- R310 Shreya Shankar & Hamel Husain — Evals for AI Engineers — https://ai-evals.com/ ; https://www.oreilly.com/library/view/evals-for-ai/9798341660717/
+- R311 OWASP — Top 10 for Agentic Applications 2026 — https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/
+- R312 Hamel Husain & Shreya Shankar — Free AI evaluation resources — https://hamel.dev/blog/posts/evals-faq/ ; https://ai.hamel.dev/eval-course
+- R313 Anthropic — Demystifying evals for AI agents — https://www.anthropic.com/research/demystifying-evals-for-ai-agents
+- R314 Anthropic — Responsible Scaling Policy — https://www.anthropic.com/responsible-scaling-policy
+- R315 Anthropic — Effective harnesses for long-running agents — https://www.anthropic.com/research/effective-harnesses-for-long-running-agents
+- R316 Anthropic — Beyond permission prompts (Claude Code sandboxing) — https://www.anthropic.com/research/claude-code-sandboxing
+- R317 Anthropic — Claude Agent SDK permissions and hooks — https://code.claude.com/docs/en/agent-sdk/permissions ; https://code.claude.com/docs/en/agent-sdk/hooks
+- R318 Anthropic — Claude Code checkpointing — https://code.claude.com/docs/en/checkpointing
+- R319 Anthropic — How we built our multi-agent research system — https://www.anthropic.com/research/multi-agent-research-system
+- R320 Omar Khattab — On Engineering AI Systems that Endure the Bitter Lesson — https://www.youtube.com/watch?v=qdmxApz3EJI
+- R321 Hamel Husain — A Field Guide to Rapidly Improving AI Products — https://hamel.dev/blog/posts/field-guide/index.html
+- R322 Educative — Grokking the Generative AI System Design Interview — https://www.educative.io/courses/generative-ai-system-design
+- R323 ByteByteGo — Generative AI System Design Interview — https://bytebytego.com/courses/genai-system-design-interview/introduction-and-overview
 
 ## Source lesson mapping and study method
 SOURCE GUIDEAI Engineering from Scratch — Lesson Mapping & Books

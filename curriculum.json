@@ -278,6 +278,7 @@
           "priority": "P1",
           "text": "Primary · Dennis G. Zill & Jacqueline M. Dewar — Precalculus with Calculus Previews, 6th ed. [R001] — Read algebra review, equations, functions, exponentials/logs, trigonometry, analytic geometry; do chapter reviews.",
           "urls": [
+            "https://books.google.com/books/about/Precalculus_with_Calculus_Previews.html?id=Ue8BCwAAQBAJ",
             "https://www.oreilly.com/library/view/precalculus-with-calculus/9781284077261/"
           ]
         },
@@ -292,7 +293,7 @@
           "priority": "P3",
           "text": "Alternative · Sheldon Axler — Precalculus: A Prelude to Calculus [R002] ; OpenStax — Precalculus 2e [R006] — Either can replace Zill.",
           "urls": [
-            "https://books.google.com/books?q=Sheldon+Axler+%E2%80%94+Precalculus%3A+A+Prelude+to+Calculus",
+            "https://precalculus.axler.net/",
             "https://openstax.org/details/books/precalculus-2e"
           ]
         },
@@ -360,7 +361,7 @@
           "priority": "P3",
           "text": "Alternative · Thomas’ Calculus [R008] — Replace Stewart for all calculus subjects.",
           "urls": [
-            "https://books.google.com/books?q=Thomas%E2%80%99+Calculus"
+            "https://www.pearson.com/en-us/subject-catalog/p/thomas-calculus/P200000007103"
           ]
         },
         {
@@ -424,7 +425,7 @@
           "priority": "P3",
           "text": "Alternative · Thomas’ Calculus [R008] — Use only if replacing Stewart.",
           "urls": [
-            "https://books.google.com/books?q=Thomas%E2%80%99+Calculus"
+            "https://www.pearson.com/en-us/subject-catalog/p/thomas-calculus/P200000007103"
           ]
         },
         {
@@ -497,14 +498,14 @@
           "priority": "P3",
           "text": "Alternative · Thomas’ Calculus [R008] — Use only if replacing Stewart.",
           "urls": [
-            "https://books.google.com/books?q=Thomas%E2%80%99+Calculus"
+            "https://www.pearson.com/en-us/subject-catalog/p/thomas-calculus/P200000007103"
           ]
         },
         {
           "priority": "P5",
           "text": "Advanced extension · Susan Jane Colley — Vector Calculus [R018] — Deeper vector calculus second pass.",
           "urls": [
-            "https://books.google.com/books?q=Susan+Jane+Colley+%E2%80%94+Vector+Calculus"
+            "https://www.pearson.com/en-us/subject-catalog/p/vector-calculus/P200000007574/9780136799986"
           ]
         }
       ],
@@ -558,13 +559,15 @@
           "priority": "P1",
           "text": "Primary · Daniel J. Velleman — How to Prove It: A Structured Approach, 3rd ed. [R011] — Sets, logic, quantifiers, proof methods, induction, functions and relations.",
           "urls": [
-            "https://books.google.com/books?q=Daniel+J.+Velleman+%E2%80%94+How+to+Prove+It%3A+A+Structured+Approach%2C+3rd+ed."
+            "https://www.cambridge.org/highereducation/books/how-to-prove-it/6D2965D625C6836CD4A785A2C843B3DA"
           ]
         },
         {
           "priority": "P2",
           "text": "Required companion · Selected end-of-section proof exercises; get feedback.",
-          "urls": []
+          "urls": [
+            "https://www.cambridge.org/highereducation/books/how-to-prove-it/6D2965D625C6836CD4A785A2C843B3DA"
+          ]
         },
         {
           "priority": "P3",
@@ -747,6 +750,7 @@
           "priority": "P4",
           "text": "Supplemental · Eric Lehman, F. Thomson Leighton & Albert R. Meyer — Mathematics for Computer Science [R027] — Additional explanations and harder exercises; not a primary or replacement.",
           "urls": [
+            "https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-spring-2015/resources/mit6_042js15_textbook_pdf/",
             "https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-spring-2015/"
           ]
         }
@@ -791,6 +795,7 @@
           "priority": "P1",
           "text": "Primary · Joseph K. Blitzstein & Jessica Hwang — Introduction to Probability, 2nd ed. [R020] — Read full introductory probability sequence.",
           "urls": [
+            "https://www.routledge.com/Introduction-to-Probability/Blitzstein-Hwang/p/book/9781138369917",
             "https://stat110.hsites.harvard.edu/"
           ]
         },
@@ -798,6 +803,8 @@
           "priority": "P2",
           "text": "Required companion · Harvard Stat 110 — Probability [R022] — Practice exams and matching problem sets.",
           "urls": [
+            "https://stat110.hsites.harvard.edu/strategic-practice-problems",
+            "https://www.youtube.com/playlist?list=PL2SOU6wwxB0uwwH80KTQ6ht66KWxbzTIo",
             "https://stat110.hsites.harvard.edu/"
           ]
         },
@@ -812,7 +819,7 @@
           "priority": "P3",
           "text": "Alternative · Sheldon Ross — A First Course in Probability [R021] — Alternative textbook.",
           "urls": [
-            "https://books.google.com/books?q=Sheldon+Ross+%E2%80%94+A+First+Course+in+Probability"
+            "https://www.pearson.com/en-us/subject-catalog/p/first-course-in-probability-a/P200000006334/9780138027889"
           ]
         }
       ],
@@ -864,7 +871,7 @@
           "priority": "P1",
           "text": "Primary · Larry Wasserman — All of Statistics: A Concise Course in Statistical Inference [R023] — Selected chapters on estimation, confidence intervals, tests, regression and Bayesian inference.",
           "urls": [
-            "https://books.google.com/books?q=Larry+Wasserman+%E2%80%94+All+of+Statistics%3A+A+Concise+Course+in+Statistical+Inference"
+            "https://link.springer.com/book/10.1007/978-0-387-21736-9"
           ]
         },
         {
@@ -885,7 +892,7 @@
           "priority": "P3",
           "text": "Alternative · Robert Hogg, Joseph McKean & Allen Craig — Introduction to Mathematical Statistics [R024] — More traditional replacement.",
           "urls": [
-            "https://books.google.com/books?q=Robert+Hogg%2C+Joseph+McKean+%26+Allen+Craig+%E2%80%94+Introduction+to+Mathematical+Statistics"
+            "https://www.pearson.com/en-us/subject-catalog/p/introduction-to-mathematical-statistics/P200000006211"
           ]
         }
       ],
@@ -976,6 +983,7 @@
           "priority": "P5",
           "text": "Advanced extension · Nicholas J. Higham — Accuracy and Stability of Numerical Algorithms, 2nd ed. [R171] — Advanced numerical analysis reference; not assigned cover-to-cover.",
           "urls": [
+            "https://nhigham.com/accuracy-and-stability-of-numerical-algorithms/",
             "https://doi.org/10.1137/1.9780898718027"
           ]
         }
@@ -1012,6 +1020,14 @@
       "before": "Complete M11 .",
       "resources": [
         {
+          "priority": "P1",
+          "text": "Primary · Joseph K. Blitzstein & Jessica Hwang — Introduction to Probability, 2nd ed. [R020] — Markov chain chapters (the probability textbook from M11).",
+          "urls": [
+            "https://www.routledge.com/Introduction-to-Probability/Blitzstein-Hwang/p/book/9781138369917",
+            "https://stat110.hsites.harvard.edu/"
+          ]
+        },
+        {
           "priority": "P2",
           "text": "Required companion · AI Engineering from Scratch — Phase 01: Math foundations [R140] — Lesson 22: stochastic processes. Include Markov chains, stationarity, random walks and simple simulations.",
           "urls": [
@@ -1022,14 +1038,7 @@
           "priority": "P4",
           "text": "Supplemental · J. R. Norris — Markov Chains [R170] — Reference on Markov chains, stationary distributions and hitting times; recommended by the repository lesson.",
           "urls": [
-            "https://www.cambridge.org/core/books/markov-chains/"
-          ]
-        },
-        {
-          "priority": "P1",
-          "text": "Primary · Joseph K. Blitzstein & Jessica Hwang — Introduction to Probability, 2nd ed. [R020] — Markov chain chapters (the probability textbook from M11).",
-          "urls": [
-            "https://stat110.hsites.harvard.edu/"
+            "https://www.cambridge.org/core/books/markov-chains/A3F966B10633A32C8F06F37158031739"
           ]
         }
       ],
@@ -1076,7 +1085,9 @@
         {
           "priority": "P2",
           "text": "Required companion · Complete representative exercises in every chapter and implement the four ML applications in Part II. No additional textbook or course required for M16.",
-          "urls": []
+          "urls": [
+            "https://mml-book.github.io/"
+          ]
         }
       ],
       "coverage": "Full-book bridge from foundational mathematics to machine learning; review familiar material without skipping chapters. Does not replace Strang, calculus, probability or the broader ML courses. The applied Strang book is optional further depth.",
@@ -1125,6 +1136,7 @@
           "priority": "P2",
           "text": "Required companion · Stanford EE364A — Convex Optimization [R030] — Selected exercises on these sections.",
           "urls": [
+            "https://web.stanford.edu/class/ee364a/",
             "https://web.stanford.edu/~boyd/cvxbook/"
           ]
         },
@@ -1167,7 +1179,8 @@
           "priority": "P1",
           "text": "Primary · Lloyd N. Trefethen & David Bau III — Numerical Linear Algebra [R031] — Conditioning, floating-point stability, least squares/QR, SVD, eigenvalue and iterative methods.",
           "urls": [
-            "https://books.google.com/books?q=Lloyd+N.+Trefethen+%26+David+Bau+III+%E2%80%94+Numerical+Linear+Algebra"
+            "https://people.maths.ox.ac.uk/trefethen/text.html",
+            "https://epubs.siam.org/doi/10.1137/1.9780898719574"
           ]
         },
         {
@@ -1207,17 +1220,17 @@
       "before": "Complete M7 , M9 .",
       "resources": [
         {
-          "priority": "P2",
-          "text": "Required companion · AI Engineering from Scratch — Phase 01: Math foundations [R140] — Lessons 19–20: complex numbers and Fourier transform.",
-          "urls": [
-            "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/01-math-foundations"
-          ]
-        },
-        {
           "priority": "P1",
           "text": "Primary · MIT 6.003 — Signals and Systems [R192] — Selected discrete-time signals and Fourier transform lecture/assignments; complete this scope in one block.",
           "urls": [
             "https://ocw.mit.edu/courses/6-003-signals-and-systems-fall-2011/"
+          ]
+        },
+        {
+          "priority": "P2",
+          "text": "Required companion · AI Engineering from Scratch — Phase 01: Math foundations [R140] — Lessons 19–20: complex numbers and Fourier transform.",
+          "urls": [
+            "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/01-math-foundations"
           ]
         },
         {
@@ -1260,7 +1273,7 @@
           "priority": "P1",
           "text": "Primary · Morris Tenenbaum & Harry Pollard — Ordinary Differential Equations [R040] — First/second-order ODEs, systems, qualitative and numerical methods.",
           "urls": [
-            "https://books.google.com/books?q=Morris+Tenenbaum+%26+Harry+Pollard+%E2%80%94+Ordinary+Differential+Equations"
+            "https://store.doverpublications.com/products/9780486649405"
           ]
         },
         {
@@ -1303,19 +1316,22 @@
           "priority": "P1",
           "text": "Primary · Charles C. Pinter — A Book of Abstract Algebra [R034] — Groups, rings, fields and homomorphisms.",
           "urls": [
-            "https://books.google.com/books?q=Charles+C.+Pinter+%E2%80%94+A+Book+of+Abstract+Algebra"
+            "https://store.doverpublications.com/products/9780486474175"
           ]
         },
         {
           "priority": "P2",
           "text": "Required companion · Textbook proof exercises.",
-          "urls": []
+          "urls": [
+            "https://store.doverpublications.com/products/9780486474175"
+          ]
         },
         {
           "priority": "P5",
           "text": "Advanced extension · David Dummit & Richard Foote — Abstract Algebra [R035] — More advanced second pass.",
           "urls": [
-            "https://books.google.com/books?q=David+Dummit+%26+Richard+Foote+%E2%80%94+Abstract+Algebra"
+            "https://books.google.com/books/about/Abstract_Algebra.html?id=znzJygAACAAJ",
+            "https://www.wiley.com/en-us/Abstract%20Algebra%2C%203rd%20Edition-p-9780471433347"
           ]
         }
       ],
@@ -1349,19 +1365,21 @@
           "priority": "P1",
           "text": "Primary · Stephen Abbott — Understanding Analysis [R036] — Sequences, series, limits, continuity, differentiation, integration.",
           "urls": [
-            "https://books.google.com/books?q=Stephen+Abbott+%E2%80%94+Understanding+Analysis"
+            "https://link.springer.com/book/10.1007/978-1-4939-2712-8"
           ]
         },
         {
           "priority": "P2",
           "text": "Required companion · Textbook proofs.",
-          "urls": []
+          "urls": [
+            "https://link.springer.com/book/10.1007/978-1-4939-2712-8"
+          ]
         },
         {
           "priority": "P5",
           "text": "Advanced extension · Walter Rudin — Principles of Mathematical Analysis [R037] — More rigorous second pass.",
           "urls": [
-            "https://books.google.com/books?q=Walter+Rudin+%E2%80%94+Principles+of+Mathematical+Analysis"
+            "https://books.google.com/books/about/Principles_of_Mathematical_Analysis.html?id=1Z_TngEACAAJ"
           ]
         }
       ],
@@ -1396,19 +1414,21 @@
           "priority": "P1",
           "text": "Primary · Dennis Zill & Patrick Shanahan — Complex Analysis: A First Course with Applications [R038] — Complex functions, analytic functions, contour integration, residues.",
           "urls": [
-            "https://books.google.com/books?q=Dennis+Zill+%26+Patrick+Shanahan+%E2%80%94+Complex+Analysis%3A+A+First+Course+with+Applications"
+            "https://www.jblearning.com/catalog/productdetails/9781449694616"
           ]
         },
         {
           "priority": "P2",
           "text": "Required companion · Textbook problems.",
-          "urls": []
+          "urls": [
+            "https://www.jblearning.com/catalog/productdetails/9781449694616"
+          ]
         },
         {
           "priority": "P5",
           "text": "Advanced extension · Joseph Bak & Donald Newman — Complex Analysis [R039] — Advanced treatment.",
           "urls": [
-            "https://books.google.com/books?q=Joseph+Bak+%26+Donald+Newman+%E2%80%94+Complex+Analysis"
+            "https://link.springer.com/book/10.1007/978-1-4419-7288-0"
           ]
         }
       ],
@@ -1442,19 +1462,23 @@
           "priority": "P1",
           "text": "Primary · Walter A. Strauss — Partial Differential Equations: An Introduction [R042] — Heat, wave and Laplace equations; separation of variables.",
           "urls": [
-            "https://books.google.com/books?q=Walter+A.+Strauss+%E2%80%94+Partial+Differential+Equations%3A+An+Introduction"
+            "https://books.google.com/books/about/Partial_Differential_Equations.html?id=m2hvDwAAQBAJ",
+            "https://www.wiley.com/en-us/shop/general-introductory-mathematics/partial-differential-equations-an-introduction-2nd-edition-p-9781119496694"
           ]
         },
         {
           "priority": "P2",
           "text": "Required companion · Textbook exercises.",
-          "urls": []
+          "urls": [
+            "https://books.google.com/books/about/Partial_Differential_Equations.html?id=m2hvDwAAQBAJ",
+            "https://www.wiley.com/en-us/shop/general-introductory-mathematics/partial-differential-equations-an-introduction-2nd-edition-p-9781119496694"
+          ]
         },
         {
           "priority": "P4",
           "text": "Supplemental · Georgi P. Tolstov — Fourier Series [R043] — Fourier-series reinforcement.",
           "urls": [
-            "https://books.google.com/books?q=Georgi+P.+Tolstov+%E2%80%94+Fourier+Series"
+            "https://store.doverpublications.com/products/9780486633176"
           ]
         }
       ],
@@ -1493,7 +1517,9 @@
         {
           "priority": "P2",
           "text": "Required companion · Write proofs from the text; no second book required.",
-          "urls": []
+          "urls": [
+            "https://linear.axler.net/"
+          ]
         }
       ],
       "coverage": "Optional abstract second pass. Prioritize the applied Strang extension (M9) and numerical linear algebra (M18) for ML/SWE; not an ML prerequisite.",
@@ -1603,6 +1629,7 @@
           "priority": "P1",
           "text": "Primary · Noam Nisan & Shimon Schocken — The Elements of Computing Systems, 2nd ed. [R050] — Entire textbook, chapters 1–12 (Parts I and II). Official textbook for Nand2Tetris.",
           "urls": [
+            "https://www.penguinrandomhouse.com/books/653507/the-elements-of-computing-systems-second-edition-by-noam-nisan-and-shimon-schocken/9780262361002/",
             "https://mitpress.mit.edu/9780262361002/the-elements-of-computing-systems/"
           ]
         },
@@ -1610,19 +1637,27 @@
           "priority": "P2",
           "text": "Required companion · Nand2Tetris — Parts I and II [R051] — Complete projects 1–12 in order. Use the official project instructions, simulators and tests.",
           "urls": [
-            "https://www.nand2tetris.org/course ; https://www.coursera.org/learn/build-a-computer ; https://www.coursera.org/learn/nand2tetris2 ; https://www.nand2tetris.org/software ; https://www.coursera.org/learn/build-a-computer ; https://www.coursera.org/learn/nand2tetris2 ; https://www.nand2tetris.org/"
+            "https://www.nand2tetris.org/course",
+            "https://www.coursera.org/learn/build-a-computer",
+            "https://www.coursera.org/learn/nand2tetris2",
+            "https://www.nand2tetris.org/software",
+            "https://www.nand2tetris.org/"
           ]
         },
         {
           "priority": "P4",
           "text": "Supplemental video lectures (official) · Official Coursera Part I · Official Coursera Part II — Hebrew University of Jerusalem; Part I taught by Shimon Schocken and Noam Nisan, Part II by Shimon Schocken. Watch the matching units when needed, not as a separate required course. Part II includes a machine-language review; no need to repeat completed Project 4. Official course site and videos . Coursera may require payment; free project instructions and slides are available on the official site.",
-          "urls": []
+          "urls": [
+            "https://www.coursera.org/learn/build-a-computer",
+            "https://www.coursera.org/learn/nand2tetris2",
+            "https://www.nand2tetris.org/"
+          ]
         },
         {
           "priority": "P4",
           "text": "Supplemental · Charles Petzold — Code: The Hidden Language of Computer Hardware and Software, 2nd ed. [R052] — Optional introductory orientation.",
           "urls": [
-            "https://books.google.com/books?q=Charles+Petzold+%E2%80%94+Code%3A+The+Hidden+Language+of+Computer+Hardware+and+Software%2C+2nd+ed."
+            "https://www.informit.com/store/code-the-hidden-language-of-computer-hardware-and-software-9780137909339"
           ]
         }
       ],
@@ -1676,7 +1711,8 @@
           "urls": [
             "https://www.cs.cmu.edu/afs/cs/academic/class/15213-s25/www/",
             "https://csapp.cs.cmu.edu/3e/labs.html",
-            "https://books.google.com/books?q=David+Patterson+%26+John+Hennessy+%E2%80%94+Computer+Organization+and+Design%3A+RISC-V+Edition%2C+2nd+ed.",
+            "https://books.google.com/books?id=tTiVzQEACAAJ",
+            "https://shop.elsevier.com/books/computer-organization-and-design-risc-v-edition/patterson/978-0-12-820331-6",
             "https://notes.cs61c.org/"
           ]
         },
@@ -1832,6 +1868,7 @@
           "priority": "P3",
           "text": "Alternative · Tim Roughgarden — Algorithms Illuminated (Parts 1–4) [R064] — Use corresponding Algorithms Illuminated volumes and exercises instead of Skiena.",
           "urls": [
+            "https://www.cambridge.org/highereducation/books/algorithms-illuminated/3985B4112D84FF51DBE6E072463C1350",
             "https://www.algorithmsilluminated.org/"
           ]
         },
@@ -1839,7 +1876,8 @@
           "priority": "P4",
           "text": "Supplemental · Thomas Cormen, Charles Leiserson, Ronald Rivest & Clifford Stein — Introduction to Algorithms, 4th ed. [R065] ; Jeff Erickson — Algorithms [R067] — Proof/reference depth; read by topic, not cover to cover.",
           "urls": [
-            "https://books.google.com/books?q=Thomas+Cormen%2C+Charles+Leiserson%2C+Ronald+Rivest+%26+Clifford+Stein+%E2%80%94+Introduction+to+Algorithms%2C+4th+ed.",
+            "https://www.penguinrandomhouse.com/books/704214/introduction-to-algorithms-fourth-edition-by-thomas-h-cormen-charles-e-leiserson-ronald-l-rivest-and-clifford-stein/",
+            "https://mitpress.mit.edu/9780262046305/introduction-to-algorithms/",
             "https://jeffe.cs.illinois.edu/teaching/algorithms/"
           ]
         }
@@ -1947,6 +1985,8 @@
           "priority": "P2",
           "text": "Required companion · Carnegie Mellon 15-445/645 — Database Systems [R072] — Selected lectures and implementation labs: buffer pool, indexes, execution and transactions.",
           "urls": [
+            "https://www.youtube.com/playlist?list=PLSE8ODhjZXjYMAgsGH-GtY5rJYZ6zjsd5",
+            "https://github.com/cmu-db/bustub",
             "https://15445.courses.cs.cmu.edu/"
           ]
         },
@@ -2114,6 +2154,7 @@
           "priority": "P1",
           "text": "Primary · Wen-mei Hwu, David Kirk & Izzat El Hajj — Programming Massively Parallel Processors: A Hands-On Approach, 4th ed. [R079] — Fourth edition chapters 1–6, 10 and 16; later patterns as needed.",
           "urls": [
+            "https://books.google.com/books/about/Programming_Massively_Parallel_Processor.html?id=7H9dEAAAQBAJ",
             "https://shop.elsevier.com/books/programming-massively-parallel-processors/hwu/978-0-323-91231-0"
           ]
         },
@@ -2173,6 +2214,7 @@
           "priority": "P1",
           "text": "Primary · Michael Sipser — Introduction to the Theory of Computation, 3rd ed. [R087] — Read automata, regular/context-free languages, computability and complexity.",
           "urls": [
+            "https://www.cengage.com/c/introduction-to-the-theory-of-computation-3e-sipser/9781133187790",
             "https://ocw.mit.edu/courses/18-404j-theory-of-computation-fall-2020/pages/readings/"
           ]
         },
@@ -2268,7 +2310,9 @@
         {
           "priority": "P2",
           "text": "Required practical work · Build and test jlox in Java and clox in C, including closures, object model, garbage collection and bytecode execution. Extend both or one implementation with an independently designed language feature.",
-          "urls": []
+          "urls": [
+            "https://craftinginterpreters.com/"
+          ]
         }
       ],
       "coverage": "Nand2Tetris introduces language translation; this is deeper language and runtime implementation, not a native optimizing compiler. Follow the book's integrated explanations and code; implement independently, using book code/tests as reference. The existing CS143 and Dragon Book material moves to Compiler Theory and Native Code Generation.",
@@ -2316,6 +2360,7 @@
           "priority": "P2",
           "text": "Required companion · Dennis Andriesse — Practical Binary Analysis [R281] — Whole book as a companion.",
           "urls": [
+            "https://www.penguinrandomhouse.com/books/576877/practical-binary-analysis-by-dennis-andriesse/",
             "https://nostarch.com/binaryanalysis"
           ]
         }
@@ -2438,7 +2483,9 @@
         {
           "priority": "P2",
           "text": "Required companion · Complete course labs and exercises.",
-          "urls": []
+          "urls": [
+            "https://www.deeplearning.ai/specializations/machine-learning"
+          ]
         },
         {
           "priority": "P2",
@@ -2662,17 +2709,17 @@
           ]
         },
         {
-          "priority": "P5",
-          "text": "Advanced extension · Ian Goodfellow, Yoshua Bengio & Aaron Courville — Deep Learning [R101] — Advanced deep-learning theory.",
-          "urls": [
-            "https://www.deeplearningbook.org/"
-          ]
-        },
-        {
           "priority": "P4",
           "text": "Supplemental · fast.ai — Practical Deep Learning for Coders [R117] — Part 1, optional top-down companion.",
           "urls": [
             "https://course.fast.ai/"
+          ]
+        },
+        {
+          "priority": "P5",
+          "text": "Advanced extension · Ian Goodfellow, Yoshua Bengio & Aaron Courville — Deep Learning [R101] — Advanced deep-learning theory.",
+          "urls": [
+            "https://www.deeplearningbook.org/"
           ]
         }
       ],
@@ -2790,6 +2837,13 @@
           ]
         },
         {
+          "priority": "P2",
+          "text": "Required companion · Jay Alammar — The Illustrated Transformer [R239] — Read alongside the attention chapter; also rewatch the 3Blue1Brown transformer chapters.",
+          "urls": [
+            "https://jalammar.github.io/illustrated-transformer/"
+          ]
+        },
+        {
           "priority": "P4",
           "text": "Supplemental · Aston Zhang, Zachary Lipton, Mu Li & Alexander Smola et al. — Dive into Deep Learning (online PyTorch edition) [R089] — Attention and transformer chapters for alternative explanations.",
           "urls": [
@@ -2801,13 +2855,6 @@
           "text": "Advanced extension · Stanford CS224n — Natural Language Processing with Deep Learning [R120] — Broader NLP.",
           "urls": [
             "https://web.stanford.edu/class/cs224n/"
-          ]
-        },
-        {
-          "priority": "P2",
-          "text": "Required companion · Jay Alammar — The Illustrated Transformer [R239] — Read alongside the attention chapter; also rewatch the 3Blue1Brown transformer chapters.",
-          "urls": [
-            "https://jalammar.github.io/illustrated-transformer/"
           ]
         }
       ],
@@ -2860,6 +2907,13 @@
           ]
         },
         {
+          "priority": "P1",
+          "text": "Primary · Stanford CME295 — Transformers and Large Language Models [R238] — All 9 lectures plus the midterm and final with solutions; a second primary alongside the repository phase 7 lessons.",
+          "urls": [
+            "https://cme295.stanford.edu/"
+          ]
+        },
+        {
           "priority": "P2",
           "text": "Required companion · Vaswani et al. — Attention Is All You Need [R185] — Read and reproduce encoder-decoder attention shapes.",
           "urls": [
@@ -2906,13 +2960,6 @@
           "text": "Required companion · AI Engineering from Scratch — Phase 10: LLMs from scratch [R149] — Lessons 14, 16–18, 20–21 and other architecture-only lessons: model walkthroughs, differential/native sparse attention, MTP, DeepSeek and hybrid SSMs.",
           "urls": [
             "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/10-llms-from-scratch"
-          ]
-        },
-        {
-          "priority": "P1",
-          "text": "Primary · Stanford CME295 — Transformers and Large Language Models [R238] — All 9 lectures plus the midterm and final with solutions; a second primary alongside the repository phase 7 lessons.",
-          "urls": [
-            "https://cme295.stanford.edu/"
           ]
         }
       ],
@@ -2969,6 +3016,13 @@
           ]
         },
         {
+          "priority": "P1",
+          "text": "Primary · Philip Kiely — Inference Engineering [R240] — Whole book (free online).",
+          "urls": [
+            "https://www.baseten.co/inference-engineering/"
+          ]
+        },
+        {
           "priority": "P2",
           "text": "Required companion · Raschka — LLMs-from-scratch companion code and bonus material [R103] ; Hugging Face Transformers — How caching works [R104] ; Stanford CS336 — Language Modeling from Scratch, Spring 2025 [R111] ; Yu et al. — Orca: A Distributed Serving System for Transformer-Based Generative Models (2022) [R107] ; Kwon et al. — Efficient Memory Management for Large Language Model Serving with PagedAttention (2023) [R108] ; vLLM — Serve benchmark [R116] — Implement KV cache; read HF cache guide; CS336 inference lecture; read Orca/PagedAttention after course; benchmark serving.",
           "urls": [
@@ -2992,20 +3046,6 @@
           "text": "Required companion · AI Engineering from Scratch — Phase 10: LLMs from scratch [R149] — Lessons 11–12, 15, 22, 25: quantization, inference, speculative/EAGLE and asynchronous inference.",
           "urls": [
             "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/10-llms-from-scratch"
-          ]
-        },
-        {
-          "priority": "P4",
-          "text": "Supplemental · vLLM — Course outline [R106] — Course outline.",
-          "urls": [
-            "https://vllm.ai/blog/2026-06-03-deeplearning-ai-vllm-course"
-          ]
-        },
-        {
-          "priority": "P1",
-          "text": "Primary · Philip Kiely — Inference Engineering [R240] — Whole book (free online).",
-          "urls": [
-            "https://www.baseten.co/inference-engineering/"
           ]
         },
         {
@@ -3055,6 +3095,13 @@
           "text": "Required companion · SGLang — PD Disaggregation documentation [R247] — Alternative disaggregation example.",
           "urls": [
             "https://docs.sglang.io/docs/advanced_features/pd_disaggregation.md"
+          ]
+        },
+        {
+          "priority": "P4",
+          "text": "Supplemental · vLLM — Course outline [R106] — Course outline.",
+          "urls": [
+            "https://vllm.ai/blog/2026-06-03-deeplearning-ai-vllm-course"
           ]
         },
         {
@@ -3141,6 +3188,7 @@
           "priority": "P4",
           "text": "Supplemental · Wen-mei Hwu, David Kirk & Izzat El Hajj — Programming Massively Parallel Processors: A Hands-On Approach, 4th ed. [R079] ; NVIDIA — CUDA Programming Guide [R080] ; GPU MODE — Lectures [R081] — Reference to S9.",
           "urls": [
+            "https://books.google.com/books/about/Programming_Massively_Parallel_Processor.html?id=7H9dEAAAQBAJ",
             "https://shop.elsevier.com/books/programming-massively-parallel-processors/hwu/978-0-323-91231-0",
             "https://docs.nvidia.com/cuda/cuda-programming-guide/index.html",
             "https://github.com/gpu-mode/lectures"
@@ -3322,6 +3370,13 @@
       "before": "Complete A6 , A9 , A10 .",
       "resources": [
         {
+          "priority": "P1",
+          "text": "Primary · Nathan Lambert — Reinforcement Learning from Human Feedback [R278] — Whole book (free online; Manning print 2026). Review: CS336 assignments 4 and 5, Raschka's two books and the Hugging Face LLM Course.",
+          "urls": [
+            "https://rlhfbook.com/"
+          ]
+        },
+        {
           "priority": "P2",
           "text": "Required companion · AI Engineering from Scratch — Phase 10: LLMs from scratch [R149] — Lessons 01–04, 06–10, 13 and remaining training/evaluation/post-training lessons not assigned to A7/A10/A6: tokenizers, corpora, mini-GPT, SFT, RLHF/PPO, DPO, Constitutional AI, evaluations and complete pipeline.",
           "urls": [
@@ -3354,13 +3409,6 @@
           "text": "Required companion · AI Engineering from Scratch — Phase 19: Capstone projects [R158] — Lessons 30–49: tokenizer through evaluation, corpus, mixed precision, clipping, accumulation, checkpointing and distributed training. Reuse prior implementations; complete this defined pipeline.",
           "urls": [
             "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/19-capstone-projects"
-          ]
-        },
-        {
-          "priority": "P1",
-          "text": "Primary · Nathan Lambert — Reinforcement Learning from Human Feedback [R278] — Whole book (free online; Manning print 2026). Review: CS336 assignments 4 and 5, Raschka's two books and the Hugging Face LLM Course.",
-          "urls": [
-            "https://rlhfbook.com/"
           ]
         }
       ],
@@ -3408,16 +3456,27 @@
       "before": "Complete Language models and transformers (A5), Statistical learning (A2), Modern transformer architectures (A6), LLM inference and serving (A7), Parallel computing and programming (S8), GPU architecture and CUDA programming (S9), KV cache and efficient generation (A20), Reasoning models (A21) and Hugging Face LLM tooling (A22). The course itself asks for Python, PyTorch, the memory hierarchy, calculus, linear algebra, probability and statistics, and one machine learning course. GPU kernels (A8), Distributed ML (A10) and LLM pretraining, fine-tuning and post-training (A11) are now deeper follow-ups after the AI production engineering track rather than entry gates.",
       "resources": [
         {
-          "priority": "P3",
-          "text": "Alternative · Stanford CS336 — Language Modeling from Scratch, Spring 2025 [R111] — Complete Spring 2025 lectures and assignments A1–A5.",
+          "priority": "P1",
+          "text": "Primary · Stanford CS336 — Language Modeling from Scratch, Spring 2026 [R250] — All lectures (public on Stanford Online's YouTube channel) and assignments 1–5 from the assignment repositories (main branch = 2026). Each assignment ships automated tests; no official solutions exist. Assignment 3 needs the self-hosted training service (\"For non-students\") and rented GPU time. Do one offering end to end; the Spring 2025 offering (kept as the alternative) is the repositories' spring2025 tag.",
           "urls": [
-            "https://cs336.stanford.edu/spring2025/"
+            "https://cs336.stanford.edu/",
+            "https://github.com/stanford-cs336"
           ]
         },
         {
           "priority": "P2",
           "text": "Required companion · Use course handouts: model, systems, scaling, data, alignment. Reuse earlier projects where compatible.",
-          "urls": []
+          "urls": [
+            "https://cs336.stanford.edu/",
+            "https://github.com/stanford-cs336"
+          ]
+        },
+        {
+          "priority": "P3",
+          "text": "Alternative · Stanford CS336 — Language Modeling from Scratch, Spring 2025 [R111] — Complete Spring 2025 lectures and assignments A1–A5.",
+          "urls": [
+            "https://cs336.stanford.edu/spring2025/"
+          ]
         },
         {
           "priority": "P4",
@@ -3434,14 +3493,6 @@
           "urls": [
             "https://cs231n.stanford.edu/",
             "https://web.stanford.edu/class/cs224n/"
-          ]
-        },
-        {
-          "priority": "P1",
-          "text": "Primary · Stanford CS336 — Language Modeling from Scratch, Spring 2026 [R250] — All lectures (public on Stanford Online's YouTube channel) and assignments 1–5 from the assignment repositories (main branch = 2026). Each assignment ships automated tests; no official solutions exist. Assignment 3 needs the self-hosted training service (\"For non-students\") and rented GPU time. Do one offering end to end; the Spring 2025 offering (kept as the alternative) is the repositories' spring2025 tag.",
-          "urls": [
-            "https://cs336.stanford.edu/",
-            "https://github.com/stanford-cs336"
           ]
         }
       ],
@@ -3531,6 +3582,13 @@
       "before": "Complete A3 , A6 , A13 .",
       "resources": [
         {
+          "priority": "P1",
+          "text": "Primary · MIT 6.S184 — Introduction to Flow Matching and Diffusion Models, 2026 [R279] — Lectures, notes and three labs. Review: Prince's generative chapters.",
+          "urls": [
+            "https://diffusion.csail.mit.edu/2026/"
+          ]
+        },
+        {
           "priority": "P2",
           "text": "Required companion · AI Engineering from Scratch — Phase 08: Generative AI [R147] — All lessons: autoencoders/VAEs, GANs, diffusion/DDPM, latent diffusion, conditioning, video/audio/3D generation, flow matching, visual autoregression and evaluation.",
           "urls": [
@@ -3542,13 +3600,6 @@
           "text": "Required companion · AI Engineering from Scratch — Phase 04: Computer vision [R143] — Lessons 09–11, 22–23, 28: GANs, diffusion, Gaussian splatting, diffusion transformers, world models/video diffusion.",
           "urls": [
             "https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/04-computer-vision"
-          ]
-        },
-        {
-          "priority": "P1",
-          "text": "Primary · MIT 6.S184 — Introduction to Flow Matching and Diffusion Models, 2026 [R279] — Lectures, notes and three labs. Review: Prince's generative chapters.",
-          "urls": [
-            "https://diffusion.csail.mit.edu/2026/"
           ]
         }
       ],
@@ -3589,6 +3640,13 @@
       "before": "Complete A6 , A14 . M19 is recommended for advanced audio signal processing but not a prerequisite; learn the necessary sampling, frequency, FFT and spectrogram fundamentals within A15.",
       "resources": [
         {
+          "priority": "P1",
+          "text": "Primary · Hugging Face — Audio Course [R280] — Whole course; the repository lessons remain companions for neural codecs, streaming speech-to-speech and anti-spoofing.",
+          "urls": [
+            "https://huggingface.co/learn/audio-course"
+          ]
+        },
+        {
           "priority": "P2",
           "text": "Required companion · AI Engineering from Scratch — Phase 06: Speech & audio [R145] — All lessons: waveforms, sampling, spectrograms, speech recognition, Whisper, speaker verification, TTS, voice conversion, audio codecs, VAD, streaming, evaluation and anti-spoofing.",
           "urls": [
@@ -3600,13 +3658,6 @@
           "text": "Supplemental · Daniel Jurafsky & James H. Martin — Speech and Language Processing (online draft) [R172] — Consult the speech/ASR chapters and terminology.",
           "urls": [
             "https://web.stanford.edu/~jurafsky/slp3/"
-          ]
-        },
-        {
-          "priority": "P1",
-          "text": "Primary · Hugging Face — Audio Course [R280] — Whole course; the repository lessons remain companions for neural codecs, streaming speech-to-speech and anti-spoofing.",
-          "urls": [
-            "https://huggingface.co/learn/audio-course"
           ]
         }
       ],
@@ -3758,6 +3809,21 @@
       "before": "Complete A5 and S5; system design experience. No GPU or distributed training prerequisite. Begin with the Claude introductions below. If you need API practice for Stanford CS329Z, study Claude Platform 101 before E11.",
       "resources": [
         {
+          "priority": "P1",
+          "text": "Primary · Chip Huyen — AI Engineering: Building Applications with Foundation Models [R176] — Complete the full book, not merely selected chapters.",
+          "urls": [
+            "https://github.com/chiphuyen/aie-book"
+          ]
+        },
+        {
+          "priority": "P1",
+          "text": "Primary · Anthropic Academy — Building with the Claude API [R253] — Whole course.",
+          "urls": [
+            "https://anthropic-partners.skilljar.com/claude-with-the-anthropic-api",
+            "https://anthropic.skilljar.com/"
+          ]
+        },
+        {
           "priority": "P2",
           "text": "Required companion · Claude Academy — Claude 101 [R285] — Whole course. Practice using Claude for a small task and check the result.",
           "urls": [
@@ -3800,20 +3866,6 @@
           ]
         },
         {
-          "priority": "P4",
-          "text": "Supplemental · Anthropic Partner Academy — Claude Developer path checklist — Track shared courses across E1, E3, E5, E6, E13 and E14.",
-          "urls": [
-            "https://anthropic-partners.skilljar.com/path/claude-developer"
-          ]
-        },
-        {
-          "priority": "P1",
-          "text": "Primary · Chip Huyen — AI Engineering: Building Applications with Foundation Models [R176] — Complete the full book, not merely selected chapters.",
-          "urls": [
-            "https://github.com/chiphuyen/aie-book"
-          ]
-        },
-        {
           "priority": "P2",
           "text": "Required companion · Full Stack Deep Learning [R118] — Selected deployment, evaluation and application units.",
           "urls": [
@@ -3823,36 +3875,15 @@
         {
           "priority": "P2",
           "text": "Required companion · Build a small deployed, evaluated AI application.",
-          "urls": []
+          "urls": [
+            "https://fullstackdeeplearning.com/llm-bootcamp/"
+          ]
         },
         {
           "priority": "P2",
           "text": "Required companion · Full Stack Deep Learning — LLM Bootcamp [R178] — Complete application, prompting, deployment and evaluation units.",
           "urls": [
             "https://fullstackdeeplearning.com/llm-bootcamp/"
-          ]
-        },
-        {
-          "priority": "P3",
-          "text": "Alternative · fast.ai — Practical Deep Learning for Coders [R117] — Alternative practical deep-learning course.",
-          "urls": [
-            "https://course.fast.ai/"
-          ]
-        },
-        {
-          "priority": "P5",
-          "text": "Advanced extension · Stanford CS231n — Deep Learning for Computer Vision [R119] ; Stanford CS224n — Natural Language Processing with Deep Learning [R120] — Vision and NLP specializations.",
-          "urls": [
-            "https://cs231n.stanford.edu/",
-            "https://web.stanford.edu/class/cs224n/"
-          ]
-        },
-        {
-          "priority": "P1",
-          "text": "Primary · Anthropic Academy — Building with the Claude API [R253] — Whole course.",
-          "urls": [
-            "https://anthropic-partners.skilljar.com/claude-with-the-anthropic-api",
-            "https://anthropic.skilljar.com/"
           ]
         },
         {
@@ -3863,9 +3894,34 @@
           ]
         },
         {
+          "priority": "P3",
+          "text": "Alternative · fast.ai — Practical Deep Learning for Coders [R117] — Alternative practical deep-learning course.",
+          "urls": [
+            "https://course.fast.ai/"
+          ]
+        },
+        {
           "priority": "P4",
-          "text": "Supplemental · Berryman & Ziegler — Prompt Engineering for LLMs — Optional.",
-          "urls": []
+          "text": "Supplemental · Anthropic Partner Academy — Claude Developer path checklist — Track shared courses across E1, E3, E5, E6, E13 and E14.",
+          "urls": [
+            "https://anthropic-partners.skilljar.com/path/claude-developer"
+          ]
+        },
+        {
+          "priority": "P4",
+          "text": "Supplemental · Berryman & Ziegler — Prompt Engineering for LLMs — Optional. [R300]",
+          "urls": [
+            "https://books.google.com/books/about/Prompt_Engineering_for_LLMs.html?id=9kQvEQAAQBAJ",
+            "https://www.oreilly.com/library/view/prompt-engineering-for/9781098156145/"
+          ]
+        },
+        {
+          "priority": "P5",
+          "text": "Advanced extension · Stanford CS231n — Deep Learning for Computer Vision [R119] ; Stanford CS224n — Natural Language Processing with Deep Learning [R120] — Vision and NLP specializations.",
+          "urls": [
+            "https://cs231n.stanford.edu/",
+            "https://web.stanford.edu/class/cs224n/"
+          ]
         }
       ],
       "coverage": "Core application subject. Complete Chip Huyen plus assigned FSDL modules; deeper RAG, agents and production have separate full subjects. Does not block A12. Topic coverage: APIs and selection: Building with the Claude API, AI Engineering ch4; prompt and context engineering: Building with the Claude API, AI Engineering ch5, Anthropic tutorials, LLM Bootcamp; structured output: Building with the Claude API, AI Engineering ch2; embeddings and RAG overview: Building with the Claude API, AI Engineering ch6; caching and cost: Building with the Claude API, AI Engineering ch9–10; evaluation: Building with the Claude API, AI Engineering ch3–4, Prompt evaluations; deployment and monitoring: AI Engineering ch10, FSDL; product iteration: AI Engineering ch10.",
@@ -3929,8 +3985,10 @@
         },
         {
           "priority": "P2",
-          "text": "Required companion · Jason Liu — Systematically Improving RAG — Context assembly, metrics and end-to-end improvement.",
-          "urls": []
+          "text": "Required companion · Jason Liu — Systematically Improving RAG — Context assembly, metrics and end-to-end improvement. [R301]",
+          "urls": [
+            "https://maven.com/applied-llms/rag-playbook"
+          ]
         }
       ],
       "coverage": "Build on Chip Huyen and FSDL with the retrieval readings here. The phase exercises follow in E16. Topic coverage: Chunking: Hands-On LLMs, AI Engineering ch6 (review); embeddings and indexing: Hands-On LLMs, IIR ch1; BM25, dense and hybrid: IIR ch6, ch11, Hands-On LLMs, Contextual Retrieval; reranking: Hands-On LLMs, Contextual Retrieval; query rewriting: AI Engineering ch6 (review); context assembly: Systematically Improving RAG; citations: Building with the Claude API (review); constrained decoding: AI Engineering ch2 (review); long-context evaluation: AI Engineering ch5 (review); recall, MRR, nDCG and faithfulness: IIR ch8, Evals for AI Engineers ch7 (review), Systematically Improving RAG; end-to-end RAG: Hands-On LLMs, Systematically Improving RAG. For Introduction to Information Retrieval, the first link is Stanford’s free edition and the second is Cambridge’s publisher page for library access.",
@@ -3971,20 +4029,6 @@
       "before": "Complete E1 , S5 , S7 . Also complete AI evaluation, security, ethics and alignment (E5).",
       "resources": [
         {
-          "priority": "P2",
-          "text": "Required companion · Model Context Protocol — official documentation [R179] — Use current official specification for the version you implement; repo snapshots may differ.",
-          "urls": [
-            "https://modelcontextprotocol.io/docs/learn/architecture"
-          ]
-        },
-        {
-          "priority": "P4",
-          "text": "Supplemental · Agent2Agent Protocol — official documentation [R180] — Protocol reference; deeper multi-agent use in E8.",
-          "urls": [
-            "https://a2a-protocol.org/latest/"
-          ]
-        },
-        {
           "priority": "P1",
           "text": "Primary · Anthropic Academy — Introduction to Model Context Protocol and Model Context Protocol: Advanced Topics [R253] — Both courses.",
           "urls": [
@@ -4002,8 +4046,17 @@
         },
         {
           "priority": "P2",
-          "text": "Required companion · MCP Registry documentation — Registry and versioning.",
-          "urls": []
+          "text": "Required companion · Model Context Protocol — official documentation [R179] — Use current official specification for the version you implement; repo snapshots may differ.",
+          "urls": [
+            "https://modelcontextprotocol.io/docs/learn/architecture"
+          ]
+        },
+        {
+          "priority": "P2",
+          "text": "Required companion · MCP Registry documentation — Registry and versioning. [R302]",
+          "urls": [
+            "https://modelcontextprotocol.io/registry/about"
+          ]
         },
         {
           "priority": "P2",
@@ -4015,13 +4068,24 @@
         },
         {
           "priority": "P2",
-          "text": "Required companion · Anthropic — Writing effective tools for agents — Tool design.",
-          "urls": []
+          "text": "Required companion · Anthropic — Writing effective tools for agents — Tool design. [R303]",
+          "urls": [
+            "https://www.anthropic.com/research/writing-tools-for-agents"
+          ]
         },
         {
           "priority": "P4",
-          "text": "Supplemental · DeepLearning.AI — MCP: Build Rich-Context AI Apps with Anthropic — Optional.",
-          "urls": []
+          "text": "Supplemental · Agent2Agent Protocol — official documentation [R180] — Protocol reference; deeper multi-agent use in E8.",
+          "urls": [
+            "https://a2a-protocol.org/latest/"
+          ]
+        },
+        {
+          "priority": "P4",
+          "text": "Supplemental · DeepLearning.AI — MCP: Build Rich-Context AI Apps with Anthropic — Optional. [R304]",
+          "urls": [
+            "https://www.deeplearning.ai/courses/mcp-build-rich-context-ai-apps-with-anthropic"
+          ]
         }
       ],
       "coverage": "Start with the MCP courses and check protocol details against the official documentation. The repository labs follow in E16. Use local test tools; no real secrets in examples. Topic coverage: Tool schemas: Writing effective tools for agents; JSON-RPC, clients, servers and transports: Anthropic Academy MCP courses, Hugging Face MCP Course, MCP official documentation; resources, prompts and sampling: Hugging Face MCP Course, MCP Advanced Topics; authorization, scopes and security: MCP official documentation; cancellation, registry and versioning: MCP documentation, MCP Registry; skills and A2A: Introduction to agent skills, Agent2Agent documentation; conformance: AI Engineering from Scratch repository subject (E16).",
@@ -4060,16 +4124,11 @@
       "before": "Complete E2 , E3 , S7 .",
       "resources": [
         {
-          "priority": "P4",
-          "text": "Supplemental · Anthropic — Building effective agents [R193] — Workflow and agent patterns.",
-          "urls": [
-            "https://www.anthropic.com/research/building-effective-agents"
-          ]
-        },
-        {
           "priority": "P1",
-          "text": "Primary · DeepLearning.AI (Andrew Ng) — Agentic AI — Whole course, first.",
-          "urls": []
+          "text": "Primary · DeepLearning.AI (Andrew Ng) — Agentic AI — Whole course, first. [R305]",
+          "urls": [
+            "https://www.deeplearning.ai/courses/agentic-ai/"
+          ]
         },
         {
           "priority": "P1",
@@ -4080,18 +4139,33 @@
         },
         {
           "priority": "P1",
-          "text": "Primary · Michael Albada — Building Applications with AI Agents — Whole book, read alongside the courses.",
-          "urls": []
+          "text": "Primary · Michael Albada — Building Applications with AI Agents — Whole book, read alongside the courses. [R306]",
+          "urls": [
+            "https://www.oreilly.com/library/view/building-applications-with/9781098176495/",
+            "https://github.com/michaelalbada/BuildingApplicationsWithAIAgents"
+          ]
         },
         {
           "priority": "P2",
-          "text": "Required companion · LangChain Academy — Introduction to LangGraph — Whole course.",
-          "urls": []
+          "text": "Required companion · LangChain Academy — Introduction to LangGraph — Whole course. [R307]",
+          "urls": [
+            "https://academy.langchain.com/courses/intro-to-langgraph"
+          ]
         },
         {
           "priority": "P2",
-          "text": "Required companion · Anthropic — Effective context engineering for AI agents; Building agents with the Claude Agent SDK — Both posts.",
-          "urls": []
+          "text": "Required companion · Anthropic — Effective context engineering for AI agents; Building agents with the Claude Agent SDK — Both posts. [R308] [R309]",
+          "urls": [
+            "https://www.anthropic.com/research/effective-context-engineering-for-ai-agents",
+            "https://www.anthropic.com/engineering/building-agents-with-the-claude-agent-sdk"
+          ]
+        },
+        {
+          "priority": "P4",
+          "text": "Supplemental · Anthropic — Building effective agents [R193] — Workflow and agent patterns.",
+          "urls": [
+            "https://www.anthropic.com/research/building-effective-agents"
+          ]
         }
       ],
       "coverage": "Build from scratch before agent frameworks; product judgment material is included, not a separate prerequisite. Topic coverage: Agent loops: Hugging Face Agents Course, Agentic AI; workflows and state machines: Building effective agents, Introduction to LangGraph; planning and memory: Albada ch5–6; durable state: Introduction to LangGraph; verification: Albada ch9; tool registry: Albada ch4; SDKs and frameworks: Hugging Face Agents Course, LangGraph, Claude Agent SDK; sandboxing: Albada ch12; tracing and benchmarks: Albada ch9–10; failure recovery: E16; product judgment: Albada ch3, ch11, Agentic AI.",
@@ -4134,16 +4208,12 @@
       "before": "Complete Applied AI product engineering (E1), Statistics for evaluation (E12) and Modern transformer architectures (A6). Evaluation comes before retrieval, tools and agents because every later project needs an evaluation harness. Introductory RL in Andrew Ng and Prince supports conceptual reward hacking and alignment; full reinforcement learning is not a gate for application evaluation/security.",
       "resources": [
         {
-          "priority": "P2",
-          "text": "Required companion · OWASP Top 10 for LLM Applications [R181] — Threat modeling, mitigations and safe test methodology.",
-          "urls": [
-            "https://genai.owasp.org/llm-top-10/"
-          ]
-        },
-        {
           "priority": "P1",
-          "text": "Primary · Shreya Shankar & Hamel Husain — Evals for AI Engineers — Whole book.",
-          "urls": []
+          "text": "Primary · Shreya Shankar & Hamel Husain — Evals for AI Engineers — Whole book. [R310]",
+          "urls": [
+            "https://ai-evals.com/",
+            "https://www.oreilly.com/library/view/evals-for-ai/9798341660717/"
+          ]
         },
         {
           "priority": "P1",
@@ -4154,8 +4224,17 @@
         },
         {
           "priority": "P2",
-          "text": "Required companion · OWASP Top 10 for Agentic Applications 2026 — Agent-specific threats and mitigations.",
-          "urls": []
+          "text": "Required companion · OWASP Top 10 for LLM Applications [R181] — Threat modeling, mitigations and safe test methodology.",
+          "urls": [
+            "https://genai.owasp.org/llm-top-10/"
+          ]
+        },
+        {
+          "priority": "P2",
+          "text": "Required companion · OWASP Top 10 for Agentic Applications 2026 — Agent-specific threats and mitigations. [R311]",
+          "urls": [
+            "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/"
+          ]
         },
         {
           "priority": "P2",
@@ -4166,8 +4245,12 @@
         },
         {
           "priority": "P2",
-          "text": "Required companion · Hamel Husain & Shreya Shankar — free evals material; Anthropic — Demystifying evals for AI agents — Companion evaluation reading.",
-          "urls": []
+          "text": "Required companion · Hamel Husain & Shreya Shankar — free evals material; Anthropic — Demystifying evals for AI agents — Companion evaluation reading. [R312] [R313]",
+          "urls": [
+            "https://hamel.dev/blog/posts/evals-faq/",
+            "https://ai.hamel.dev/eval-course",
+            "https://www.anthropic.com/research/demystifying-evals-for-ai-agents"
+          ]
         },
         {
           "priority": "P2",
@@ -4178,8 +4261,10 @@
         },
         {
           "priority": "P2",
-          "text": "Required companion · Anthropic — Responsible Scaling Policy — Safety frameworks.",
-          "urls": []
+          "text": "Required companion · Anthropic — Responsible Scaling Policy — Safety frameworks. [R314]",
+          "urls": [
+            "https://www.anthropic.com/responsible-scaling-policy"
+          ]
         },
         {
           "priority": "P2",
@@ -4229,13 +4314,6 @@
       "before": "Complete E0 , E4 , A7 , S7 .",
       "resources": [
         {
-          "priority": "P2",
-          "text": "Required companion · OpenTelemetry — generative AI semantic conventions [R182] — Instrument using current generative AI conventions.",
-          "urls": [
-            "https://opentelemetry.io/docs/specs/semconv/gen-ai/"
-          ]
-        },
-        {
           "priority": "P1",
           "text": "Primary · Google — Site Reliability Engineering [R195] — Chapters on handling overload, addressing cascading failures and postmortems; also the reference for reliability and incident handling.",
           "urls": [
@@ -4247,6 +4325,14 @@
           "text": "Primary · Iusztin, Labonne & Vesa — LLM Engineer's Handbook [R264] — Whole book (end-to-end project).",
           "urls": [
             "https://github.com/PacktPublishing/LLM-Engineers-Handbook"
+          ]
+        },
+        {
+          "priority": "P2",
+          "text": "Required companion · OpenTelemetry — generative AI semantic conventions [R182] — Instrument using current generative AI conventions.",
+          "urls": [
+            "https://github.com/open-telemetry/semantic-conventions-genai",
+            "https://opentelemetry.io/docs/specs/semconv/gen-ai/"
           ]
         },
         {
@@ -4349,8 +4435,11 @@
       "resources": [
         {
           "priority": "P1",
-          "text": "Primary · Anthropic — Effective harnesses for long-running agents; Beyond permission prompts — Both posts.",
-          "urls": []
+          "text": "Primary · Anthropic — Effective harnesses for long-running agents; Beyond permission prompts — Both posts. [R315] [R316]",
+          "urls": [
+            "https://www.anthropic.com/research/effective-harnesses-for-long-running-agents",
+            "https://www.anthropic.com/research/claude-code-sandboxing"
+          ]
         },
         {
           "priority": "P1",
@@ -4361,8 +4450,12 @@
         },
         {
           "priority": "P1",
-          "text": "Primary · Claude Agent SDK documentation (permissions and hooks) and Claude Code documentation (checkpointing) — Permission gates and rollback.",
-          "urls": []
+          "text": "Primary · Claude Agent SDK documentation (permissions and hooks) and Claude Code documentation (checkpointing) — Permission gates and rollback. [R317] [R318]",
+          "urls": [
+            "https://code.claude.com/docs/en/agent-sdk/permissions",
+            "https://code.claude.com/docs/en/agent-sdk/hooks",
+            "https://code.claude.com/docs/en/checkpointing"
+          ]
         }
       ],
       "coverage": "Study autonomy research conceptually; no unbounded self-modification or real-world autonomous changes without approval. Topic coverage: Long-horizon evaluation: METR; durable jobs and coding case studies: Effective harnesses for long-running agents; permissions: Beyond permission prompts, Claude Agent SDK; checkpointing: Claude Code documentation; prompt injection: OWASP, Willison (review); safety governance: Hendrycks (review); action budgets, circuit breakers and kill switches: E16.",
@@ -4407,8 +4500,10 @@
         },
         {
           "priority": "P2",
-          "text": "Required companion · Anthropic — How we built our multi-agent research system — Supervisor-worker design and economics.",
-          "urls": []
+          "text": "Required companion · Anthropic — How we built our multi-agent research system — Supervisor-worker design and economics. [R319]",
+          "urls": [
+            "https://www.anthropic.com/research/multi-agent-research-system"
+          ]
         },
         {
           "priority": "P2",
@@ -4602,7 +4697,10 @@
         {
           "priority": "P2",
           "text": "Required practical work · Implement an RAII resource wrapper, move-only object, generic container/algorithm and a small threaded C++ program; use compiler warnings and AddressSanitizer. Compare explicit C allocation with C++ ownership and Java-style tracing garbage collection.",
-          "urls": []
+          "urls": [
+            "https://www.stroustrup.com/tour3.html",
+            "https://clang.llvm.org/docs/AddressSanitizer.html"
+          ]
         }
       ],
       "coverage": "Stroustrup gives a coherent modern C++ survey; Stanford CS106L supplies practical language exercises. Read and implement together. C++ resource lifetime is not tracing garbage collection; the allocator and garbage collection mechanisms are covered in Computer architecture and systems programming. No extra full C++ reference textbook required.",
@@ -4646,6 +4744,7 @@
           "priority": "P1",
           "text": "Primary · John L. Hennessy & David A. Patterson — Computer Architecture: A Quantitative Approach, 6th ed. [R203] — Read the complete sixth-edition main text in published order with representative quantitative exercises; use appendices for needed background.",
           "urls": [
+            "https://books.google.com/books/about/Computer_Architecture.html?id=MBQFuAEACAAJ",
             "https://shop.elsevier.com/books/computer-architecture/hennessy/978-0-12-811905-1"
           ]
         },
@@ -4659,7 +4758,9 @@
         {
           "priority": "P2",
           "text": "Required practical work · Compile simple C/C++ loops for x86-64 and AArch64 with compiler target flags; compare instructions, calling conventions and vectorization. Model pipeline hazards and cache effects; evaluate throughput, latency and branch behavior with controlled experiments.",
-          "urls": []
+          "urls": [
+            "https://ocw.mit.edu/courses/6-823-computer-system-architecture-fall-2005/"
+          ]
         }
       ],
       "coverage": "Build on CS:APP and introductory Patterson/Hennessy. Separate ISA guarantees from implementation details; the MIT archive is a problem-solving companion, not a matching textbook edition. Read architecture manuals when a platform-specific question arises.",
@@ -4712,7 +4813,9 @@
         {
           "priority": "P2",
           "text": "Required practical work · Draw coherence state transitions for shared locations; predict permitted outcomes of litmus tests before checking the model. Explain how barriers and atomic operations affect ordering; distinguish architectural guarantees from empirical observations.",
-          "urls": []
+          "urls": [
+            "https://github.com/herd/herdtools7"
+          ]
         }
       ],
       "coverage": "Study hardware-level guarantees before the C++ language-level memory model. Use modeled litmus tests rather than assuming that an outcome not observed in a benchmark is forbidden.",
@@ -4757,7 +4860,10 @@
         {
           "priority": "P2",
           "text": "Required practical work · Implement a mutex-based queue and SPSC lock-free ring buffer; test correctness under contention, justify acquire/release ordering and progress, compare against a more general queue, and examine ABA/reclamation where applicable. Use ThreadSanitizer where supported; test throughput and latency. A stress test alone is not a proof of correctness.",
-          "urls": []
+          "urls": [
+            "https://www.manning.com/books/c-plus-plus-concurrency-in-action-second-edition",
+            "https://clang.llvm.org/docs/ThreadSanitizer.html"
+          ]
         }
       ],
       "coverage": "Connect C++ abstract-machine guarantees to the hardware models studied earlier. Prioritize correctness and lifetime management before optimizing; use standard atomics rather than relying on x86-specific behavior.",
@@ -4796,6 +4902,7 @@
           "priority": "P1",
           "text": "Primary · Keith Cooper & Linda Torczon — Engineering a Compiler, 3rd ed. [R208] — Complete the entire third edition, in published order, with representative exercises on parsing, IR, runtime support, data flow, optimization and backend algorithms.",
           "urls": [
+            "https://books.google.com/books/about/Engineering_a_Compiler.html?id=xcJrEAAAQBAJ",
             "https://shop.elsevier.com/books/engineering-a-compiler/cooper/978-0-12-815412-0"
           ]
         },
@@ -4811,6 +4918,7 @@
           "priority": "P3",
           "text": "Alternative · Nora Sandler — Writing a C Compiler [R209] — Alternative native-code implementation project: complete the full book and associated test suite instead of the COOL project. Keep the theoretical reading and lecture material.",
           "urls": [
+            "https://norasandler.com/book/",
             "https://nostarch.com/writing-c-compiler",
             "https://github.com/nlsandler/writing-a-c-compiler-tests"
           ]
@@ -4827,7 +4935,7 @@
           "priority": "P4",
           "text": "Supplemental · Alfred Aho, Monica Lam, Ravi Sethi & Jeffrey Ullman — Compilers: Principles, Techniques, and Tools, 2nd ed. [R086] — Formal reference for grammars, parsing, optimization and runtime systems; not a required cover-to-cover second book.",
           "urls": [
-            "https://books.google.com/books?q=Alfred+Aho%2C+Monica+Lam%2C+Ravi+Sethi+%26+Jeffrey+Ullman+%E2%80%94+Compilers%3A+Principles%2C+Techniques%2C+and+Tools%2C+2nd+ed."
+            "https://www.pearson.com/en-us/subject-catalog/p/compilers-principles-techniques-and-tools/P200000003472/9780321486813"
           ]
         },
         {
@@ -4888,7 +4996,9 @@
         {
           "priority": "P2",
           "text": "Required practical work · Implement and test an LLVM optimization pass; verify behavior on representative and adversarial inputs, inspect generated assembly and measure impact using reproducible benchmarks.",
-          "urls": []
+          "urls": [
+            "https://llvm.org/docs/WritingAnLLVMNewPMPass.html"
+          ]
         },
         {
           "priority": "P4",
@@ -4959,16 +5069,18 @@
           ]
         },
         {
+          "priority": "P2",
+          "text": "Required practical work · Build a low-latency event-processing engine (e.g., market-data replay, inference scheduler or stream processor). Compare queue designs, alignment and cache behavior; benchmark scalar/auto-vectorized/intrinsic implementations, measure p50/p95/p99 latency and throughput, and report reproducible experiments. If only one ISA is available, cross-compile and inspect the other; do not claim unmeasured hardware performance.",
+          "urls": [
+            "https://ocw.mit.edu/courses/6-172-performance-engineering-of-software-systems-fall-2018/"
+          ]
+        },
+        {
           "priority": "P4",
           "text": "Supplemental · Intel — Intrinsics Guide [R219] — Consult x86 SIMD intrinsics to contrast available operations and compile target-specific variants.",
           "urls": [
             "https://www.intel.com/content/www/us/en/docs/intrinsics-guide/index.html"
           ]
-        },
-        {
-          "priority": "P2",
-          "text": "Required practical work · Build a low-latency event-processing engine (e.g., market-data replay, inference scheduler or stream processor). Compare queue designs, alignment and cache behavior; benchmark scalar/auto-vectorized/intrinsic implementations, measure p50/p95/p99 latency and throughput, and report reproducible experiments. If only one ISA is available, cross-compile and inspect the other; do not claim unmeasured hardware performance.",
-          "urls": []
         }
       ],
       "coverage": "Gregg provides systems-wide diagnostic methodology; MIT 6.172 supplies code-level optimization and projects. Apply architecture, concurrency and parallel computing foundations. Advanced Compilers and Optimization is valuable complementary study but not a mandatory gate for this subject; compiler specialization is a separate branch. No finance-specific mechanics assumed.",
@@ -5049,7 +5161,9 @@
         {
           "priority": "P2",
           "text": "Required companion · Course programming assignments — Complete every programming assignment in the five courses.",
-          "urls": []
+          "urls": [
+            "https://www.deeplearning.ai/courses/deep-learning-specialization/"
+          ]
         }
       ],
       "coverage": "The intuition-first pass in Andrew Ng's style before the rigorous Prince textbook (A3). Its later assignments use TensorFlow; the concepts transfer to PyTorch.",
@@ -5211,8 +5325,11 @@
       "resources": [
         {
           "priority": "P1",
-          "text": "Primary · Sebastian Raschka — Build a Reasoning Model (From Scratch) — Whole book, with its companion code.",
-          "urls": []
+          "text": "Primary · Sebastian Raschka — Build a Reasoning Model (From Scratch) — Whole book, with its companion code. [R299]",
+          "urls": [
+            "https://www.manning.com/books/build-a-reasoning-model-from-scratch",
+            "https://github.com/rasbt/reasoning-from-scratch"
+          ]
         }
       ],
       "coverage": "Builds on Raschka's LLM book; introduces reasoning and RL-based post-training conceptually before model development.",
@@ -5301,8 +5418,10 @@
         },
         {
           "priority": "P2",
-          "text": "Required companion · Omar Khattab — Engineering AI Systems that Endure the Bitter Lesson (talk) — DSPy background before the optimization lecture.",
-          "urls": []
+          "text": "Required companion · Omar Khattab — Engineering AI Systems that Endure the Bitter Lesson (talk) — DSPy background before the optimization lecture. [R320]",
+          "urls": [
+            "https://www.youtube.com/watch?v=qdmxApz3EJI"
+          ]
         }
       ],
       "coverage": "Overview of the AI production engineering track. Public access to every lecture video is unconfirmed; readings, slides and assignments are public.",
@@ -5427,8 +5546,10 @@
       "resources": [
         {
           "priority": "P1",
-          "text": "Primary · Hamel Husain — A Field Guide to Rapidly Improving AI Products — Whole guide.",
-          "urls": []
+          "text": "Primary · Hamel Husain — A Field Guide to Rapidly Improving AI Products — Whole guide. [R321]",
+          "urls": [
+            "https://hamel.dev/blog/posts/field-guide/index.html"
+          ]
         },
         {
           "priority": "P1",
@@ -5443,13 +5564,6 @@
           "urls": [
             "https://anthropic-partners.skilljar.com/path/claude-developer/ai-fluency-for-builders",
             "https://anthropic.skilljar.com/"
-          ]
-        },
-        {
-          "priority": "P4",
-          "text": "Supplemental · Full Stack Deep Learning — UX for Language User Interfaces [R178] — Optional lecture.",
-          "urls": [
-            "https://fullstackdeeplearning.com/llm-bootcamp/"
           ]
         },
         {
@@ -5471,6 +5585,13 @@
           "text": "Required companion · Anthropic Partner Academy — Driving Enterprise Adoption of Claude [R296] — Whole course. Define a pilot, assign support ownership and choose a measure of sustained use.",
           "urls": [
             "https://anthropic-partners.skilljar.com/path/claude-fde/driving-enterprise-adoption-of-claude"
+          ]
+        },
+        {
+          "priority": "P4",
+          "text": "Supplemental · Full Stack Deep Learning — UX for Language User Interfaces [R178] — Optional lecture.",
+          "urls": [
+            "https://fullstackdeeplearning.com/llm-bootcamp/"
           ]
         },
         {
@@ -5735,8 +5856,10 @@
         },
         {
           "priority": "P1",
-          "text": "Primary · Educative — Grokking the Generative AI System Design Interview — Whole course.",
-          "urls": []
+          "text": "Primary · Educative — Grokking the Generative AI System Design Interview — Whole course. [R322]",
+          "urls": [
+            "https://www.educative.io/courses/generative-ai-system-design"
+          ]
         },
         {
           "priority": "P1",
@@ -5754,8 +5877,10 @@
         },
         {
           "priority": "P4",
-          "text": "Supplemental · ByteByteGo — Generative AI System Design Interview — Optional; only its ChatGPT and RAG chapters are application-level.",
-          "urls": []
+          "text": "Supplemental · ByteByteGo — Generative AI System Design Interview — Optional; only its ChatGPT and RAG chapters are application-level. [R323]",
+          "urls": [
+            "https://bytebytego.com/courses/genai-system-design-interview/introduction-and-overview"
+          ]
         }
       ],
       "coverage": "Prepares for AI engineer interview loops.",
@@ -5782,15 +5907,16 @@
       "id": "R001",
       "label": "Dennis G. Zill & Jacqueline M. Dewar — Precalculus with Calculus Previews, 6th ed. (Textbook)",
       "urls": [
+        "https://books.google.com/books/about/Precalculus_with_Calculus_Previews.html?id=Ue8BCwAAQBAJ",
         "https://www.oreilly.com/library/view/precalculus-with-calculus/9781284077261/"
       ],
       "anchor": "res_zill"
     },
     {
       "id": "R002",
-      "label": "Sheldon Axler — Precalculus: A Prelude to Calculus (Textbook • book lookup)",
+      "label": "Sheldon Axler — Precalculus: A Prelude to Calculus (Textbook)",
       "urls": [
-        "https://books.google.com/books?q=Sheldon+Axler+%E2%80%94+Precalculus%3A+A+Prelude+to+Calculus"
+        "https://precalculus.axler.net/"
       ],
       "anchor": "res_axpre"
     },
@@ -5836,9 +5962,9 @@
     },
     {
       "id": "R008",
-      "label": "Thomas’ Calculus (Textbook • book lookup)",
+      "label": "Thomas’ Calculus (Textbook)",
       "urls": [
-        "https://books.google.com/books?q=Thomas%E2%80%99+Calculus"
+        "https://www.pearson.com/en-us/subject-catalog/p/thomas-calculus/P200000007103"
       ],
       "anchor": "res_thomas"
     },
@@ -5860,9 +5986,9 @@
     },
     {
       "id": "R011",
-      "label": "Daniel J. Velleman — How to Prove It: A Structured Approach, 3rd ed. (Textbook • book lookup)",
+      "label": "Daniel J. Velleman — How to Prove It: A Structured Approach, 3rd ed. (Textbook)",
       "urls": [
-        "https://books.google.com/books?q=Daniel+J.+Velleman+%E2%80%94+How+to+Prove+It%3A+A+Structured+Approach%2C+3rd+ed."
+        "https://www.cambridge.org/highereducation/books/how-to-prove-it/6D2965D625C6836CD4A785A2C843B3DA"
       ],
       "anchor": "res_vell"
     },
@@ -5916,9 +6042,9 @@
     },
     {
       "id": "R018",
-      "label": "Susan Jane Colley — Vector Calculus (Textbook • book lookup)",
+      "label": "Susan Jane Colley — Vector Calculus (Textbook)",
       "urls": [
-        "https://books.google.com/books?q=Susan+Jane+Colley+%E2%80%94+Vector+Calculus"
+        "https://www.pearson.com/en-us/subject-catalog/p/vector-calculus/P200000007574/9780136799986"
       ],
       "anchor": "res_colley"
     },
@@ -5934,15 +6060,16 @@
       "id": "R020",
       "label": "Joseph K. Blitzstein & Jessica Hwang — Introduction to Probability, 2nd ed. (Textbook)",
       "urls": [
+        "https://www.routledge.com/Introduction-to-Probability/Blitzstein-Hwang/p/book/9781138369917",
         "https://stat110.hsites.harvard.edu/"
       ],
       "anchor": "res_blitz"
     },
     {
       "id": "R021",
-      "label": "Sheldon Ross — A First Course in Probability (Textbook • book lookup)",
+      "label": "Sheldon Ross — A First Course in Probability (Textbook)",
       "urls": [
-        "https://books.google.com/books?q=Sheldon+Ross+%E2%80%94+A+First+Course+in+Probability"
+        "https://www.pearson.com/en-us/subject-catalog/p/first-course-in-probability-a/P200000006334/9780138027889"
       ],
       "anchor": "res_ross"
     },
@@ -5950,23 +6077,25 @@
       "id": "R022",
       "label": "Harvard Stat 110 — Probability (Course)",
       "urls": [
+        "https://stat110.hsites.harvard.edu/strategic-practice-problems",
+        "https://www.youtube.com/playlist?list=PL2SOU6wwxB0uwwH80KTQ6ht66KWxbzTIo",
         "https://stat110.hsites.harvard.edu/"
       ],
       "anchor": "res_stat110"
     },
     {
       "id": "R023",
-      "label": "Larry Wasserman — All of Statistics: A Concise Course in Statistical Inference (Textbook • book lookup)",
+      "label": "Larry Wasserman — All of Statistics: A Concise Course in Statistical Inference (Textbook)",
       "urls": [
-        "https://books.google.com/books?q=Larry+Wasserman+%E2%80%94+All+of+Statistics%3A+A+Concise+Course+in+Statistical+Inference"
+        "https://link.springer.com/book/10.1007/978-0-387-21736-9"
       ],
       "anchor": "res_wass"
     },
     {
       "id": "R024",
-      "label": "Robert Hogg, Joseph McKean & Allen Craig — Introduction to Mathematical Statistics (Textbook • book lookup)",
+      "label": "Robert Hogg, Joseph McKean & Allen Craig — Introduction to Mathematical Statistics (Textbook)",
       "urls": [
-        "https://books.google.com/books?q=Robert+Hogg%2C+Joseph+McKean+%26+Allen+Craig+%E2%80%94+Introduction+to+Mathematical+Statistics"
+        "https://www.pearson.com/en-us/subject-catalog/p/introduction-to-mathematical-statistics/P200000006211"
       ],
       "anchor": "res_hogg"
     },
@@ -5990,6 +6119,7 @@
       "id": "R027",
       "label": "Eric Lehman, F. Thomson Leighton & Albert R. Meyer — Mathematics for Computer Science (Textbook)",
       "urls": [
+        "https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-spring-2015/resources/mit6_042js15_textbook_pdf/",
         "https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-spring-2015/"
       ],
       "anchor": "res_mcs"
@@ -6014,15 +6144,17 @@
       "id": "R030",
       "label": "Stanford EE364A — Convex Optimization (Course)",
       "urls": [
+        "https://web.stanford.edu/class/ee364a/",
         "https://web.stanford.edu/~boyd/cvxbook/"
       ],
       "anchor": "res_ee364"
     },
     {
       "id": "R031",
-      "label": "Lloyd N. Trefethen & David Bau III — Numerical Linear Algebra (Textbook • book lookup)",
+      "label": "Lloyd N. Trefethen & David Bau III — Numerical Linear Algebra (Textbook)",
       "urls": [
-        "https://books.google.com/books?q=Lloyd+N.+Trefethen+%26+David+Bau+III+%E2%80%94+Numerical+Linear+Algebra"
+        "https://people.maths.ox.ac.uk/trefethen/text.html",
+        "https://epubs.siam.org/doi/10.1137/1.9780898719574"
       ],
       "anchor": "res_tref"
     },
@@ -6044,57 +6176,58 @@
     },
     {
       "id": "R034",
-      "label": "Charles C. Pinter — A Book of Abstract Algebra (Textbook • book lookup)",
+      "label": "Charles C. Pinter — A Book of Abstract Algebra (Textbook)",
       "urls": [
-        "https://books.google.com/books?q=Charles+C.+Pinter+%E2%80%94+A+Book+of+Abstract+Algebra"
+        "https://store.doverpublications.com/products/9780486474175"
       ],
       "anchor": "res_pinter"
     },
     {
       "id": "R035",
-      "label": "David Dummit & Richard Foote — Abstract Algebra (Textbook • book lookup)",
+      "label": "David Dummit & Richard Foote — Abstract Algebra (Textbook)",
       "urls": [
-        "https://books.google.com/books?q=David+Dummit+%26+Richard+Foote+%E2%80%94+Abstract+Algebra"
+        "https://books.google.com/books/about/Abstract_Algebra.html?id=znzJygAACAAJ",
+        "https://www.wiley.com/en-us/Abstract%20Algebra%2C%203rd%20Edition-p-9780471433347"
       ],
       "anchor": "res_dummit"
     },
     {
       "id": "R036",
-      "label": "Stephen Abbott — Understanding Analysis (Textbook • book lookup)",
+      "label": "Stephen Abbott — Understanding Analysis (Textbook)",
       "urls": [
-        "https://books.google.com/books?q=Stephen+Abbott+%E2%80%94+Understanding+Analysis"
+        "https://link.springer.com/book/10.1007/978-1-4939-2712-8"
       ],
       "anchor": "res_abbott"
     },
     {
       "id": "R037",
-      "label": "Walter Rudin — Principles of Mathematical Analysis (Textbook • book lookup)",
+      "label": "Walter Rudin — Principles of Mathematical Analysis (Textbook)",
       "urls": [
-        "https://books.google.com/books?q=Walter+Rudin+%E2%80%94+Principles+of+Mathematical+Analysis"
+        "https://books.google.com/books/about/Principles_of_Mathematical_Analysis.html?id=1Z_TngEACAAJ"
       ],
       "anchor": "res_rudin"
     },
     {
       "id": "R038",
-      "label": "Dennis Zill & Patrick Shanahan — Complex Analysis: A First Course with Applications (Textbook • book lookup)",
+      "label": "Dennis Zill & Patrick Shanahan — Complex Analysis: A First Course with Applications (Textbook)",
       "urls": [
-        "https://books.google.com/books?q=Dennis+Zill+%26+Patrick+Shanahan+%E2%80%94+Complex+Analysis%3A+A+First+Course+with+Applications"
+        "https://www.jblearning.com/catalog/productdetails/9781449694616"
       ],
       "anchor": "res_zillcomplex"
     },
     {
       "id": "R039",
-      "label": "Joseph Bak & Donald Newman — Complex Analysis (Textbook • book lookup)",
+      "label": "Joseph Bak & Donald Newman — Complex Analysis (Textbook)",
       "urls": [
-        "https://books.google.com/books?q=Joseph+Bak+%26+Donald+Newman+%E2%80%94+Complex+Analysis"
+        "https://link.springer.com/book/10.1007/978-1-4419-7288-0"
       ],
       "anchor": "res_bak"
     },
     {
       "id": "R040",
-      "label": "Morris Tenenbaum & Harry Pollard — Ordinary Differential Equations (Textbook • book lookup)",
+      "label": "Morris Tenenbaum & Harry Pollard — Ordinary Differential Equations (Textbook)",
       "urls": [
-        "https://books.google.com/books?q=Morris+Tenenbaum+%26+Harry+Pollard+%E2%80%94+Ordinary+Differential+Equations"
+        "https://store.doverpublications.com/products/9780486649405"
       ],
       "anchor": "res_tenen"
     },
@@ -6108,17 +6241,18 @@
     },
     {
       "id": "R042",
-      "label": "Walter A. Strauss — Partial Differential Equations: An Introduction (Textbook • book lookup)",
+      "label": "Walter A. Strauss — Partial Differential Equations: An Introduction (Textbook)",
       "urls": [
-        "https://books.google.com/books?q=Walter+A.+Strauss+%E2%80%94+Partial+Differential+Equations%3A+An+Introduction"
+        "https://books.google.com/books/about/Partial_Differential_Equations.html?id=m2hvDwAAQBAJ",
+        "https://www.wiley.com/en-us/shop/general-introductory-mathematics/partial-differential-equations-an-introduction-2nd-edition-p-9781119496694"
       ],
       "anchor": "res_strauss"
     },
     {
       "id": "R043",
-      "label": "Georgi P. Tolstov — Fourier Series (Textbook • book lookup)",
+      "label": "Georgi P. Tolstov — Fourier Series (Textbook)",
       "urls": [
-        "https://books.google.com/books?q=Georgi+P.+Tolstov+%E2%80%94+Fourier+Series"
+        "https://store.doverpublications.com/products/9780486633176"
       ],
       "anchor": "res_tolstov"
     },
@@ -6174,6 +6308,7 @@
       "id": "R050",
       "label": "Noam Nisan & Shimon Schocken — The Elements of Computing Systems, 2nd ed. (Textbook) — Official Nand2Tetris textbook; chapters 1–12 match projects 1–12.",
       "urls": [
+        "https://www.penguinrandomhouse.com/books/653507/the-elements-of-computing-systems-second-edition-by-noam-nisan-and-shimon-schocken/9780262361002/",
         "https://mitpress.mit.edu/9780262361002/the-elements-of-computing-systems/"
       ],
       "anchor": "res_nandbook"
@@ -6186,17 +6321,15 @@
         "https://www.coursera.org/learn/build-a-computer",
         "https://www.coursera.org/learn/nand2tetris2",
         "https://www.nand2tetris.org/software",
-        "https://www.coursera.org/learn/build-a-computer",
-        "https://www.coursera.org/learn/nand2tetris2",
         "https://www.nand2tetris.org/"
       ],
       "anchor": "res_nand"
     },
     {
       "id": "R052",
-      "label": "Charles Petzold — Code: The Hidden Language of Computer Hardware and Software, 2nd ed. (Textbook • book lookup)",
+      "label": "Charles Petzold — Code: The Hidden Language of Computer Hardware and Software, 2nd ed. (Textbook)",
       "urls": [
-        "https://books.google.com/books?q=Charles+Petzold+%E2%80%94+Code%3A+The+Hidden+Language+of+Computer+Hardware+and+Software%2C+2nd+ed."
+        "https://www.informit.com/store/code-the-hidden-language-of-computer-hardware-and-software-9780137909339"
       ],
       "anchor": "res_code"
     },
@@ -6226,9 +6359,10 @@
     },
     {
       "id": "R056",
-      "label": "David Patterson & John Hennessy — Computer Organization and Design: RISC-V Edition, 2nd ed. (Textbook • book lookup)",
+      "label": "David Patterson & John Hennessy — Computer Organization and Design: RISC-V Edition, 2nd ed. (Textbook)",
       "urls": [
-        "https://books.google.com/books?q=David+Patterson+%26+John+Hennessy+%E2%80%94+Computer+Organization+and+Design%3A+RISC-V+Edition%2C+2nd+ed."
+        "https://books.google.com/books?id=tTiVzQEACAAJ",
+        "https://shop.elsevier.com/books/computer-organization-and-design-risc-v-edition/patterson/978-0-12-820331-6"
       ],
       "anchor": "res_patt"
     },
@@ -6292,15 +6426,17 @@
       "id": "R064",
       "label": "Tim Roughgarden — Algorithms Illuminated (Parts 1–4) (Textbook)",
       "urls": [
+        "https://www.cambridge.org/highereducation/books/algorithms-illuminated/3985B4112D84FF51DBE6E072463C1350",
         "https://www.algorithmsilluminated.org/"
       ],
       "anchor": "res_rough"
     },
     {
       "id": "R065",
-      "label": "Thomas Cormen, Charles Leiserson, Ronald Rivest & Clifford Stein — Introduction to Algorithms, 4th ed. (Textbook • book lookup)",
+      "label": "Thomas Cormen, Charles Leiserson, Ronald Rivest & Clifford Stein — Introduction to Algorithms, 4th ed. (Textbook)",
       "urls": [
-        "https://books.google.com/books?q=Thomas+Cormen%2C+Charles+Leiserson%2C+Ronald+Rivest+%26+Clifford+Stein+%E2%80%94+Introduction+to+Algorithms%2C+4th+ed."
+        "https://www.penguinrandomhouse.com/books/704214/introduction-to-algorithms-fourth-edition-by-thomas-h-cormen-charles-e-leiserson-ronald-l-rivest-and-clifford-stein/",
+        "https://mitpress.mit.edu/9780262046305/introduction-to-algorithms/"
       ],
       "anchor": "res_clrs"
     },
@@ -6356,6 +6492,8 @@
       "id": "R072",
       "label": "Carnegie Mellon 15-445/645 — Database Systems (Course)",
       "urls": [
+        "https://www.youtube.com/playlist?list=PLSE8ODhjZXjYMAgsGH-GtY5rJYZ6zjsd5",
+        "https://github.com/cmu-db/bustub",
         "https://15445.courses.cs.cmu.edu/"
       ],
       "anchor": "res_cmudb"
@@ -6412,6 +6550,7 @@
       "id": "R079",
       "label": "Wen-mei Hwu, David Kirk & Izzat El Hajj — Programming Massively Parallel Processors: A Hands-On Approach, 4th ed. (Textbook)",
       "urls": [
+        "https://books.google.com/books/about/Programming_Massively_Parallel_Processor.html?id=7H9dEAAAQBAJ",
         "https://shop.elsevier.com/books/programming-massively-parallel-processors/hwu/978-0-323-91231-0"
       ],
       "anchor": "res_pmpp"
@@ -6467,9 +6606,9 @@
     },
     {
       "id": "R086",
-      "label": "Alfred Aho, Monica Lam, Ravi Sethi & Jeffrey Ullman — Compilers: Principles, Techniques, and Tools, 2nd ed. (Textbook • book lookup)",
+      "label": "Alfred Aho, Monica Lam, Ravi Sethi & Jeffrey Ullman — Compilers: Principles, Techniques, and Tools, 2nd ed. (Textbook)",
       "urls": [
-        "https://books.google.com/books?q=Alfred+Aho%2C+Monica+Lam%2C+Ravi+Sethi+%26+Jeffrey+Ullman+%E2%80%94+Compilers%3A+Principles%2C+Techniques%2C+and+Tools%2C+2nd+ed."
+        "https://www.pearson.com/en-us/subject-catalog/p/compilers-principles-techniques-and-tools/P200000003472/9780321486813"
       ],
       "anchor": "res_dragon"
     },
@@ -6477,6 +6616,7 @@
       "id": "R087",
       "label": "Michael Sipser — Introduction to the Theory of Computation, 3rd ed. (Textbook)",
       "urls": [
+        "https://www.cengage.com/c/introduction-to-the-theory-of-computation-3e-sipser/9781133187790",
         "https://ocw.mit.edu/courses/18-404j-theory-of-computation-fall-2020/pages/readings/"
       ],
       "anchor": "res_sipser"
@@ -7145,7 +7285,7 @@
       "id": "R170",
       "label": "J. R. Norris — Markov Chains (Textbook (publisher catalog))",
       "urls": [
-        "https://www.cambridge.org/core/books/markov-chains/"
+        "https://www.cambridge.org/core/books/markov-chains/A3F966B10633A32C8F06F37158031739"
       ],
       "anchor": "res_norris"
     },
@@ -7153,6 +7293,7 @@
       "id": "R171",
       "label": "Nicholas J. Higham — Accuracy and Stability of Numerical Algorithms, 2nd ed. (Textbook)",
       "urls": [
+        "https://nhigham.com/accuracy-and-stability-of-numerical-algorithms/",
         "https://doi.org/10.1137/1.9780898718027"
       ],
       "anchor": "res_higham"
@@ -7241,6 +7382,7 @@
       "id": "R182",
       "label": "OpenTelemetry — generative AI semantic conventions (Specification)",
       "urls": [
+        "https://github.com/open-telemetry/semantic-conventions-genai",
         "https://opentelemetry.io/docs/specs/semconv/gen-ai/"
       ],
       "anchor": "res_otel"
@@ -7416,6 +7558,7 @@
       "label": "John L. Hennessy & David A. Patterson — Computer Architecture: A Quantitative Approach, 6th ed. (Textbook)",
       "anchor": "res_quantarch",
       "urls": [
+        "https://books.google.com/books/about/Computer_Architecture.html?id=MBQFuAEACAAJ",
         "https://shop.elsevier.com/books/computer-architecture/hennessy/978-0-12-811905-1"
       ]
     },
@@ -7456,6 +7599,7 @@
       "label": "Keith Cooper & Linda Torczon — Engineering a Compiler, 3rd ed. (Textbook)",
       "anchor": "res_engcompiler",
       "urls": [
+        "https://books.google.com/books/about/Engineering_a_Compiler.html?id=xcJrEAAAQBAJ",
         "https://shop.elsevier.com/books/engineering-a-compiler/cooper/978-0-12-815412-0"
       ]
     },
@@ -7464,6 +7608,7 @@
       "label": "Nora Sandler — Writing a C Compiler (Textbook and tests)",
       "anchor": "res_writeccompiler",
       "urls": [
+        "https://norasandler.com/book/",
         "https://nostarch.com/writing-c-compiler",
         "https://github.com/nlsandler/writing-a-c-compiler-tests"
       ]
@@ -7835,7 +7980,8 @@
       "id": "R255",
       "label": "Manning, Raghavan & Schütze — Introduction to Information Retrieval (Textbook, free online)",
       "urls": [
-        "https://nlp.stanford.edu/IR-book/"
+        "https://nlp.stanford.edu/IR-book/",
+        "https://www.cambridge.org/highereducation/books/introduction-to-information-retrieval/669D108D20F556C5C30957D63B5AB65C"
       ],
       "anchor": "res_iir"
     },
@@ -8043,6 +8189,7 @@
       "id": "R281",
       "label": "Dennis Andriesse — Practical Binary Analysis (Textbook)",
       "urls": [
+        "https://www.penguinrandomhouse.com/books/576877/practical-binary-analysis-by-dennis-andriesse/",
         "https://nostarch.com/binaryanalysis"
       ],
       "anchor": "res_practical_binary"
@@ -8182,6 +8329,212 @@
         "https://anthropic-partners.skilljar.com/path/claude-fde/delivery-methodology"
       ],
       "anchor": "res_delivery_methodology"
+    },
+    {
+      "id": "R299",
+      "label": "Sebastian Raschka — Build a Reasoning Model (From Scratch)",
+      "urls": [
+        "https://www.manning.com/books/build-a-reasoning-model-from-scratch",
+        "https://github.com/rasbt/reasoning-from-scratch"
+      ],
+      "anchor": "res_ras_r299"
+    },
+    {
+      "id": "R300",
+      "label": "John Berryman & Albert Ziegler — Prompt Engineering for LLMs",
+      "urls": [
+        "https://books.google.com/books/about/Prompt_Engineering_for_LLMs.html?id=9kQvEQAAQBAJ",
+        "https://www.oreilly.com/library/view/prompt-engineering-for/9781098156145/"
+      ],
+      "anchor": "res_berr_r300"
+    },
+    {
+      "id": "R301",
+      "label": "Jason Liu — Systematically Improving RAG Applications",
+      "urls": [
+        "https://maven.com/applied-llms/rag-playbook"
+      ],
+      "anchor": "res_liu_r301"
+    },
+    {
+      "id": "R302",
+      "label": "Model Context Protocol — MCP Registry documentation",
+      "urls": [
+        "https://modelcontextprotocol.io/registry/about"
+      ],
+      "anchor": "res_reg_r302"
+    },
+    {
+      "id": "R303",
+      "label": "Anthropic — Writing effective tools for AI agents",
+      "urls": [
+        "https://www.anthropic.com/research/writing-tools-for-agents"
+      ],
+      "anchor": "res_tool_r303"
+    },
+    {
+      "id": "R304",
+      "label": "DeepLearning.AI — MCP: Build Rich-Context AI Apps with Anthropic",
+      "urls": [
+        "https://www.deeplearning.ai/courses/mcp-build-rich-context-ai-apps-with-anthropic"
+      ],
+      "anchor": "res_dl_r304"
+    },
+    {
+      "id": "R305",
+      "label": "Andrew Ng — Agentic AI",
+      "urls": [
+        "https://www.deeplearning.ai/courses/agentic-ai/"
+      ],
+      "anchor": "res_ng_r305"
+    },
+    {
+      "id": "R306",
+      "label": "Michael Albada — Building Applications with AI Agents",
+      "urls": [
+        "https://www.oreilly.com/library/view/building-applications-with/9781098176495/",
+        "https://github.com/michaelalbada/BuildingApplicationsWithAIAgents"
+      ],
+      "anchor": "res_alb_r306"
+    },
+    {
+      "id": "R307",
+      "label": "LangChain Academy — Introduction to LangGraph",
+      "urls": [
+        "https://academy.langchain.com/courses/intro-to-langgraph"
+      ],
+      "anchor": "res_lang_r307"
+    },
+    {
+      "id": "R308",
+      "label": "Anthropic — Effective context engineering for AI agents",
+      "urls": [
+        "https://www.anthropic.com/research/effective-context-engineering-for-ai-agents"
+      ],
+      "anchor": "res_context_r308"
+    },
+    {
+      "id": "R309",
+      "label": "Anthropic — Building agents with the Claude Agent SDK",
+      "urls": [
+        "https://www.anthropic.com/engineering/building-agents-with-the-claude-agent-sdk"
+      ],
+      "anchor": "res_agent_r309"
+    },
+    {
+      "id": "R310",
+      "label": "Shreya Shankar & Hamel Husain — Evals for AI Engineers",
+      "urls": [
+        "https://ai-evals.com/",
+        "https://www.oreilly.com/library/view/evals-for-ai/9798341660717/"
+      ],
+      "anchor": "res_eee_r310"
+    },
+    {
+      "id": "R311",
+      "label": "OWASP — Top 10 for Agentic Applications 2026",
+      "urls": [
+        "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/"
+      ],
+      "anchor": "res_ow_r311"
+    },
+    {
+      "id": "R312",
+      "label": "Hamel Husain & Shreya Shankar — Free AI evaluation resources",
+      "urls": [
+        "https://hamel.dev/blog/posts/evals-faq/",
+        "https://ai.hamel.dev/eval-course"
+      ],
+      "anchor": "res_fr_r312"
+    },
+    {
+      "id": "R313",
+      "label": "Anthropic — Demystifying evals for AI agents",
+      "urls": [
+        "https://www.anthropic.com/research/demystifying-evals-for-ai-agents"
+      ],
+      "anchor": "res_eval_r313"
+    },
+    {
+      "id": "R314",
+      "label": "Anthropic — Responsible Scaling Policy",
+      "urls": [
+        "https://www.anthropic.com/responsible-scaling-policy"
+      ],
+      "anchor": "res_rsp_r314"
+    },
+    {
+      "id": "R315",
+      "label": "Anthropic — Effective harnesses for long-running agents",
+      "urls": [
+        "https://www.anthropic.com/research/effective-harnesses-for-long-running-agents"
+      ],
+      "anchor": "res_harn_r315"
+    },
+    {
+      "id": "R316",
+      "label": "Anthropic — Beyond permission prompts (Claude Code sandboxing)",
+      "urls": [
+        "https://www.anthropic.com/research/claude-code-sandboxing"
+      ],
+      "anchor": "res_beyond_r316"
+    },
+    {
+      "id": "R317",
+      "label": "Anthropic — Claude Agent SDK permissions and hooks",
+      "urls": [
+        "https://code.claude.com/docs/en/agent-sdk/permissions",
+        "https://code.claude.com/docs/en/agent-sdk/hooks"
+      ],
+      "anchor": "res_per_r317"
+    },
+    {
+      "id": "R318",
+      "label": "Anthropic — Claude Code checkpointing",
+      "urls": [
+        "https://code.claude.com/docs/en/checkpointing"
+      ],
+      "anchor": "res_checkpoint_r318"
+    },
+    {
+      "id": "R319",
+      "label": "Anthropic — How we built our multi-agent research system",
+      "urls": [
+        "https://www.anthropic.com/research/multi-agent-research-system"
+      ],
+      "anchor": "res_multi_r319"
+    },
+    {
+      "id": "R320",
+      "label": "Omar Khattab — On Engineering AI Systems that Endure the Bitter Lesson",
+      "urls": [
+        "https://www.youtube.com/watch?v=qdmxApz3EJI"
+      ],
+      "anchor": "res_omar_r320"
+    },
+    {
+      "id": "R321",
+      "label": "Hamel Husain — A Field Guide to Rapidly Improving AI Products",
+      "urls": [
+        "https://hamel.dev/blog/posts/field-guide/index.html"
+      ],
+      "anchor": "res_guide_r321"
+    },
+    {
+      "id": "R322",
+      "label": "Educative — Grokking the Generative AI System Design Interview",
+      "urls": [
+        "https://www.educative.io/courses/generative-ai-system-design"
+      ],
+      "anchor": "res_edu_r322"
+    },
+    {
+      "id": "R323",
+      "label": "ByteByteGo — Generative AI System Design Interview",
+      "urls": [
+        "https://bytebytego.com/courses/genai-system-design-interview/introduction-and-overview"
+      ],
+      "anchor": "res_byte_r323"
     }
   ],
   "mapping": "<section class=\"major\" id=\"repo-coverage\"><div class=\"eyebrow\">SOURCE GUIDE</div><h2>AI Engineering from Scratch — Lesson Mapping &amp; Books</h2><p><strong>What this guide is:</strong> a lookup table connecting the original repository’s 20 phases to our assigned subjects. The six volumes are alternative formats of the same lessons, not six extra mandatory books. Follow our schedule and subject syllabi rather than studying the source phases in numerical order.</p><p><strong>V13:</strong> The lessons assigned below to subjects E0–E8 are now studied in one standalone subject, <a href=\"#sub_E16\">AI Engineering from Scratch repository</a>, in the repository's own phase order. Rows for all other subjects are unchanged.</p><p>Use the upstream repository, not the older fork. All twenty phases are represented. Number ranges refer to the upstream lesson IDs; the living project adds lessons over time. Unlisted or newly added lessons belong to the subject whose scope matches them, after its prerequisites. Electives and optional project variants are marked; coverage is not a claim that each lesson was independently audited. Complete each subject as a block; repeated concepts reinforce earlier learning.</p><p><a href=\"#res_aiefs\">Upstream curriculum</a> · <a href=\"#res_aiefsmap\">Roadmap / full lesson inventory</a> · <a href=\"#res_aiefsprereq\">Prerequisites</a> · <a href=\"#res_aiefspaths\">Learning paths</a></p><h3>Repository books</h3><p>The six volumes are release snapshots of the lesson material, not extra books to read in addition to the assigned online lessons. The latest release can change. Use the volume as a textbook-style version of the same material and complete its associated labs online.</p><div id=\"repo-books\"><p><a href=\"#res_vol1\">Volume 1: Foundations</a> · Phases 00–02 · <a href=\"https://github.com/rohitg00/ai-engineering-from-scratch/releases/latest/download/aiefs-vol1-foundations.epub\">EPUB</a></p><p><a href=\"#res_vol2\">Volume 2: Deep Learning</a> · Phases 03, 04, 06 · <a href=\"https://github.com/rohitg00/ai-engineering-from-scratch/releases/latest/download/aiefs-vol2-deep-learning.epub\">EPUB</a></p><p><a href=\"#res_vol3\">Volume 3: Language</a> · Phases 05, 07 · <a href=\"https://github.com/rohitg00/ai-engineering-from-scratch/releases/latest/download/aiefs-vol3-language.epub\">EPUB</a></p><p><a href=\"#res_vol4\">Volume 4: Large Language Models</a> · Phases 08–11 · <a href=\"https://github.com/rohitg00/ai-engineering-from-scratch/releases/latest/download/aiefs-vol4-llms.epub\">EPUB</a></p><p><a href=\"#res_vol5\">Volume 5: Agents</a> · Phases 12–16 · <a href=\"https://github.com/rohitg00/ai-engineering-from-scratch/releases/latest/download/aiefs-vol5-agents.epub\">EPUB</a></p><p><a href=\"#res_vol6\">Volume 6: Production</a> · Phases 17–19 · <a href=\"https://github.com/rohitg00/ai-engineering-from-scratch/releases/latest/download/aiefs-vol6-production.epub\">EPUB</a></p></div><h3>Phase-to-subject map</h3><div class=\"repo-wrap\"><table class=\"repo-map\"><thead><tr><th>Phase / source</th><th>Assigned subject and scope</th></tr></thead><tbody><tr><td><a href=\"#res_phase0\">00 · Setup &amp; tooling</a></td><td><p><a href=\"#sub_S0\">S0</a> — Lessons 01–02, 08, 10–12: tooling, Git, editors, shell, Linux, debugging and profiling. Complete as practical review; MIT Missing Semester remains the original companion.</p><p><a href=\"#sub_A0\">A0</a> — Lessons 03–07, 09, 13: GPU/cloud setup, APIs/keys, notebooks, Python environments, Docker, data and Python for AI. CPU-only practice is sufficient initially.</p></td></tr><tr><td><a href=\"#res_phase1\">01 · Math foundations</a></td><td><p><a href=\"#sub_M13\">M13</a> — Lesson 09: entropy, cross-entropy, KL divergence; implement the examples.</p><p><a href=\"#sub_M14\">M14</a> — Lesson 13: numerical stability; include floating-point rounding, overflow, underflow, cancellation and stable softmax/log-sum-exp.</p><p><a href=\"#sub_M15\">M15</a> — Lesson 22: stochastic processes. Include Markov chains, stationarity, random walks and simple simulations.</p><p><a href=\"#sub_M19\">M19</a> — Lessons 19–20: complex numbers and Fourier transform.</p><p><a href=\"#sub_M9\">M9</a> — Lessons 01–03, 11, 14, 17: vector/matrix operations, transformations, eigenvalues, SVD, norms and linear systems.</p><p><a href=\"#sub_M7\">M7</a> — Lessons 04–05: gradients, chain rule; mathematical examples now, automatic differentiation in A0/A3.</p><p><a href=\"#sub_M11\">M11</a> — Lessons 06–07 and 16: distributions, Bayes and sampling methods.</p><p><a href=\"#sub_M12\">M12</a> — Lesson 15: statistics for ML.</p><p><a href=\"#sub_M17\">M17</a> — Lessons 08 and 18: optimization and convexity.</p><p><a href=\"#sub_M10\">M10</a> — Lesson 21: graph theory for ML.</p><p><a href=\"#sub_A2\">A2</a> — Lesson 10: PCA, t-SNE, UMAP; compare dimensionality reduction.</p><p><a href=\"#sub_A0\">A0</a> — Lesson 12: tensor operations.</p></td></tr><tr><td><a href=\"#res_phase2\">02 · ML fundamentals</a></td><td><p><a href=\"#sub_A1\">A1</a> — Lessons 01–07 and 14: taxonomy, regression, trees, SVM, KNN, clustering, Naive Bayes; implement examples after corresponding Ng units.</p><p><a href=\"#sub_A2\">A2</a> — Lessons 08–12, 15–18: feature selection, evaluation, bias/variance, ensembles, tuning, time series, anomaly detection and class imbalance.</p><p><a href=\"#sub_E16\">E16</a> (moved from <a href=\"#sub_E0\">E0</a>) — Lessons 13, 19–21: pipelines/experiment tracking, ML system design, drift and feature stores.</p></td></tr><tr><td><a href=\"#res_phase3\">03 · Deep learning core</a></td><td><p><a href=\"#sub_A3\">A3</a> — All lessons: perceptron, MLP, forward/backprop, activation and losses, optimizers, initialization, regularization, schedules, mini-framework, PyTorch, JAX and debugging.</p></td></tr><tr><td><a href=\"#res_phase4\">04 · Computer vision</a></td><td><p><a href=\"#sub_A13\">A13</a> — Lessons 01–08, 12–21, 24, 26–27: pixels, CNNs, transfer, detection, segmentation, video, 3D, ViT, edge, SSL, CLIP, OCR, retrieval, pose, open-vocabulary segmentation, depth and tracking. Generative vision and VLM integration follow A14/A16.</p><p><a href=\"#sub_A14\">A14</a> — Lessons 09–11, 22–23, 28: GANs, diffusion, Gaussian splatting, diffusion transformers, world models/video diffusion.</p><p><a href=\"#sub_A16\">A16</a> — Lesson 25: vision-language models.</p></td></tr><tr><td><a href=\"#res_phase5\">05 · NLP foundations to advanced</a></td><td><p><a href=\"#sub_A4\">A4</a> — Lessons 01–19, 21–22, 24–26, 29: traditional NLP through neural sequence models, word/subword embeddings, NER/POS, translation, retrieval, topic models, entailment, entity and dialogue tasks. Transformer-era examples are conceptual previews; implementation of transformers is A5.</p><p><a href=\"#sub_E16\">E16</a> (moved from <a href=\"#sub_E2\">E2</a>) — Lessons 20, 23, 27–28: structured output/constrained decoding, chunking and LLM/long-context eval.</p></td></tr><tr><td><a href=\"#res_phase6\">06 · Speech &amp; audio</a></td><td><p><a href=\"#sub_A15\">A15</a> — All lessons: waveforms, sampling, spectrograms, speech recognition, Whisper, speaker verification, TTS, voice conversion, audio codecs, VAD, streaming, evaluation and anti-spoofing.</p><p><a href=\"#sub_E9\">E9</a> — Lessons 11–12, 14–17 revisited as voice application and streaming exercises.</p></td></tr><tr><td><a href=\"#res_phase7\">07 · Transformers deep dive</a></td><td><p><a href=\"#sub_A7\">A7</a> — Lessons 12 and 16: KV cache, FlashAttention overview, speculative decoding. Implement basic cache and draft/verify; GPU kernels follow in A8.</p><p><a href=\"#sub_A6\">A6</a> — Lessons 01–11, 13–15: all architecture and scaling lessons (12/16 belong to A7). Implement encoder/decoder, BERT, GPT, T5/BART, RoPE, ALiBi, MoE, sliding/sparse/differential attention; ViT and Whisper architecture overview.</p></td></tr><tr><td><a href=\"#res_phase8\">08 · Generative AI</a></td><td><p><a href=\"#sub_A14\">A14</a> — All lessons: autoencoders/VAEs, GANs, diffusion/DDPM, latent diffusion, conditioning, video/audio/3D generation, flow matching, visual autoregression and evaluation.</p></td></tr><tr><td><a href=\"#res_phase9\">09 · Reinforcement learning</a></td><td><p><a href=\"#sub_A9\">A9</a> — All lessons: MDPs, DP, MC, TD, DQN, REINFORCE, actor-critic, PPO, reward modeling, multi-agent RL, sim-to-real and games.</p></td></tr><tr><td><a href=\"#res_phase10\">10 · LLMs from scratch</a></td><td><p><a href=\"#sub_A7\">A7</a> — Lessons 11–12, 15, 22, 25: quantization, inference, speculative/EAGLE and asynchronous inference.</p><p><a href=\"#sub_A10\">A10</a> — Lessons 05, 19, 34: FSDP/DeepSpeed, DualPipe, activation recomputation; study after distributed prerequisites.</p><p><a href=\"#sub_A6\">A6</a> — Lessons 14, 16–18, 20–21 and other architecture-only lessons: model walkthroughs, differential/native sparse attention, MTP, DeepSeek and hybrid SSMs.</p><p><a href=\"#sub_A11\">A11</a> — Lessons 01–04, 06–10, 13 and remaining training/evaluation/post-training lessons not assigned to A7/A10/A6: tokenizers, corpora, mini-GPT, SFT, RLHF/PPO, DPO, Constitutional AI, evaluations and complete pipeline.</p></td></tr><tr><td><a href=\"#res_phase11\">11 · LLM engineering</a></td><td><p><a href=\"#sub_A11\">A11</a> — Lesson 08: LoRA/QLoRA.</p><p><a href=\"#sub_E16\">E16</a> (moved from <a href=\"#sub_E1\">E1</a>) — Lessons 01–05, 11, 13, 15: prompt/context, structured output, embeddings, caching/cost, production application. Complete Chip Huyen first or in topic-aligned companion work.</p><p><a href=\"#sub_E16\">E16</a> (moved from <a href=\"#sub_E2\">E2</a>) — Lessons 06–07: basic/advanced RAG.</p><p><a href=\"#sub_E16\">E16</a> (moved from <a href=\"#sub_E3\">E3</a>) — Lessons 09, 14: function calling and MCP.</p><p><a href=\"#sub_E16\">E16</a> (moved from <a href=\"#sub_E4\">E4</a>) — Lessons 16–17: agent state machines and framework tradeoffs.</p><p><a href=\"#sub_E16\">E16</a> (moved from <a href=\"#sub_E5\">E5</a>) — Lessons 10 and 12: evaluations, guardrails, safety.</p></td></tr><tr><td><a href=\"#res_phase12\">12 · Multimodal AI</a></td><td><p><a href=\"#sub_A16\">A16</a> — All lessons: CLIP, Q-Former, Flamingo, LLaVA, high-resolution/long-video, early fusion, autoregressive/diffusion combinations, omni models, VLA, document understanding, multimodal RAG and agents.</p><p><a href=\"#sub_E9\">E9</a> — Lessons 22–25 revisited as application implementations: documents, ColPali, multimodal retrieval, multimodal agents.</p></td></tr><tr><td><a href=\"#res_phase13\">13 · Tools &amp; protocols</a></td><td><p><a href=\"#sub_E16\">E16</a> (moved from <a href=\"#sub_E3\">E3</a>) — Lessons 01–19, 22–31: tool interfaces, structured output, schemas, JSON-RPC, MCP server/client/transports/resources/prompts, authorization, cancellation, registry governance, skills and conformance.</p><p><a href=\"#sub_E16\">E16</a> (moved from <a href=\"#sub_E6\">E6</a>) — Lessons 20–21: OTel GenAI and LLM routing.</p><p><a href=\"#sub_S13\">S13</a> — Lessons 32–45: ELF, disassembly, control flow, calling conventions, linking, compiler idioms, type recovery, dynamic analysis, bytecode, binary diffing, symbolic execution and AI-assisted analysis.</p></td></tr><tr><td><a href=\"#res_phase14\">14 · Agent engineering</a></td><td><p><a href=\"#sub_E16\">E16</a> (moved from <a href=\"#sub_E4\">E4</a>) — All lessons: agent loop, planning, memory, workflow graphs, actors, SDKs, runtimes, benchmarks, observability, verification, workbenches, task framing and product judgment. Voice/computer-use examples use sandboxed test environments.</p></td></tr><tr><td><a href=\"#res_phase15\">15 · Autonomous systems</a></td><td><p><a href=\"#sub_E16\">E16</a> (moved from <a href=\"#sub_E7\">E7</a>) — All lessons: long-horizon agent research, self-improvement case studies, autonomous coding, permission modes, prompt-injection risks, durable execution, action budgets, kill switches, approval, checkpoints/rollback and safety frameworks.</p></td></tr><tr><td><a href=\"#res_phase16\">16 · Multi-agent &amp; swarms</a></td><td><p><a href=\"#sub_E16\">E16</a> (moved from <a href=\"#sub_E8\">E8</a>) — All lessons: communication, supervisor/hierarchy/swarm, roles, handoffs, shared memory, voting, consensus, coordination, MARL overview, economics, production scaling and benchmarks. Full MARL depth remains in A9.</p></td></tr><tr><td><a href=\"#res_phase17\">17 · Infrastructure &amp; production</a></td><td><p><a href=\"#sub_A8\">A8</a> — Lessons 04–09 and 17–18: serving engine internals, cache reuse, low-precision compilation, inference metrics and disaggregated serving. Repeat earlier material at kernel depth.</p><p><a href=\"#sub_E16\">E16</a> (moved from <a href=\"#sub_E6\">E6</a>) — All lessons: managed platforms, economics, GPU scheduling, serving internals, caching, edge, routing/gateways, deployment, A/B tests, load, SRE, privacy/compliance and FinOps. Review hardware-specific topics again after A8/A10 as needed for this full production subject.</p></td></tr><tr><td><a href=\"#res_phase18\">18 · Ethics, safety &amp; alignment</a></td><td><p><a href=\"#sub_E16\">E16</a> (moved from <a href=\"#sub_E5\">E5</a>) — All lessons, studied as defensive/analytical material: alignment, reward hacking, bias/fairness, privacy, provenance, safety frameworks, evaluations and security. Advanced reward-based training remains in A9/A11. Red-team demonstrations must use controlled toy environments; do not operationalize harmful techniques.</p></td></tr><tr><td><a href=\"#res_phase19\">19 · Capstone projects</a></td><td><p><a href=\"#sub_A10\">A10</a> — Lessons 76–81: collective operations, DDP, ZeRO, pipeline parallelism, sharded checkpoint and end-to-end distributed training.</p><p><a href=\"#sub_A11\">A11</a> — Lessons 30–49: tokenizer through evaluation, corpus, mixed precision, clipping, accumulation, checkpointing and distributed training. Reuse prior implementations; complete this defined pipeline.</p><p><a href=\"#sub_A16\">A16</a> — Lessons 58–63: vision encoder, projection, cross-attention, vision-language training and multimodal evaluation.</p><p><a href=\"#sub_E16\">E16</a> (moved from <a href=\"#sub_E2\">E2</a>) — Lessons 64–69: chunking, hybrid retrieval, reranking, query rewriting, RAG metrics and end-to-end system.</p><p><a href=\"#sub_E16\">E16</a> (moved from <a href=\"#sub_E4\">E4</a>) — Lessons 20–29: build harness, registry, dispatcher, plan/execute, verification, sandbox, eval and observability.</p><p><a href=\"#sub_E16\">E16</a> (moved from <a href=\"#sub_E5\">E5</a>) — Lessons 70–75 and 82–87: eval runner, metrics, calibration, safety gate and controlled tests.</p><p><a href=\"#sub_E10\">E10</a> — All remaining projects and labs; use the numbered inventory and project tracks. Required portfolio: one project per domain (RAG, agent/tool governance, model training, evaluation/safety, serving/observability, multimodal); remaining variants are optional additional practice. Reuse compatible earlier artifacts.</p></td></tr></tbody></table></div><h3>Source notes</h3><p>Repository README and roadmap were reviewed by phase, and selected lesson references were sampled (numerical stability, stochastic processes, BERT, MDPs and NLP). Norris and Sutton/Barto appear in sampled lesson references; other textbooks and papers are separately recommended teaching resources, not claimed to be cited by every lesson. The directory links the full lesson sources so their further-reading lists remain accessible. Some advanced lessons, protocol details and vendor products change over time; validate against the relevant specification and paper. This is a multi-year study program, not a bootcamp timeline.</p></section>",
@@ -8196,5 +8549,157 @@
     "Modern C++ follows C and is a prerequisite for parallel computing; tracing garbage collection is taught explicitly in the existing Computer Systems: A Programmer's Perspective chapter 9.",
     "Advanced computer systems mastery is a separate elective track: seven subjects, including the relocated and expanded interpreter/compiler subject. P1/P2 are required only within a chosen elective subject. No subject in this track is a prerequisite for either professional milestone, the core AI path, or the original final portfolio. Theory of computation remains an elective prerequisite only for the compiler branch. The mastery completion goal is all seven subjects and their practical work; it is not a new mandatory milestone. Begin whenever eligible, or after the professional milestones as recommended.",
     "The Claude Developer, Claude Architect and Claude Forward Deployed Engineer paths share courses. Start with the six introductions in E1. Continue with tools in E3, risk in E5, deployment in E6, coding in E13 and customer pilots in E14. Use each path checklist to track shared completions. Keep distinct courses that cover similar skills for reinforcement. Some Partner Academy lessons require sign-in. Where both course and catalog links appear, the catalog comes last."
-  ]
+  ],
+  "linkLabels": {
+    "https://www.nand2tetris.org/course": "Projects",
+    "https://www.coursera.org/learn/build-a-computer": "Coursera Part I",
+    "https://www.coursera.org/learn/nand2tetris2": "Coursera Part II",
+    "https://www.nand2tetris.org/software": "Software",
+    "https://www.nand2tetris.org/": "Course site",
+    "https://books.google.com/books/about/Precalculus_with_Calculus_Previews.html?id=Ue8BCwAAQBAJ": "Book record",
+    "https://www.oreilly.com/library/view/precalculus-with-calculus/9781284077261/": "O’Reilly",
+    "https://www.routledge.com/Introduction-to-Probability/Blitzstein-Hwang/p/book/9781138369917": "Textbook",
+    "https://stat110.hsites.harvard.edu/": "Stat 110",
+    "https://stat110.hsites.harvard.edu/strategic-practice-problems": "Practice problems",
+    "https://www.youtube.com/playlist?list=PL2SOU6wwxB0uwwH80KTQ6ht66KWxbzTIo": "Lectures",
+    "https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-spring-2015/resources/mit6_042js15_textbook_pdf/": "Textbook",
+    "https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-spring-2015/": "Course",
+    "https://web.stanford.edu/class/ee364a/": "EE364A",
+    "https://web.stanford.edu/~boyd/cvxbook/": "Book site",
+    "https://people.maths.ox.ac.uk/trefethen/text.html": "Author’s page",
+    "https://epubs.siam.org/doi/10.1137/1.9780898719574": "SIAM",
+    "https://books.google.com/books/about/Abstract_Algebra.html?id=znzJygAACAAJ": "Book record",
+    "https://www.wiley.com/en-us/Abstract%20Algebra%2C%203rd%20Edition-p-9780471433347": "Wiley",
+    "https://books.google.com/books/about/Partial_Differential_Equations.html?id=m2hvDwAAQBAJ": "Book record",
+    "https://www.wiley.com/en-us/shop/general-introductory-mathematics/partial-differential-equations-an-introduction-2nd-edition-p-9781119496694": "Wiley",
+    "https://www.penguinrandomhouse.com/books/653507/the-elements-of-computing-systems-second-edition-by-noam-nisan-and-shimon-schocken/9780262361002/": "Book page",
+    "https://mitpress.mit.edu/9780262361002/the-elements-of-computing-systems/": "MIT Press",
+    "https://books.google.com/books?id=tTiVzQEACAAJ": "Book record",
+    "https://shop.elsevier.com/books/computer-organization-and-design-risc-v-edition/patterson/978-0-12-820331-6": "Elsevier",
+    "https://www.cambridge.org/highereducation/books/algorithms-illuminated/3985B4112D84FF51DBE6E072463C1350": "Omnibus edition",
+    "https://www.algorithmsilluminated.org/": "Book site",
+    "https://www.penguinrandomhouse.com/books/704214/introduction-to-algorithms-fourth-edition-by-thomas-h-cormen-charles-e-leiserson-ronald-l-rivest-and-clifford-stein/": "Book page",
+    "https://mitpress.mit.edu/9780262046305/introduction-to-algorithms/": "MIT Press",
+    "https://www.youtube.com/playlist?list=PLSE8ODhjZXjYMAgsGH-GtY5rJYZ6zjsd5": "CMU lectures",
+    "https://github.com/cmu-db/bustub": "BusTub labs",
+    "https://15445.courses.cs.cmu.edu/": "Course site",
+    "https://books.google.com/books/about/Programming_Massively_Parallel_Processor.html?id=7H9dEAAAQBAJ": "Book record",
+    "https://shop.elsevier.com/books/programming-massively-parallel-processors/hwu/978-0-323-91231-0": "Elsevier",
+    "https://www.cengage.com/c/introduction-to-the-theory-of-computation-3e-sipser/9781133187790": "Textbook",
+    "https://ocw.mit.edu/courses/18-404j-theory-of-computation-fall-2020/pages/readings/": "MIT readings",
+    "https://nhigham.com/accuracy-and-stability-of-numerical-algorithms/": "Author’s page",
+    "https://doi.org/10.1137/1.9780898718027": "SIAM",
+    "https://github.com/open-telemetry/semantic-conventions-genai": "Current specification",
+    "https://opentelemetry.io/docs/specs/semconv/gen-ai/": "Migration notice",
+    "https://books.google.com/books/about/Computer_Architecture.html?id=MBQFuAEACAAJ": "Book record",
+    "https://shop.elsevier.com/books/computer-architecture/hennessy/978-0-12-811905-1": "Elsevier",
+    "https://books.google.com/books/about/Engineering_a_Compiler.html?id=xcJrEAAAQBAJ": "Book record",
+    "https://shop.elsevier.com/books/engineering-a-compiler/cooper/978-0-12-815412-0": "Elsevier",
+    "https://norasandler.com/book/": "Author’s page",
+    "https://nostarch.com/writing-c-compiler": "No Starch Press",
+    "https://github.com/nlsandler/writing-a-c-compiler-tests": "Tests",
+    "https://www.penguinrandomhouse.com/books/576877/practical-binary-analysis-by-dennis-andriesse/": "Book page",
+    "https://nostarch.com/binaryanalysis": "No Starch Press",
+    "https://web.stanford.edu/class/cs143/": "Stanford",
+    "https://www.edx.org/learn/computer-science/stanford-university-compilers": "edX",
+    "https://www.youtube.com/playlist?list=PLoROMvodv4rNH7qL6-efu_q2_bPuy0adh": "Lectures",
+    "https://cs229.stanford.edu/syllabus-summer2019.html": "Syllabus",
+    "https://github.com/maxim5/cs229-2019-summer/tree/master/problem-sets": "Problem sets",
+    "https://github.com/maxim5/cs229-2019-summer/tree/master/problem-sets-solutions": "Solutions",
+    "https://github.com/maxim5/cs229-2019-summer": "Notes",
+    "https://www.youtube.com/playlist?list=PLoROMvodv4rMiGQp3WXShtMGgzqpfVfbU": "Lectures",
+    "https://cs229.stanford.edu/syllabus-autumn2018.html": "Syllabus",
+    "https://github.com/maxim5/cs229-2018-autumn": "Notes and exercises",
+    "https://www.youtube.com/playlist?list=PLoROMvodv4rNyWOpJg_Yh4NSqI4Z4vOYy": "Lectures",
+    "https://cs229.stanford.edu/lectures-spring2022/main_notes.pdf": "Notes",
+    "https://cs229.stanford.edu/syllabus-spring2022.html": "Syllabus",
+    "https://cs229.stanford.edu/index.html-spr26": "Course",
+    "https://www.youtube.com/watch?v=DATnpGoGhM8": "Lecture",
+    "https://cs229.stanford.edu/main_notes.pdf": "Notes",
+    "https://github.com/IUCompilerCourse/Essentials-of-Compilation": "Book",
+    "https://iucompilercourse.github.io/IU-Fall-2025/": "Course",
+    "https://cs336.stanford.edu/": "CS336",
+    "https://github.com/stanford-cs336": "Assignments",
+    "https://cs329z.stanford.edu/": "Course",
+    "https://github.com/cs329z": "Assignments",
+    "https://nlp.stanford.edu/IR-book/": "Free edition",
+    "https://www.cambridge.org/highereducation/books/introduction-to-information-retrieval/669D108D20F556C5C30957D63B5AB65C": "Publisher",
+    "https://anthropic.skilljar.com/": "Course catalog",
+    "https://anthropic-partners.skilljar.com/claude-with-the-anthropic-api": "Claude API",
+    "https://anthropic-partners.skilljar.com/path/claude-developer/introduction-to-model-context-protocol": "Intro to MCP",
+    "https://anthropic-partners.skilljar.com/model-context-protocol-advanced-topics": "Advanced MCP",
+    "https://anthropic-partners.skilljar.com/path/claude-developer/introduction-to-agent-skills": "Agent skills",
+    "https://anthropic-partners.skilljar.com/claude-in-amazon-bedrock": "Bedrock",
+    "https://anthropic-partners.skilljar.com/claude-with-google-vertex": "Vertex AI",
+    "https://anthropic-partners.skilljar.com/path/claude-developer/claude-code-101": "Claude Code 101",
+    "https://anthropic-partners.skilljar.com/path/claude-developer/claude-code-in-action": "Claude Code in Action",
+    "https://anthropic-partners.skilljar.com/path/claude-developer/introduction-to-subagents": "Subagents",
+    "https://anthropic-partners.skilljar.com/path/claude-developer/ai-fluency-for-builders": "AI Fluency for Builders",
+    "https://www.stroustrup.com/tour3.html": "A Tour of C++",
+    "https://clang.llvm.org/docs/AddressSanitizer.html": "AddressSanitizer",
+    "https://www.manning.com/books/c-plus-plus-concurrency-in-action-second-edition": "C++ Concurrency in Action",
+    "https://clang.llvm.org/docs/ThreadSanitizer.html": "ThreadSanitizer",
+    "https://www.manning.com/books/build-a-reasoning-model-from-scratch": "Book",
+    "https://github.com/rasbt/reasoning-from-scratch": "Companion code",
+    "https://books.google.com/books/about/Prompt_Engineering_for_LLMs.html?id=9kQvEQAAQBAJ": "Book record",
+    "https://www.oreilly.com/library/view/prompt-engineering-for/9781098156145/": "O’Reilly",
+    "https://maven.com/applied-llms/rag-playbook": "Course",
+    "https://modelcontextprotocol.io/registry/about": "Registry docs",
+    "https://www.anthropic.com/research/writing-tools-for-agents": "Article",
+    "https://www.deeplearning.ai/courses/mcp-build-rich-context-ai-apps-with-anthropic": "Course",
+    "https://www.deeplearning.ai/courses/agentic-ai/": "Course",
+    "https://www.oreilly.com/library/view/building-applications-with/9781098176495/": "O’Reilly",
+    "https://github.com/michaelalbada/BuildingApplicationsWithAIAgents": "Companion code",
+    "https://academy.langchain.com/courses/intro-to-langgraph": "Course",
+    "https://www.anthropic.com/research/effective-context-engineering-for-ai-agents": "Context engineering",
+    "https://www.anthropic.com/engineering/building-agents-with-the-claude-agent-sdk": "Agent SDK article",
+    "https://ai-evals.com/": "Book site",
+    "https://www.oreilly.com/library/view/evals-for-ai/9798341660717/": "O’Reilly",
+    "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/": "OWASP guide",
+    "https://hamel.dev/blog/posts/evals-faq/": "Evals FAQ",
+    "https://ai.hamel.dev/eval-course": "Email course",
+    "https://www.anthropic.com/research/demystifying-evals-for-ai-agents": "Agent evals",
+    "https://www.anthropic.com/responsible-scaling-policy": "Policy",
+    "https://www.anthropic.com/research/effective-harnesses-for-long-running-agents": "Agent harnesses",
+    "https://www.anthropic.com/research/claude-code-sandboxing": "Sandboxing",
+    "https://code.claude.com/docs/en/agent-sdk/permissions": "Permissions",
+    "https://code.claude.com/docs/en/agent-sdk/hooks": "Hooks",
+    "https://code.claude.com/docs/en/checkpointing": "Checkpointing",
+    "https://www.anthropic.com/research/multi-agent-research-system": "Case study",
+    "https://www.youtube.com/watch?v=qdmxApz3EJI": "Talk",
+    "https://hamel.dev/blog/posts/field-guide/index.html": "Guide",
+    "https://www.educative.io/courses/generative-ai-system-design": "Course",
+    "https://bytebytego.com/courses/genai-system-design-interview/introduction-and-overview": "Book and chapters",
+    "https://www.khanacademy.org/math/algebra2": "Algebra II",
+    "https://www.khanacademy.org/math/geometry": "Geometry",
+    "https://www.khanacademy.org/math/trigonometry": "Trigonometry",
+    "https://precalculus.axler.net/": "Axler",
+    "https://openstax.org/details/books/precalculus-2e": "OpenStax",
+    "https://math.mit.edu/~gs/learningfromdata/": "Strang",
+    "https://ocw.mit.edu/courses/18-065-matrix-methods-in-data-analysis-signal-processing-and-machine-learning-spring-2018/": "MIT 18.065",
+    "https://sarabander.github.io/sicp/html/index.xhtml": "SICP",
+    "https://htdp.org/": "How to Design Programs",
+    "https://www.cs.cmu.edu/afs/cs/academic/class/15213-s25/www/": "CMU 15-213",
+    "https://csapp.cs.cmu.edu/3e/labs.html": "CS:APP labs",
+    "https://notes.cs61c.org/": "Berkeley notes",
+    "https://jeffe.cs.illinois.edu/teaching/algorithms/": "Erickson",
+    "https://github.com/gpu-mode/lectures": "GPU MODE",
+    "https://gfxcourses.stanford.edu/cs149/fall25/": "Stanford CS149",
+    "https://www.3blue1brown.com/topics/neural-networks": "3Blue1Brown",
+    "https://cs231n.github.io/": "CS231n notes",
+    "https://github.com/rasbt/LLMs-from-scratch": "Raschka code",
+    "https://huggingface.co/docs/transformers/main/cache_explanation": "Cache guide",
+    "https://cs336.stanford.edu/spring2025/": "CS336 (2025)",
+    "https://www.usenix.org/conference/osdi22/presentation/yu": "Orca",
+    "https://arxiv.org/abs/2309.06180": "PagedAttention",
+    "https://docs.vllm.ai/en/latest/cli/bench/serve/": "vLLM benchmark",
+    "https://arxiv.org/abs/2205.14135": "FlashAttention",
+    "https://docs.nvidia.com/cuda/cuda-programming-guide/index.html": "CUDA guide",
+    "https://docs.pytorch.org/tutorials/distributed.html": "PyTorch tutorials",
+    "https://docs.vllm.ai/en/latest/serving/parallelism_scaling/": "vLLM scaling",
+    "https://udlbook.github.io/udlbook/": "Prince",
+    "https://sebastianraschka.com/llms-from-scratch/": "Raschka",
+    "https://cs231n.stanford.edu/": "CS231n",
+    "https://web.stanford.edu/class/cs224n/": "CS224n"
+  }
 }

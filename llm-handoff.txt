@@ -104,9 +104,16 @@ User explicitly requested V12 and removal of the V10 reference from the current 
 
 ## V13 production update
 
-- The current plan has 10 tracks, 88 subjects, 298 directory entries and 47 recommended stages, plus optional stage 0. The hard prerequisite graph has 31 levels. Milestone maps contain 57 and 62 subjects including the optional E15 collection.
+- The current plan has 10 tracks, 88 subjects, 323 directory entries and 47 recommended stages, plus optional stage 0. The hard prerequisite graph has 31 levels. Milestone maps contain 57 and 62 subjects including the optional E15 collection.
 - A18–A22 add introductory ML, deep learning, KV caching, reasoning and Hugging Face tooling. A7 expands serving and benchmarks. Mathematics, binary analysis, training, diffusion, audio and multimodal subjects gain additional readings and labs.
 - After shared foundations, study parallel computing, inference and CUDA, then Stanford CS336 (Spring 2026 primary, Spring 2025 alternative) and CS329Z. CS336 now belongs to Milestone 1. GPU kernels, distributed ML, stochastic processes, RL and advanced training follow the application phase. This supersedes earlier CS336 deferral instructions.
 - E11–E17 cover agent engineering, statistics for evaluation, AI-assisted development, customer projects, electives, the complete AI Engineering from Scratch repository and interview preparation. Evaluation (E5) precedes retrieval, tools and agents. The repository assignments from E0–E8 are preserved together in E16 in phase order. All V12 resources are retained.
 - The supplied V13 patch ends at R284. R285–R298 add Claude introductions in E1, risk in E5, architecture and deployment in E6, and delivery and adoption in E14. E1, E6 and E14 link to the Developer, Architect and Forward Deployed Engineer checklists. Keep all distinct overlapping materials, including the original Academy resources and links in E1, E3, E6, E13 and E14. The earlier Spring 2025 completion test remains with the alternative.
 - Edit curriculum.json and build.mjs and run `node build.mjs` to regenerate the five published outputs. Keep the archived versions unchanged.
+
+## V13 link and study journey update
+
+- Preserved all 379 assignments, priorities, study sequences and dependencies. All 88 subjects display resources in stable P1 through P5 order. E15 is an optional collection with P4 resources only.
+- Added directory entries R299–R323 for previously unindexed readings, courses and documentation. Exercises link to their assigned texts, labs or project references. Replaced generic book searches with book-specific pages and repaired malformed links. Use linkLabels for readable source names where a row has several links.
+- Part 2 begins with the complete AI inference engineering track in Stages 24–25. CS336 and CS329Z follow in Stages 26–27. Tracks group subjects by skill. Study journey groups the same subjects by recommended sequence.
+- The build checks source URL syntax and presence. Recheck external availability independently when updating the resources.
