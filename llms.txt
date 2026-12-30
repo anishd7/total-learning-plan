@@ -741,6 +741,9 @@ Resources and assigned scope:
   Resource URL: https://www.khanacademy.org/math/algebra
 - P3 Alternative · OpenStax — Elementary Algebra 2e [R132] — Replace Gelfand with this more conventional, step-by-step textbook if the problem-driven approach is too demanding.
   Resource URL: https://openstax.org/details/books/elementary-algebra-2e
+- P4 Optional reference · Deepak Venkatesh — Worked Solutions to Algebra by Gelfand & Shen [R325] — Consult after attempting problems, especially where the textbook provides no solution. Independent, unofficial and not publisher-endorsed; individual solutions have not been independently audited.
+  Resource URL: https://github.com/deepak-venkatesh/gelfand-shen-algebra/blob/main/Algebra%20Solutions.pdf
+  Resource URL: https://github.com/deepak-venkatesh/gelfand-shen-algebra
 Topics covered: Arithmetic properties and parentheses; Fractions and exponent laws; Binomial identities; Polynomials and factoring; Rational expressions and division; Progressions; Quadratic equations and roots; Inequalities and means
 Coverage / required combination: Gelfand plus selected Khan Algebra I practice covers the intended foundational algebra block. It is not a standard US Algebra I syllabus: it also goes into inequalities, polynomial division and progressions. Lang and Zill add geometry, functions and trigonometry later.
 Study in order: Arithmetic properties and parentheses → fractions and exponent laws (sections 16–21) → binomial identities (22–27) → polynomials, factoring, rational expressions and division (28–37) → progressions → quadratic equations and roots (46–64) → inequalities and means. See the book contents .
@@ -2966,6 +2969,7 @@ Completion test: Build multimodal document QA or consented voice assistant with 
 - R322 Educative — Grokking the Generative AI System Design Interview — https://www.educative.io/courses/generative-ai-system-design
 - R323 ByteByteGo — Generative AI System Design Interview — https://bytebytego.com/courses/genai-system-design-interview/introduction-and-overview
 - R324 Philip Healy and contributors — Solutions for Trigonometry by Gelfand & Saul (Unofficial solutions manual) — https://philip-healy.github.io/gelfand-trigonometry-solutions/gelfand-trigonometry-solutions.pdf ; https://philip-healy.github.io/gelfand-trigonometry-solutions/gelfand-trigonometry-solutions.html
+- R325 Deepak Venkatesh — Worked Solutions to Algebra by Gelfand & Shen (Unofficial solutions manual) — https://github.com/deepak-venkatesh/gelfand-shen-algebra/blob/main/Algebra%20Solutions.pdf ; https://github.com/deepak-venkatesh/gelfand-shen-algebra
 
 ## Source lesson mapping and study method
 SOURCE GUIDEAI Engineering from Scratch — Lesson Mapping & Books

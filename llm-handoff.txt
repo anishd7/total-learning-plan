@@ -1,5 +1,5 @@
 # LLM HANDOFF — Total Learning Plan (V13 production)
-Last updated: 2026-12-22
+Last updated: 2026-12-30
 Repository: https://github.com/anishd7/total-learning-plan
 Current production: https://anishd7.github.io/total-learning-plan/
 Canonical files: root curriculum.json and build.mjs; root llms.txt is the complete current curriculum.
@@ -104,7 +104,7 @@ User explicitly requested V12 and removal of the V10 reference from the current 
 
 ## V13 production update
 
-- The current plan has 10 tracks, 88 subjects, 324 directory entries and 47 recommended stages, plus optional stage 0. The hard prerequisite graph has 31 levels. Milestone maps contain 57 and 62 subjects including the optional E15 collection.
+- The current plan has 10 tracks, 88 subjects, 325 directory entries and 47 recommended stages, plus optional stage 0. The hard prerequisite graph has 31 levels. Milestone maps contain 57 and 62 subjects including the optional E15 collection.
 - A18–A22 add introductory ML, deep learning, KV caching, reasoning and Hugging Face tooling. A7 expands serving and benchmarks. Mathematics, binary analysis, training, diffusion, audio and multimodal subjects gain additional readings and labs.
 - After shared foundations, study parallel computing, inference and CUDA, then Stanford CS336 (Spring 2026 primary, Spring 2025 alternative) and CS329Z. CS336 now belongs to Milestone 1. GPU kernels, distributed ML, stochastic processes, RL and advanced training follow the application phase. This supersedes earlier CS336 deferral instructions.
 - E11–E17 cover agent engineering, statistics for evaluation, AI-assisted development, customer projects, electives, the complete AI Engineering from Scratch repository and interview preparation. Evaluation (E5) precedes retrieval, tools and agents. The repository assignments from E0–E8 are preserved together in E16 in phase order. All V12 resources are retained.
@@ -121,3 +121,7 @@ User explicitly requested V12 and removal of the V10 reference from the current 
 ## M3 trigonometry update
 
 R324 links to the unofficial worked solutions by Philip Healy and contributors in PDF and HTML. Use this P2 reference to check attempted exercises by page. Gelfand and Saul remain primary, and Khan Academy remains a required companion. The curriculum now has 380 assignments.
+
+## M1 algebra update
+
+R325 links to Deepak Venkatesh’s independent worked-solutions PDF and source repository as a P4 optional reference. The original textbook contains selected solutions and hints, but no separate official full answer key was located. Gelfand and Shen remain primary and Khan Academy remains required; no assignments were removed and no prerequisites changed. There are now 381 resource assignments.
